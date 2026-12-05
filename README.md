@@ -1,6 +1,6 @@
 # Human Atlas · Physio
 
-An interactive 3D human anatomy explorer with **26 in-situ physiology lessons** built on top of the BodyParts3D adult male reference. Take the body apart into **2,234 individually selectable meshes**, explore **15 anatomical systems**, search **3,432 named concepts**, and then watch a physiological mechanism play out on the real organs — coronary circulation, CSF flow, the cardiac cycle, gas exchange, nephron water handling, and twenty-one more.
+An interactive 3D human anatomy explorer with **26 in-situ physiology lessons** built on top of the BodyParts3D adult male reference. Take the body apart into **2,234 individually selectable meshes**, explore **15 anatomical systems**, search **3,432 named concepts**, and then watch a physiological mechanism play out on the real organs — coronary circulation, CSF flow, the cardiac cycle, and nineteen more.
 
 This is a **second-development** project: the anatomy viewer and its BodyParts3D pipeline come from the upstream *Human Atlas* work; the physiology course system (`curriculum415`) and lessons 5–26 were added here. See [Credits and provenance](#credits-and-provenance).
 
