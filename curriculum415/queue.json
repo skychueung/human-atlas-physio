@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "mode": "仅验收现有课程",
+  "maxLessonsPerRun": 1,
+  "instructions": [
+    "沿用当前循环，不新建调度、不增加课程、不重做、不添加预测题。",
+    "按列表顺序领取第一条待验收课程；已有未完成的验收先续做，不领取第二条。完成一条即结束本轮。",
+    "实际打开原位 3D 入口，等待模型就绪，点击器官或其模型上的定位标签，观察播放自动推进。不拖进度、不快进，直到自然停止且出现重播；核对该课终态，再退出回原图谱。",
+    "记录触发对象、观察到的终态、是否自然结束及退出结果。通过写待人工确认，未能完成写阻塞并注明卡在哪一步，不启动制作。跳过待人工确认及阻塞项。",
+    "三条均为待人工确认或阻塞时，汇总并结束现有循环。"
+  ],
+  "lessons": [
+    {
+      "id": "body-glucose",
+      "title": "餐后血糖调节",
+      "status": "待人工确认",
+      "url": "http://127.0.0.1:3016/?view=body-glucose",
+      "trigger": "胰腺",
+      "expectedEnd": "肝脏与骨骼肌同时响应，最终血糖向基础水平回落",
+      "evidence": {
+        "date": "2026-12-01",
+        "triggerObserved": "点击原位 3D 人体上的胰腺定位标签，从小肠吸收开始播放",
+        "pauseResume": "9.9 秒暂停，进度和人体画面保持不变；继续后自然推进",
+        "observedEnd": "肝和右股外侧肌并行响应；最终显示血糖向基础水平回落",
+        "naturalEnd": true,
+        "endIndicator": "未拖动进度，自然停在 32/32，出现重播",
+        "exitResult": "退出回图谱；同页侧视入课前后截图逐像素一致，2,229 件可见",
+        "record": "evidence.md#body-glucose"
+      }
+    },
+    {
+      "id": "muscle",
+      "title": "骨骼肌兴奋－收缩耦联",
+      "status": "待人工确认",
+      "url": "http://127.0.0.1:3016/?view=muscle",
+      "trigger": "右股外侧肌",
+      "expectedEnd": "肌肉先收缩，再舒张并回到静息",
+      "evidence": {
+        "date": "2026-12-01",
+        "triggerObserved": "实际点击 3D 画布上的右股外侧肌本体启动；另在同页复核了肌肉定位标签",
+        "pauseResume": "12.0 秒暂停，超过 1.6 秒内进度、人体和局部示意保持；继续后自然推进",
+        "observedEnd": "肌肉先收缩再舒张，Z 线间距恢复，右股外侧肌回到静息外形",
+        "naturalEnd": true,
+        "endIndicator": "未拖动进度，自然停在 32/32，显示回到静息和重播",
+        "exitResult": "退出回图谱；同页侧视前后截图逐像素一致，2,229 件可见",
+        "record": "evidence.md#muscle"
+      }
+    },
+    {
+      "id": "kidney",
+      "title": "抗利尿激素与集合管水重吸收",
+      "status": "待人工确认",
+      "url": "http://127.0.0.1:3016/?view=kidney",
+      "trigger": "左肾或右肾",
+      "expectedEnd": "集合管水重吸收增加，最终显示排出的尿量减少",
+      "evidence": {
+        "date": "2026-12-01",
+        "triggerObserved": "实际点击原位右肾本体启动；另在同页复核了左肾定位标签",
+        "pauseResume": "15.0 秒暂停，超过 1.6 秒进度和画面不变；继续后通道标记移至管腔侧膜",
+        "observedEnd": "双肾均显示水重吸收增加，水点从管腔经主细胞和间质进入直小血管；相对尿流量条缩短但不为零",
+        "naturalEnd": true,
+        "endIndicator": "未拖动进度，自然停在 32/32，显示排出的尿量减少和重播",
+        "exitResult": "退出回图谱；同页侧视前后截图逐像素一致，2,229 件可见",
+        "record": "evidence.md#kidney"
+      }
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+- main [ref=f1e3]:
+  - generic "Interactive human anatomy. Drag to orbit, pinch or scroll to zoom, and tap a structure to inspect it." [ref=f1e64]
+  - generic:
+    - generic: INTERACTIVE ANATOMY
+    - heading "Human Atlas 3D" [level=1]:
+      - text: Human Atlas
+      - generic: 3D
+    - generic: 2,234 modeled pieces · BodyParts3D
+  - navigation "Explorer panels" [ref=f1e4]:
+    - button "基础生理" [expanded] [active] [ref=f1e5] [cursor=pointer]
+    - button "Search anatomy" [ref=f1e6] [cursor=pointer]:
+      - generic [ref=f1e7]: Find a structure
+      - generic [ref=f1e8]: /
+    - button "About this atlas" [ref=f1e9] [cursor=pointer]
+  - generic [ref=f1e163]:
+    - generic [ref=f1e164]: 基础生理 · 课程列表
+    - button "第一课｜餐后血糖怎样回落？" [ref=f1e165] [cursor=pointer]
+    - button "第二课｜骨骼肌兴奋－收缩耦联" [ref=f1e166] [cursor=pointer]
+    - button "第三课｜抗利尿激素与集合管水重吸收" [ref=f1e167] [cursor=pointer]
+  - region "Anatomical layers" [ref=f1e10]:
+    - generic [ref=f1e11]:
+      - generic [ref=f1e12]: Systems
+      - generic [ref=f1e13]: "15"
+    - generic [ref=f1e14]:
+      - button "All" [ref=f1e15] [cursor=pointer]
+      - button "Skeleton" [ref=f1e16] [cursor=pointer]
+      - button "Organs" [ref=f1e17] [cursor=pointer]
+    - generic [ref=f1e18]:
+      - generic [ref=f1e73]:
+        - button "Skeleton 296" [ref=f1e74] [cursor=pointer]:
+          - text: Skeleton
+          - generic [ref=f1e76]: "296"
+        - switch "Show skeleton" [checked] [ref=f1e77]
+        - checkbox [checked] [aria-hidden] [ref=f1e78]
+      - generic [ref=f1e79]:
+        - button "Muscles 402" [ref=f1e80] [cursor=pointer]:
+          - text: Muscles
+          - generic [ref=f1e82]: "402"
+        - switch "Show muscles" [checked] [ref=f1e83]
+        - checkbox [checked] [aria-hidden] [ref=f1e84]
+      - generic [ref=f1e85]:
+        - button "Heart 23" [ref=f1e86] [cursor=pointer]:
+          - text: Heart
+          - generic [ref=f1e88]: "23"
+        - switch "Show heart" [checked] [ref=f1e89]
+        - checkbox [checked] [aria-hidden] [ref=f1e90]
+      - generic [ref=f1e91]:
+        - button "Sensory organs 45" [ref=f1e92] [cursor=pointer]:
+          - text: Sensory organs
+          - generic [ref=f1e94]: "45"
+        - switch "Show sensory organs" [checked] [ref=f1e95]
+        - checkbox [checked] [aria-hidden] [ref=f1e96]
+      - generic [ref=f1e97]:
+        - button "Arteries 639" [ref=f1e98] [cursor=pointer]:
+          - text: Arteries
+          - generic [ref=f1e100]: "639"
+        - switch "Show arteries" [checked] [ref=f1e101]
+        - checkbox [checked] [aria-hidden] [ref=f1e102]
+      - generic [ref=f1e103]:
+        - button "Veins 404" [ref=f1e104] [cursor=pointer]:
+          - text: Veins
+          - generic [ref=f1e106]: "404"
+        - switch "Show veins" [checked] [ref=f1e107]
+        - checkbox [checked] [aria-hidden] [ref=f1e108]
+      - generic [ref=f1e109]:
+        - button "Nervous system 139" [ref=f1e110] [cursor=pointer]:
+          - text: Nervous system
+          - generic [ref=f1e112]: "139"
+        - switch "Show nervous system" [checked] [ref=f1e113]
+        - checkbox [checked] [aria-hidden] [ref=f1e114]
+      - generic [ref=f1e115]:
+        - button "Respiratory 119" [ref=f1e116] [cursor=pointer]:
+          - text: Respiratory
+          - generic [ref=f1e118]: "119"
+        - switch "Show respiratory" [checked] [ref=f1e119]
+        - checkbox [checked] [aria-hidden] [ref=f1e120]
+      - generic [ref=f1e121]:
+        - button "Digestive 97" [ref=f1e122] [cursor=pointer]:
+          - text: Digestive
+          - generic [ref=f1e124]: "97"
+        - switch "Show digestive" [checked] [ref=f1e125]
+        - checkbox [checked] [aria-hidden] [ref=f1e126]
+      - generic [ref=f1e127]:
+        - button "Urinary 6" [ref=f1e128] [cursor=pointer]:
+          - text: Urinary
+          - generic [ref=f1e130]: "6"
+        - switch "Show urinary" [checked] [ref=f1e131]
+        - checkbox [checked] [aria-hidden] [ref=f1e132]
+      - generic [ref=f1e133]:
+        - button "Lymphatic 3" [ref=f1e134] [cursor=pointer]:
+          - text: Lymphatic
+          - generic [ref=f1e136]: "3"
+        - switch "Show lymphatic" [checked] [ref=f1e137]
+        - checkbox [checked] [aria-hidden] [ref=f1e138]
+      - generic [ref=f1e139]:
+        - button "Endocrine 4" [ref=f1e140] [cursor=pointer]:
+          - text: Endocrine
+          - generic [ref=f1e142]: "4"
+        - switch "Show endocrine" [checked] [ref=f1e143]
+        - checkbox [checked] [aria-hidden] [ref=f1e144]
+      - generic [ref=f1e145]:
+        - button "Reproductive 12" [ref=f1e146] [cursor=pointer]:
+          - text: Reproductive
+          - generic [ref=f1e148]: "12"
+        - switch "Show reproductive" [checked] [ref=f1e149]
+        - checkbox [checked] [aria-hidden] [ref=f1e150]
+      - generic [ref=f1e151]:
+        - button "Body surface 5" [ref=f1e152] [cursor=pointer]:
+          - text: Body surface
+          - generic [ref=f1e154]: "5"
+        - switch "Show body surface" [ref=f1e155]
+        - checkbox [aria-hidden] [ref=f1e156]
+      - generic [ref=f1e157]:
+        - button "Connective tissue 40" [ref=f1e158] [cursor=pointer]:
+          - text: Connective tissue
+          - generic [ref=f1e160]: "40"
+        - switch "Show connective tissue" [checked] [ref=f1e161]
+        - checkbox [checked] [aria-hidden] [ref=f1e162]
+    - generic [ref=f1e19]:
+      - generic [ref=f1e20]: 2,229 pieces visible
+      - button "Hide all" [ref=f1e21] [cursor=pointer]
+  - navigation "Camera controls" [ref=f1e22]:
+    - button "three-quarter view" [ref=f1e23] [cursor=pointer]:
+      - generic [ref=f1e24]: ¾
+    - button "front view" [ref=f1e25] [cursor=pointer]:
+      - generic [ref=f1e26]: F
+    - button "side view" [pressed] [ref=f1e27] [cursor=pointer]:
+      - generic [ref=f1e28]: S
+    - button "back view" [ref=f1e29] [cursor=pointer]:
+      - generic [ref=f1e30]: B
+    - button "Rotate body" [ref=f1e32] [cursor=pointer]
+    - button "Reset view and layers" [ref=f1e33] [cursor=pointer]
+  - generic: ADULT HUMAN · MALE
+  - generic [ref=f1e34]:
+    - generic [ref=f1e35]:
+      - generic [ref=f1e36]:
+        - generic [ref=f1e37]: Explode anatomy
+        - status [ref=f1e38]: 0%
+      - group [ref=f1e39]:
+        - slider "Explode anatomy" [ref=f1e41]: "0"
+      - generic [ref=f1e42]:
+        - generic [ref=f1e43]: Assembled
+        - generic [ref=f1e44]: Every piece
+    - button "Assemble and reset" [ref=f1e45] [cursor=pointer]:
+      - generic [ref=f1e46]: Reset
+  - generic [ref=f1e47]:
+    - generic [ref=f1e48]: Drag to orbit · Pinch to zoom · Tap to inspect
+    - button "Source & credits" [ref=f1e49] [cursor=pointer]

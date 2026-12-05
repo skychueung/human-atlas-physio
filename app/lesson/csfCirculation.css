@@ -1,0 +1,18 @@
+.csf-panel { --csf-vent:#7f9ec4; --csf-plexus:#c08a9e; --csf-front:#2f6f92; --csf-sas:#dfe6ee; --csf-sinus:#6f5a86; --csf-tissue:#6b7f94 }
+.csf-inset .csf-sas { fill:var(--csf-sas); stroke:none; opacity:.7 }
+.csf-inset .csf-sas-rim { fill:none; stroke:var(--csf-tissue); stroke-width:1.1; stroke-dasharray:3 2; opacity:.7 }
+.csf-inset .csf-vent { fill:var(--csf-vent); stroke:var(--csf-tissue); stroke-width:1; opacity:.82 }
+.csf-inset .csf-plexus { fill:none; stroke:var(--csf-plexus); stroke-width:2; stroke-linecap:round }
+.csf-inset .csf-front { fill:none; stroke:var(--csf-front); stroke-width:3.4; stroke-linecap:round; stroke-dashoffset:0 }
+.csf-inset .csf-sinus { fill:var(--csf-sinus); opacity:.85 }
+.csf-inset .csf-villus { fill:none; stroke:var(--csf-sinus); stroke-width:1.8; stroke-linejoin:round }
+.csf-panel .csf-inset text { font-size:9px; fill:var(--p-muted); font-weight:600 }
+.csf-lesson .csf-pin { --leader:16px; transform:translate(var(--leader),calc(-50% + var(--pin-offset))); font-size:12px }
+.csf-lesson .csf-pin.pin-left { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))) }
+.csf-lesson .csf-pin::before { width:calc(var(--leader) - 6px); pointer-events:none }
+@media(max-width:699px) and (orientation:portrait) { .csf-lesson .csf-pin { --leader:10px; font-size:11px }
+  /* The fourth-ventricle label sits near the right edge on a phone, so it is drawn to the left there. */
+  .csf-lesson .csf-pin[data-organ="第四脑室"] { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))) }
+  .csf-lesson .csf-pin[data-organ="第四脑室"]::before { right:auto; left:100% } }
+@media(orientation:landscape) and (max-height:400px) { .studio.csf-lesson { min-height:0; height:100dvh; } }
+@media(prefers-color-scheme:dark) { .csf-panel { --csf-vent:#5f7ea8; --csf-plexus:#a87a8c; --csf-front:#9fd2e8; --csf-sas:#2b3948; --csf-sinus:#a48fc0; --csf-tissue:#b9cdc1 } }

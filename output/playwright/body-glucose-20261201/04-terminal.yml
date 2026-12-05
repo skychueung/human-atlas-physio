@@ -1,0 +1,17 @@
+- main [ref=f1e3]:
+  - generic [ref=f1e63]:
+    - generic "Interactive human anatomy. Drag to orbit, pinch or scroll to zoom, and tap a structure to inspect it." [ref=f1e64]
+    - generic: 小肠
+    - button "点击胰腺开始播放" [ref=f1e65] [cursor=pointer]: 胰腺
+    - generic: 肝脏 · 减少供糖，增加储存
+    - generic: 右股外侧肌 · 摄糖增加
+  - region "人体血流演示" [ref=f1e57]:
+    - text: 原位三维演示 · 餐后血糖
+    - heading "血糖向基础水平回落" [level=2] [ref=f1e71]
+    - paragraph [ref=f1e59]: ● 葡萄糖 ◆ 胰岛素 绿色脉冲＝组织响应
+    - paragraph [ref=f1e60]: 肠道输入渐弱，组织继续摄糖；血糖回落使追加分泌减弱。
+    - text: 路径按模型血管位置简化连接，并非逐血管流速模拟。
+    - generic [ref=f1e61]:
+      - button "重播" [active] [ref=f1e72] [cursor=pointer]
+      - slider "三维播放进度" [ref=f1e68]: "32"
+      - button "退出演示" [ref=f1e62] [cursor=pointer]

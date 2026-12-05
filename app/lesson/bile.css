@@ -1,0 +1,48 @@
+.bile-panel {
+  --ink:#183e3a; --muted:#48635b; --paper:#fffefa; --inset:#f2f6f1; --edge:#bdcec3;
+  --fat:#e5b95f; --rim:#6a4918; --salt:#2c6056; --enzyme:#59477c;
+  position:absolute; z-index:5; left:16px; bottom:max(12px, env(safe-area-inset-bottom));
+  width:min(394px,43vw); max-height:calc(100% - 24px); overflow:auto;
+  padding:14px 16px; border:1px solid var(--edge); border-radius:14px;
+  background:var(--paper); color:var(--ink); box-shadow:0 5px 25px #183e2c16;
+}
+.bile-panel header,.bile-panel button,.bile-controls,.secretion-key,.secretion-key span { display:flex; align-items:center; }
+.bile-panel header { justify-content:space-between; color:var(--muted); font-size:12px; font-weight:650; }
+.bile-panel header b { margin:0 4px; }
+.bile-panel button { justify-content:center; gap:4px; background:var(--paper); color:var(--ink); border:1px solid var(--edge); padding:6px 8px; font:650 12px/1.35 system-ui,sans-serif; }
+.bile-panel header button { padding:4px; border:0; }
+.bile-panel h2 { margin:4px 0; color:var(--ink); font:650 clamp(17px,1.7vw,23px)/1.3 system-ui,sans-serif; }
+.bile-copy { margin:0; font-size:13px; line-height:1.5; }
+.bile-inset { display:grid; grid-template-columns:1fr 1.13fr; background:var(--inset); border:1px solid var(--edge); border-radius:9px; margin:8px 0; padding:7px 0; }
+.bile-inset figure { margin:0; min-width:0; display:flex; flex-direction:column; align-items:center; text-align:center; }
+.bile-inset figure+figure { border-left:1px solid var(--edge); }
+.bile-inset figcaption,.bile-inset small { padding:0 3px; font-size:12px; line-height:1.4; }
+.bile-inset figcaption { font-weight:650; }.bile-inset small { color:var(--muted); }
+.bile-inset svg { width:100%; height:66px; }
+.fat-drop { fill:var(--fat); stroke:var(--rim); stroke-width:1.6px; }
+.bile-salts,.glycerol,.ester-bond,.acyl-chain { fill:none; stroke-linecap:round; stroke-linejoin:round; }
+.bile-salts { stroke:var(--salt); stroke-width:2.4; }.bound-lipase { fill:var(--enzyme); }
+.glycerol,.ester-bond { stroke:var(--ink); stroke-width:3; }.acyl-chain { stroke:var(--rim); stroke-width:3.3; }
+.backbone-site { fill:var(--ink); }.acid-end { fill:var(--paper); stroke:var(--rim); stroke-width:2; }
+.secretion-key { gap:12px; margin:4px 0; color:var(--muted); font-size:12px; }
+.secretion-key span { gap:5px; }.secretion-key i { width:8px; height:8px; display:inline-block; }
+.biliary-mark { border-radius:50%; background:#67500f; }.pancreatic-mark { transform:rotate(45deg); background:#544578; }
+.bile-panel nav { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:2px; margin:8px 0; }
+.bile-panel nav button { padding:5px 0; border:0; border-top:3px solid var(--edge); border-radius:0; font-size:11px; }
+.bile-panel nav [aria-current] { border-color:var(--ink); }
+.bile-controls { gap:6px; }.bile-panel .bile-primary { background:#28574b; color:white; border-color:#28574b; }
+.bile-controls input { min-width:34px; flex:1; accent-color:#34695b; }.bile-controls output { font-size:11px; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.bile-panel footer { margin:7px 0 0; font:500 11px/1.4 system-ui,sans-serif; color:var(--muted); }.bile-panel footer a { color:inherit; text-decoration:underline; }
+.bile-lesson .bile-pin { --leader:18px; font-size:12px; transform:translate(var(--leader),calc(-50% + var(--pin-offset))); }
+.bile-lesson .bile-pin.pin-left { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))); }
+.bile-lesson .bile-pin::before { width:var(--leader); right:100%; left:auto; pointer-events:none; }
+.bile-lesson .bile-pin.pin-left::before { left:100%; right:auto; }
+.bile-lesson .bile-pin[data-active="true"] { outline:1px solid #296553; }
+@media (max-width:699px) and (orientation:portrait) {
+  .bile-panel { left:6px; bottom:max(5px, env(safe-area-inset-bottom)); width:calc(100% - 12px); max-height:49dvh; padding:9px 11px; }
+  .bile-copy { font-size:12px; line-height:1.45; }.bile-inset { margin:5px 0; padding:4px 0; }.bile-inset svg { height:55px; }
+  .bile-panel nav { margin:5px 0; }.bile-panel nav button { min-height:26px; }.bile-controls button { min-height:30px; }
+  .bile-lesson .bile-pin { --leader:10px; font-size:11px; }
+}
+@media (orientation:landscape) and (max-height:540px) { .bile-panel { left:5px; bottom:4px; max-height:calc(100% - 8px); padding:8px; } .bile-inset svg { height:50px; } }
+@media (prefers-color-scheme:dark) { .bile-panel { --ink:#eaf3ec; --muted:#c3d6cb; --paper:#1b2521; --inset:#27382e; --edge:#567166; --fat:#bc8e40; --rim:#f2d38f; --salt:#98cfb3; --enzyme:#d1baf1; } .bile-panel .biliary-mark { background:#e9c769; }.bile-panel .pancreatic-mark { background:#d1baf1; } }

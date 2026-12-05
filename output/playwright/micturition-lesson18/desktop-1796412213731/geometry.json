@@ -1,0 +1,122 @@
+{
+  "shell": {
+    "closed": true,
+    "center": [
+      -0.0008,
+      0.888,
+      -0.0076
+    ]
+  },
+  "entryPixels": {
+    "1280x720": {
+      "x": 834,
+      "y": 223,
+      "distance": 0.36,
+      "neck": [
+        883,
+        287
+      ],
+      "opening": [
+        769,
+        646
+      ],
+      "spanPx": 376.7
+    },
+    "375x812": {
+      "x": 181,
+      "y": 145,
+      "distance": 0.6354782608695652,
+      "neck": [
+        212,
+        182
+      ],
+      "opening": [
+        142,
+        402
+      ],
+      "spanPx": 230.9
+    }
+  },
+  "clockSamples": 3001,
+  "phases": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "checkpoints": [
+    {
+      "at": 0,
+      "volume": 0,
+      "detrusor": 0,
+      "internal": 0,
+      "external": 0,
+      "bolus": 0,
+      "phase": 0
+    },
+    {
+      "at": 5,
+      "volume": 0.22,
+      "detrusor": 0,
+      "internal": 0,
+      "external": 0,
+      "bolus": 0,
+      "phase": 1
+    },
+    {
+      "at": 10,
+      "volume": 0.22,
+      "detrusor": 0,
+      "internal": 0,
+      "external": 0,
+      "bolus": 0,
+      "phase": 2
+    },
+    {
+      "at": 14,
+      "volume": 0.22,
+      "detrusor": 1,
+      "internal": 1,
+      "external": 0,
+      "bolus": 0,
+      "phase": 2
+    },
+    {
+      "at": 17,
+      "volume": 0.192,
+      "detrusor": 1,
+      "internal": 1,
+      "external": 0,
+      "bolus": 0,
+      "phase": 3
+    },
+    {
+      "at": 20,
+      "volume": 0.092,
+      "detrusor": 1,
+      "internal": 1,
+      "external": 1,
+      "bolus": 0.259,
+      "phase": 3
+    },
+    {
+      "at": 24,
+      "volume": 0,
+      "detrusor": 0,
+      "internal": 0,
+      "external": 0,
+      "bolus": 1,
+      "phase": 4
+    },
+    {
+      "at": 30,
+      "volume": 0,
+      "detrusor": 0,
+      "internal": 0,
+      "external": 0,
+      "bolus": 1,
+      "phase": 4
+    }
+  ]
+}

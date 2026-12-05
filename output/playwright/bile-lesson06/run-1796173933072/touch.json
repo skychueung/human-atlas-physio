@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "hit": {
+    "x": 99,
+    "y": 218,
+    "target": "CANVAS",
+    "width": 375,
+    "height": 812,
+    "maxTouchPoints": 1
+  },
+  "state": {
+    "time": 25,
+    "bonds": 2,
+    "freeAcids": 1,
+    "caption": "二酰甘油 + 1 份游离脂肪酸",
+    "pointerType": "touch",
+    "overflow": false
+  },
+  "exit": true
+}

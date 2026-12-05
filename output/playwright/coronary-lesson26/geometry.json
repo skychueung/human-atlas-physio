@@ -1,0 +1,218 @@
+{
+  "parts": {
+    "FJ2737": {
+      "id": "FJ2737",
+      "concept": "FMA3855",
+      "vertices": 121,
+      "triangles": 204
+    },
+    "FJ2631": {
+      "id": "FJ2631",
+      "concept": "FMA74912",
+      "vertices": 356,
+      "triangles": 666
+    },
+    "FJ2649": {
+      "id": "FJ2649",
+      "concept": "FMA3895",
+      "vertices": 325,
+      "triangles": 646
+    },
+    "FJ2678": {
+      "id": "FJ2678",
+      "concept": "FMA4713",
+      "vertices": 289,
+      "triangles": 462
+    },
+    "FJ2656": {
+      "id": "FJ2656",
+      "concept": "FMA4707",
+      "vertices": 322,
+      "triangles": 608
+    },
+    "FJ2655": {
+      "id": "FJ2655",
+      "concept": "FMA4706",
+      "vertices": 319,
+      "triangles": 602
+    },
+    "FJ2422": {
+      "id": "FJ2422",
+      "concept": "FMA9466",
+      "vertices": 749,
+      "triangles": 1468
+    },
+    "FJ2424": {
+      "id": "FJ2424",
+      "concept": "FMA11359",
+      "vertices": 697,
+      "triangles": 1286
+    },
+    "FJ3413": {
+      "id": "FJ3413",
+      "concept": "FMA3736",
+      "vertices": 225,
+      "triangles": 388
+    },
+    "FJ2428": {
+      "id": "FJ2428",
+      "concept": "FMA13884",
+      "vertices": 5903,
+      "triangles": 8236
+    }
+  },
+  "route": {
+    "points": 50,
+    "apexFraction": 0.5336,
+    "sinusFraction": 0.9918,
+    "totalLength": 0.2536
+  },
+  "pixels": {
+    "1280x720": {
+      "distance": 0.21,
+      "entry": [
+        760,
+        149,
+        9
+      ],
+      "vein": [
+        744,
+        439,
+        9
+      ],
+      "sinus": [
+        721,
+        389,
+        9
+      ]
+    },
+    "375x812": {
+      "distance": 0.3538,
+      "entry": [
+        135,
+        112,
+        9
+      ],
+      "vein": [
+        118,
+        295,
+        9
+      ],
+      "sinus": [
+        101,
+        261,
+        9
+      ]
+    }
+  },
+  "clockSamples": 3201,
+  "phases": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "checkpoints": [
+    {
+      "at": 0,
+      "phase": 0,
+      "supply": 0,
+      "exchange": 0,
+      "drain": 0,
+      "absorb": 0,
+      "route": 0
+    },
+    {
+      "at": 4,
+      "phase": 0,
+      "supply": 0,
+      "exchange": 0,
+      "drain": 0,
+      "absorb": 0,
+      "route": 0
+    },
+    {
+      "at": 8,
+      "phase": 1,
+      "supply": 0.074,
+      "exchange": 0,
+      "drain": 0,
+      "absorb": 0,
+      "route": 0.04
+    },
+    {
+      "at": 12,
+      "phase": 2,
+      "supply": 0.5,
+      "exchange": 0,
+      "drain": 0,
+      "absorb": 0,
+      "route": 0.267
+    },
+    {
+      "at": 16,
+      "phase": 2,
+      "supply": 0.926,
+      "exchange": 0,
+      "drain": 0,
+      "absorb": 0,
+      "route": 0.494
+    },
+    {
+      "at": 20,
+      "phase": 3,
+      "supply": 1,
+      "exchange": 0.259,
+      "drain": 0,
+      "absorb": 0,
+      "route": 0.534
+    },
+    {
+      "at": 24,
+      "phase": 3,
+      "supply": 1,
+      "exchange": 1,
+      "drain": 0,
+      "absorb": 0,
+      "route": 0.534
+    },
+    {
+      "at": 26,
+      "phase": 4,
+      "supply": 1,
+      "exchange": 1,
+      "drain": 0.352,
+      "absorb": 0,
+      "route": 0.698
+    },
+    {
+      "at": 28,
+      "phase": 4,
+      "supply": 1,
+      "exchange": 1,
+      "drain": 0.896,
+      "absorb": 0,
+      "route": 0.951
+    },
+    {
+      "at": 30,
+      "phase": 4,
+      "supply": 1,
+      "exchange": 1,
+      "drain": 1,
+      "absorb": 0.5,
+      "route": 1
+    },
+    {
+      "at": 32,
+      "phase": 4,
+      "supply": 1,
+      "exchange": 1,
+      "drain": 1,
+      "absorb": 1,
+      "route": 1
+    }
+  ],
+  "maxSurfaceOffset": 0.001322
+}

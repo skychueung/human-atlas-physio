@@ -1,0 +1,13 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - generic "Interactive human anatomy. Drag to orbit, pinch or scroll to zoom, and tap a structure to inspect it." [ref=e19]
+    - button "点击右股外侧肌开始播放" [ref=e20] [cursor=pointer]: 右股外侧肌 · 点击播放
+  - region "骨骼肌兴奋收缩耦联" [ref=e12]:
+    - text: 415 基础机制 / 右股外侧肌
+    - heading "点击右侧大腿的股外侧肌开始" [level=2] [ref=e13]
+    - paragraph [ref=e14]: 在原位人体上看一次兴奋、收缩和舒张。可旋转观察，或点击肌肉旁的标签。
+    - generic [ref=e15]:
+      - text: 神经支走行、局部形变与时间均为教学示意。
+      - link "教材依据 ↗" [ref=e16] [cursor=pointer]:
+        - /url: https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation
+    - button "退出演示" [ref=e18] [cursor=pointer]

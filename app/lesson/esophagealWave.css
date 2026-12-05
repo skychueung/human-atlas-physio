@@ -1,0 +1,8 @@
+.swallow-panel {--bolus:#006293;--wave:#a34812;--channel:#e4ece5}.swallow-panel h2 {text-wrap:balance}.swallow-panel footer a {white-space:nowrap}
+.sw-channel {fill:var(--channel)}.sw-wall,.sw-direction,.sw-gate path,.sw-wave,.sw-station {fill:none;stroke-linejoin:round;stroke-linecap:round}
+.sw-wall,.sw-direction {stroke:var(--p-muted);stroke-width:1.8}.sw-wave {stroke:var(--wave);stroke-width:3}.sw-bolus {fill:var(--bolus)}.sw-gate path {stroke:var(--p-ink);stroke-width:2.2}.sw-station {stroke:var(--p-muted);stroke-width:1;stroke-dasharray:2 2}
+.swallow-lesson .swallow-pin {--leader:23px;--gap:9px;transform:translate(var(--leader),calc(-50% + var(--pin-offset)));font-size:12px}.swallow-lesson .swallow-pin.pin-left {transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset)))}.swallow-lesson .swallow-pin::before {width:calc(var(--leader) - var(--gap));pointer-events:none}
+.swallow-lesson .swallow-pin[data-organ="下括约区"] {--leader:35px;--gap:21px}
+@media(max-width:699px) and (orientation:portrait){.swallow-lesson .swallow-pin {--leader:14px;--gap:5px;font-size:11px}.swallow-lesson .swallow-pin[data-organ="下括约区"] {--leader:20px;--gap:12px}}
+@media(orientation:landscape) and (max-height:400px){.studio.swallow-lesson {height:100dvh;min-height:0}}
+@media(prefers-color-scheme:dark){.swallow-panel {--bolus:#82c9f3;--wave:#ffb685;--channel:#34483e}}

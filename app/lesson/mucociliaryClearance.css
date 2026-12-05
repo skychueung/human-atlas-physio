@@ -1,0 +1,13 @@
+.muco-panel { --muc-wall:#d8dcc8; --muc-layer:#cfe0ea; --muc-piece:#8fb0c8; --muc-cilia:#2f5d4f; --muc-dust:#8a5a2b; }
+.muco-panel footer a { white-space:nowrap; }
+.muc-wall { fill:var(--muc-wall); stroke:var(--p-edge); stroke-width:1; }
+.muc-layer { fill:var(--muc-layer); opacity:.55; }
+.muc-piece { fill:var(--muc-piece); opacity:.95; }
+.muc-cilia { stroke:var(--muc-cilia); stroke-width:1.6; stroke-linecap:round; }
+.muc-dust { fill:var(--muc-dust); stroke:var(--p-paper); stroke-width:1; }
+.muco-lesson .muco-pin { --leader:19px; transform:translate(var(--leader),calc(-50% + var(--pin-offset))); font-size:12px; }
+.muco-lesson .muco-pin.pin-left { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))); }
+.muco-lesson .muco-pin::before { width:calc(var(--leader) - 7px); pointer-events:none; }
+@media(max-width:699px) and (orientation:portrait) { .muco-lesson .muco-pin { --leader:13px; font-size:11px; } }
+@media(orientation:landscape) and (max-height:400px) { .studio.muco-lesson { min-height:0; height:100dvh; } }
+@media(prefers-color-scheme:dark) { .muco-panel { --muc-wall:#3f4a40; --muc-layer:#33414a; --muc-piece:#a9c2df; --muc-cilia:#bfe0d0; --muc-dust:#e5c470; } }

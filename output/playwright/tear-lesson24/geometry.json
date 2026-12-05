@@ -1,0 +1,173 @@
+{
+  "parts": {
+    "FJ1299": {
+      "id": "FJ1299",
+      "concept": "FMA59103",
+      "vertices": 741,
+      "triangles": 1444
+    },
+    "FJ1289": {
+      "id": "FJ1289",
+      "concept": "FMA58240",
+      "vertices": 1209,
+      "triangles": 1576
+    },
+    "FJ1298": {
+      "id": "FJ1298",
+      "concept": "FMA59583",
+      "vertices": 347,
+      "triangles": 590
+    },
+    "FJ1309": {
+      "id": "FJ1309",
+      "concept": "FMA59546",
+      "vertices": 188,
+      "triangles": 372
+    },
+    "FJ1302": {
+      "id": "FJ1302",
+      "concept": "FMA59556",
+      "vertices": 217,
+      "triangles": 424
+    },
+    "FJ3263": {
+      "id": "FJ3263",
+      "concept": "FMA54738",
+      "vertices": 435,
+      "triangles": 662
+    }
+  },
+  "route": {
+    "points": 16,
+    "punctum": 0.487,
+    "sac": 0.19
+  },
+  "pixels": {
+    "1280x720": {
+      "distance": 0.095,
+      "gland": [
+        1054,
+        212,
+        9
+      ],
+      "cornea": [
+        942,
+        301,
+        9
+      ],
+      "duct": [
+        719,
+        645,
+        6
+      ]
+    },
+    "375x812": {
+      "distance": 0.1677,
+      "gland": [
+        322,
+        135,
+        9
+      ],
+      "cornea": [
+        248,
+        193,
+        9
+      ],
+      "duct": [
+        104,
+        418,
+        6
+      ]
+    }
+  },
+  "clockSamples": 3001,
+  "phases": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "checkpoints": [
+    {
+      "at": 0,
+      "phase": 0,
+      "flow": 0,
+      "duct": 0,
+      "sac": 0,
+      "dust": null
+    },
+    {
+      "at": 4,
+      "phase": 0,
+      "flow": 0,
+      "duct": 0,
+      "sac": 0,
+      "dust": null
+    },
+    {
+      "at": 8,
+      "phase": 1,
+      "flow": 0,
+      "duct": 0,
+      "sac": 0,
+      "dust": 0
+    },
+    {
+      "at": 12,
+      "phase": 2,
+      "flow": 0.064,
+      "duct": 0,
+      "sac": 0,
+      "dust": 0.064
+    },
+    {
+      "at": 16,
+      "phase": 2,
+      "flow": 0.442,
+      "duct": 0,
+      "sac": 0,
+      "dust": 0.442
+    },
+    {
+      "at": 20,
+      "phase": 3,
+      "flow": 0.865,
+      "duct": 0,
+      "sac": 0.896,
+      "dust": 0.865
+    },
+    {
+      "at": 24,
+      "phase": 4,
+      "flow": 1,
+      "duct": 0.055,
+      "sac": 0.844,
+      "dust": 1
+    },
+    {
+      "at": 26,
+      "phase": 4,
+      "flow": 1,
+      "duct": 0.394,
+      "sac": 0.156,
+      "dust": 1
+    },
+    {
+      "at": 28,
+      "phase": 4,
+      "flow": 1,
+      "duct": 0.802,
+      "sac": 0,
+      "dust": 1
+    },
+    {
+      "at": 30,
+      "phase": 4,
+      "flow": 1,
+      "duct": 1,
+      "sac": 0,
+      "dust": 1
+    }
+  ]
+}

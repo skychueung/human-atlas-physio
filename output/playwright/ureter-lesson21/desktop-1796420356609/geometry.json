@@ -1,0 +1,184 @@
+{
+  "part": {
+    "id": "FJ3144",
+    "name": "Left ureter",
+    "concept": "FMA15572",
+    "vertices": 441,
+    "triangles": 760
+  },
+  "path": {
+    "length": 0.174,
+    "points": 21,
+    "samples": 472,
+    "outside": 0,
+    "minRadius": 0.0007,
+    "maxRadius": 0.004
+  },
+  "anchors": {
+    "pelvis": 0.000056,
+    "mid": 0.000072,
+    "bladder": 0.000059
+  },
+  "pixels": {
+    "1280x720": {
+      "distance": 0.45,
+      "pelvis": [
+        860,
+        156
+      ],
+      "mid": [
+        821,
+        347
+      ],
+      "bladder": [
+        831,
+        634
+      ]
+    },
+    "375x812": {
+      "distance": 0.8049,
+      "pelvis": [
+        197,
+        101
+      ],
+      "mid": [
+        173,
+        222
+      ],
+      "bladder": [
+        179,
+        404
+      ]
+    }
+  },
+  "clockSamples": 3001,
+  "phases": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "checkpoints": [
+    {
+      "at": 0,
+      "phase": 0,
+      "s": 1,
+      "travel": 0,
+      "ring": 1,
+      "squeeze": 0,
+      "valve": 0,
+      "entry": 0
+    },
+    {
+      "at": 3,
+      "phase": 0,
+      "s": 1,
+      "travel": 0,
+      "ring": 1,
+      "squeeze": 0,
+      "valve": 0,
+      "entry": 0
+    },
+    {
+      "at": 6,
+      "phase": 1,
+      "s": 1,
+      "travel": 0,
+      "ring": 1,
+      "squeeze": 0,
+      "valve": 0,
+      "entry": 0
+    },
+    {
+      "at": 9,
+      "phase": 1,
+      "s": 0.939,
+      "travel": 0.061,
+      "ring": 1,
+      "squeeze": 1,
+      "valve": 0,
+      "entry": 0
+    },
+    {
+      "at": 12,
+      "phase": 2,
+      "s": 0.784,
+      "travel": 0.216,
+      "ring": 0.924,
+      "squeeze": 1,
+      "valve": 0,
+      "entry": 0
+    },
+    {
+      "at": 15,
+      "phase": 2,
+      "s": 0.575,
+      "travel": 0.425,
+      "ring": 0.715,
+      "squeeze": 1,
+      "valve": 0,
+      "entry": 0
+    },
+    {
+      "at": 18,
+      "phase": 3,
+      "s": 0.352,
+      "travel": 0.648,
+      "ring": 0.492,
+      "squeeze": 1,
+      "valve": 0,
+      "entry": 0
+    },
+    {
+      "at": 21,
+      "phase": 3,
+      "s": 0.156,
+      "travel": 0.844,
+      "ring": 0.296,
+      "squeeze": 1,
+      "valve": 0,
+      "entry": 0
+    },
+    {
+      "at": 24,
+      "phase": 4,
+      "s": 0.028,
+      "travel": 0.972,
+      "ring": 0.168,
+      "squeeze": 1,
+      "valve": 1,
+      "entry": 0
+    },
+    {
+      "at": 26,
+      "phase": 4,
+      "s": 0,
+      "travel": 1,
+      "ring": 0.14,
+      "squeeze": 0.844,
+      "valve": 1,
+      "entry": 0.5
+    },
+    {
+      "at": 28,
+      "phase": 4,
+      "s": 0,
+      "travel": 1,
+      "ring": 0.14,
+      "squeeze": 0.156,
+      "valve": 0.259,
+      "entry": 1
+    },
+    {
+      "at": 30,
+      "phase": 4,
+      "s": 0,
+      "travel": 1,
+      "ring": 0.14,
+      "squeeze": 0,
+      "valve": 0,
+      "entry": 1
+    }
+  ]
+}

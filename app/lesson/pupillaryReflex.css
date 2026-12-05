@@ -1,0 +1,12 @@
+.pupil-panel {--p-ray:#92500a;--p-iris:#82a195;--p-pupil:#162627}
+.pupil-sclera,.pupil-relay {fill:var(--p-paper);stroke:var(--p-muted);stroke-width:1.5}.pupil-iris {fill:var(--p-iris)}.pupil-opening {fill:var(--p-pupil)}
+.pupil-light,.pupil-signal {fill:none;stroke:var(--p-ray);stroke-width:2;stroke-linecap:round}.pupil-signal {stroke:var(--p-accent)}.pupil-signal.afferent {stroke-dasharray:4 3}.pupil-tip,.pupil-signal circle {fill:var(--p-accent)}
+.pupil-lesson .pupil-pin {--leader:13px;transform:translate(var(--leader),-50%);font-size:12px}.pupil-lesson .pupil-pin.pin-left {transform:translate(calc(-100% - var(--leader)),-50%)}.pupil-lesson .pupil-pin::before {width:var(--leader);pointer-events:none}
+.pupil-lesson .pupil-pin[data-organ="中脑"] {transform:translate(-50%,calc(-100% - 14px))}.pupil-lesson .pupil-pin[data-organ="中脑"]::before {top:100%;right:50%;width:0;height:14px;border:0;border-left:1px solid #68867b}
+@media(max-width:699px) and (orientation:portrait){
+  .pupil-lesson .pupil-pin {--leader:8px;font-size:11px}
+  .pupil-lesson .pupil-pin:is([data-organ="右虹膜"],[data-organ="左虹膜"]) {--stem:72%;transform:translate(calc(0% - var(--stem)),30px)}
+  .pupil-lesson .pupil-pin[data-organ="右虹膜"] {--stem:28%}
+  .pupil-lesson .pupil-pin:is([data-organ="右虹膜"],[data-organ="左虹膜"])::before {top:auto;bottom:100%;left:var(--stem);right:auto;height:30px;width:0;border:0;border-left:1px solid #68867b}
+}
+@media(prefers-color-scheme:dark){.pupil-panel {--p-ray:#efbc77}.pupil-sclera {fill:#e8efe9}}

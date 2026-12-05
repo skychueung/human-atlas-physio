@@ -1,0 +1,16 @@
+{
+  "check": "Reproject rendered contraction-band pixels onto the original esophageal wall triangles",
+  "status": "passed",
+  "mesh": "FJ2563",
+  "viewport": [1280, 720],
+  "crop": {"x": 775, "y": 102, "width": 100, "height": 410},
+  "projectedAnchorsRoundedToCssPixels": {"esophagus": [813, 195], "lowerSphincterRegion": [828, 489], "stomach": [921, 578]},
+  "method": "Select rendered copper pixels within 4 channel levels of sRGB (163,72,18). Project rays from the center and four quarter-pixel sample sites through the independently reconstructed lesson camera. A match requires a hit on an original FJ2563 triangle within 0.0026 world units of swallowFrame(time).waveY. The camera's rounded projections must match all three measured canvas anchors. Every selected pixel must match at least once.",
+  "stages": [
+    {"time": 9, "image": "wall-upper.png", "selectedPixels": 224, "onWallAtWaveHeight": 224},
+    {"time": 17, "image": "wall-middle.png", "selectedPixels": 189, "onWallAtWaveHeight": 189},
+    {"time": 22.1, "image": "wall-distal.png", "selectedPixels": 240, "onWallAtWaveHeight": 240}
+  ],
+  "baselineImage": "wall-at-rest.png",
+  "captureNote": "The separate initial resting-tissue color comparison undercounted the pale distal wall. This geometry check uses the same untouched images and does not use resting tissue color as a mask. These are paused stage observations. The uninterrupted natural playback is recorded separately."
+}

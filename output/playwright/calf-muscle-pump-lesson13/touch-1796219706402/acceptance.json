@@ -1,0 +1,13 @@
+{
+  "dir": "output/playwright/calf-muscle-pump-lesson13/touch-1796219706402",
+  "mode": "touch",
+  "errors": [
+    "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+    "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+  ],
+  "samples": {},
+  "regressions": [],
+  "previousCanvas": {},
+  "status": "failed",
+  "failure": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('canvas') to be visible\u001b[22m\n"
+}

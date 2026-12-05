@@ -1,0 +1,32 @@
+{
+  "dir": "output/playwright/esophageal-wave-lesson11/desktop-1796185647079",
+  "mode": "desktop",
+  "check": "pause, orbit, replay, keyboard and same-page camera restoration",
+  "replayAt": 0.3,
+  "pause": {
+    "t": 6,
+    "holdMs": 1150,
+    "sameState": true,
+    "samePixels": true
+  },
+  "orbit": {
+    "before": [
+      812.633,
+      195.316
+    ],
+    "after": [
+      785.37,
+      215.574
+    ],
+    "held": true
+  },
+  "seek": {
+    "five": 30,
+    "two": 9,
+    "end": 32,
+    "right": 0.1
+  },
+  "restored": true,
+  "sameCanvas": true,
+  "status": "passed"
+}

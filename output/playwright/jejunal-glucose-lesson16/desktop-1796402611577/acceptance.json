@@ -1,0 +1,870 @@
+{
+  "mode": "desktop",
+  "dir": "output/playwright/jejunal-glucose-lesson16/desktop-1796402611577",
+  "errors": [],
+  "samples": {
+    "rest": {
+      "section": {
+        "t": 2,
+        "phase": 0,
+        "place": "lumen",
+        "gx": 30,
+        "title": "一个肠腔葡萄糖，面对一层上皮",
+        "sglt": "0",
+        "glut": "0",
+        "pump": "0",
+        "sodium": null
+      },
+      "body": {
+        "glucose": {
+          "pixels": 211,
+          "centroid": [
+            844.4834123222748,
+            359.6492890995261
+          ]
+        },
+        "membrane": {
+          "pixels": 494,
+          "centroid": [
+            1011.4817813765183,
+            368.5566801619433
+          ]
+        },
+        "sglt": {
+          "pixels": 0,
+          "centroid": null
+        },
+        "glut": {
+          "pixels": 0,
+          "centroid": null
+        },
+        "pump": {
+          "pixels": 0,
+          "centroid": null
+        },
+        "sodium": {
+          "pixels": 0,
+          "centroid": null
+        }
+      },
+      "fraction": -0.0025100895603706254
+    },
+    "enter": {
+      "section": {
+        "t": 8,
+        "phase": 1,
+        "place": "lumen",
+        "gx": 59.055592053168034,
+        "title": "SGLT1 让葡萄糖与 Na⁺ 同向进入",
+        "sglt": "1",
+        "glut": "0",
+        "pump": "0",
+        "sodium": "enter"
+      },
+      "body": {
+        "glucose": {
+          "pixels": 210,
+          "centroid": [
+            932.5428571428572,
+            362.9714285714286
+          ]
+        },
+        "membrane": {
+          "pixels": 494,
+          "centroid": [
+            1011.4817813765183,
+            368.5566801619433
+          ]
+        },
+        "sglt": {
+          "pixels": 64,
+          "centroid": [
+            998.734375,
+            368.734375
+          ]
+        },
+        "glut": {
+          "pixels": 0,
+          "centroid": null
+        },
+        "pump": {
+          "pixels": 0,
+          "centroid": null
+        },
+        "sodium": {
+          "pixels": 119,
+          "centroid": [
+            931.6302521008404,
+            374.5378151260504
+          ]
+        }
+      },
+      "fraction": 0.4104824053410175
+    },
+    "cytosol": {
+      "section": {
+        "t": 10.6,
+        "phase": 1,
+        "place": "cytosol",
+        "gx": 137,
+        "title": "SGLT1 让葡萄糖与 Na⁺ 同向进入",
+        "sglt": "1",
+        "glut": "0",
+        "pump": "0",
+        "sodium": null
+      },
+      "body": {
+        "glucose": {
+          "pixels": 300,
+          "centroid": [
+            1012.3833333333333,
+            368.8333333333333
+          ]
+        },
+        "membrane": {
+          "pixels": 494,
+          "centroid": [
+            1011.4817813765183,
+            368.5566801619433
+          ]
+        },
+        "sglt": {
+          "pixels": 64,
+          "centroid": [
+            998.734375,
+            368.734375
+          ]
+        },
+        "glut": {
+          "pixels": 0,
+          "centroid": null
+        },
+        "pump": {
+          "pixels": 0,
+          "centroid": null
+        },
+        "sodium": {
+          "pixels": 0,
+          "centroid": null
+        }
+      },
+      "fraction": 0.7856799156285018
+    },
+    "pump": {
+      "section": {
+        "t": 14,
+        "phase": 2,
+        "place": "cytosol",
+        "gx": 137,
+        "title": "Na⁺/K⁺ 泵维持低胞内 Na⁺",
+        "sglt": "0",
+        "glut": "0",
+        "pump": "1",
+        "sodium": "pump"
+      },
+      "body": {
+        "glucose": {
+          "pixels": 300,
+          "centroid": [
+            1012.3833333333333,
+            368.8333333333333
+          ]
+        },
+        "membrane": {
+          "pixels": 413,
+          "centroid": [
+            1008.0217917675545,
+            371.6876513317191
+          ]
+        },
+        "sglt": {
+          "pixels": 0,
+          "centroid": null
+        },
+        "glut": {
+          "pixels": 0,
+          "centroid": null
+        },
+        "pump": {
+          "pixels": 372,
+          "centroid": [
+            1028.260752688172,
+            350.31720430107526
+          ]
+        },
+        "sodium": {
+          "pixels": 140,
+          "centroid": [
+            1032.0714285714287,
+            350.5
+          ]
+        }
+      },
+      "fraction": 0.7856799156285018
+    },
+    "efflux": {
+      "section": {
+        "t": 18.5,
+        "phase": 3,
+        "place": "cytosol",
+        "gx": 167.81576572066328,
+        "title": "GLUT2 让葡萄糖顺浓度离开细胞",
+        "sglt": "0",
+        "glut": "1",
+        "pump": "0",
+        "sodium": null
+      },
+      "body": {
+        "glucose": {
+          "pixels": 307,
+          "centroid": [
+            1020.7100977198697,
+            369.3843648208469
+          ]
+        },
+        "membrane": {
+          "pixels": 433,
+          "centroid": [
+            1009.2055427251732,
+            368.59122401847577
+          ]
+        },
+        "sglt": {
+          "pixels": 0,
+          "centroid": null
+        },
+        "glut": {
+          "pixels": 34,
+          "centroid": [
+            1029.5588235294117,
+            382.9117647058823
+          ]
+        },
+        "pump": {
+          "pixels": 0,
+          "centroid": null
+        },
+        "sodium": {
+          "pixels": 0,
+          "centroid": null
+        }
+      },
+      "fraction": 0.824794304752102
+    },
+    "arrive": {
+      "section": {
+        "t": 23.5,
+        "phase": 4,
+        "place": "interstitium",
+        "gx": 262,
+        "title": "组织液中的葡萄糖可进入绒毛毛细血管",
+        "sglt": "0",
+        "glut": "0",
+        "pump": "0",
+        "sodium": null
+      },
+      "body": {
+        "glucose": {
+          "pixels": 314,
+          "centroid": [
+            1058.0095541401274,
+            371.312101910828
+          ]
+        },
+        "membrane": {
+          "pixels": 494,
+          "centroid": [
+            1011.4817813765183,
+            368.5566801619433
+          ]
+        },
+        "sglt": {
+          "pixels": 0,
+          "centroid": null
+        },
+        "glut": {
+          "pixels": 0,
+          "centroid": null
+        },
+        "pump": {
+          "pixels": 0,
+          "centroid": null
+        },
+        "sodium": {
+          "pixels": 0,
+          "centroid": null
+        }
+      },
+      "fraction": 0.999863341348122
+    },
+    "end": {
+      "section": {
+        "t": 30,
+        "phase": 4,
+        "place": "interstitium",
+        "gx": 262,
+        "title": "葡萄糖已到达组织液，可进入绒毛毛细血管",
+        "sglt": "0",
+        "glut": "0",
+        "pump": "0",
+        "sodium": null
+      },
+      "body": {
+        "glucose": {
+          "pixels": 314,
+          "centroid": [
+            1058.0095541401274,
+            371.312101910828
+          ]
+        },
+        "membrane": {
+          "pixels": 494,
+          "centroid": [
+            1011.4817813765183,
+            368.5566801619433
+          ]
+        },
+        "sglt": {
+          "pixels": 0,
+          "centroid": null
+        },
+        "glut": {
+          "pixels": 0,
+          "centroid": null
+        },
+        "pump": {
+          "pixels": 0,
+          "centroid": null
+        },
+        "sodium": {
+          "pixels": 0,
+          "centroid": null
+        }
+      },
+      "fraction": 0.999863341348122
+    }
+  },
+  "regressions": [
+    {
+      "id": "body-glucose",
+      "organ": "胰腺",
+      "point": null
+    },
+    {
+      "id": "muscle",
+      "organ": "右股外侧肌",
+      "point": {
+        "x": 601,
+        "y": 394,
+        "target": "CANVAS"
+      }
+    },
+    {
+      "id": "kidney",
+      "organ": "右肾",
+      "point": null
+    },
+    {
+      "id": "oxygen",
+      "organ": "右肺",
+      "point": {
+        "x": 619,
+        "y": 215,
+        "target": "CANVAS"
+      }
+    },
+    {
+      "id": "cori",
+      "organ": "右股外侧肌",
+      "point": {
+        "x": 718,
+        "y": 546,
+        "target": "CANVAS"
+      }
+    },
+    {
+      "id": "bile",
+      "organ": "胆囊",
+      "point": null
+    },
+    {
+      "id": "cardiac-cycle",
+      "organ": "左心室腔",
+      "point": null
+    },
+    {
+      "id": "pupillary-reflex",
+      "organ": "右虹膜",
+      "point": null
+    },
+    {
+      "id": "tidal-breath",
+      "organ": "膈肌",
+      "point": null
+    },
+    {
+      "id": "cortisol-feedback",
+      "organ": "右肾上腺",
+      "point": null
+    },
+    {
+      "id": "esophageal-wave",
+      "organ": "食管",
+      "point": null
+    },
+    {
+      "id": "lens-accommodation",
+      "organ": "左晶状体",
+      "point": null
+    },
+    {
+      "id": "calf-muscle-pump",
+      "organ": "左比目鱼肌",
+      "point": null
+    },
+    {
+      "id": "glottal-opening",
+      "organ": "左环杓后肌",
+      "point": null
+    },
+    {
+      "id": "saltatory-conduction",
+      "organ": "左额神经",
+      "point": null
+    }
+  ],
+  "idle": {
+    "viewport": [
+      1280,
+      720
+    ],
+    "overflow": false,
+    "panel": {
+      "left": 16,
+      "right": 410,
+      "top": 555.734375,
+      "bottom": 708
+    },
+    "controls": null,
+    "pins": [
+      {
+        "left": 719,
+        "right": 815.421875,
+        "top": 369.484375,
+        "bottom": 390.484375
+      },
+      {
+        "left": 821,
+        "right": 869,
+        "top": 323.984375,
+        "bottom": 344.984375
+      },
+      {
+        "left": 1028.46875,
+        "right": 1088.46875,
+        "top": 386.90625,
+        "bottom": 407.90625
+      }
+    ]
+  },
+  "anchorLumen": {
+    "x": 845,
+    "y": 360,
+    "target": "CANVAS"
+  },
+  "anchorInter": {
+    "x": 1058,
+    "y": 372,
+    "target": "CANVAS"
+  },
+  "crop": {
+    "x": 800,
+    "y": 315,
+    "width": 303,
+    "height": 102
+  },
+  "natural": {
+    "times": [
+      0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1,
+      1.1,
+      1.2,
+      1.3,
+      1.4,
+      1.5,
+      1.6,
+      1.7,
+      1.8,
+      1.9,
+      2,
+      2.1,
+      2.2,
+      2.3,
+      2.4,
+      2.5,
+      2.6,
+      2.7,
+      2.8,
+      2.9,
+      3,
+      3.1,
+      3.2,
+      3.3,
+      3.4,
+      3.5,
+      3.6,
+      3.7,
+      3.8,
+      3.9,
+      4,
+      4.1,
+      4.2,
+      4.3,
+      4.4,
+      4.5,
+      4.6,
+      4.7,
+      4.8,
+      4.9,
+      5,
+      5.1,
+      5.2,
+      5.3,
+      5.4,
+      5.5,
+      5.6,
+      5.7,
+      5.8,
+      5.9,
+      6,
+      6.1,
+      6.2,
+      6.3,
+      6.4,
+      6.5,
+      6.6,
+      6.7,
+      6.8,
+      6.9,
+      7,
+      7.1,
+      7.2,
+      7.3,
+      7.4,
+      7.5,
+      7.6,
+      7.7,
+      7.8,
+      7.9,
+      8,
+      8.1,
+      8.2,
+      8.3,
+      8.4,
+      8.5,
+      8.6,
+      8.7,
+      8.8,
+      8.9,
+      9,
+      9.1,
+      9.2,
+      9.3,
+      9.4,
+      9.5,
+      9.6,
+      9.7,
+      9.8,
+      9.9,
+      10,
+      10.1,
+      10.2,
+      10.3,
+      10.4,
+      10.5,
+      10.6,
+      10.7,
+      10.8,
+      10.9,
+      11,
+      11.1,
+      11.2,
+      11.3,
+      11.4,
+      11.5,
+      11.6,
+      11.7,
+      11.8,
+      11.9,
+      12,
+      12.1,
+      12.2,
+      12.3,
+      12.4,
+      12.5,
+      12.6,
+      12.7,
+      12.8,
+      12.9,
+      13,
+      13.1,
+      13.2,
+      13.3,
+      13.4,
+      13.5,
+      13.6,
+      13.7,
+      13.8,
+      13.9,
+      14,
+      14.1,
+      14.2,
+      14.3,
+      14.4,
+      14.5,
+      14.6,
+      14.7,
+      14.8,
+      14.9,
+      15,
+      15.1,
+      15.2,
+      15.3,
+      15.4,
+      15.5,
+      15.6,
+      15.7,
+      15.8,
+      15.9,
+      16,
+      16.1,
+      16.2,
+      16.3,
+      16.4,
+      16.5,
+      16.6,
+      16.7,
+      16.8,
+      16.9,
+      17,
+      17.1,
+      17.2,
+      17.3,
+      17.4,
+      17.5,
+      17.6,
+      17.7,
+      17.8,
+      17.9,
+      18,
+      18.1,
+      18.2,
+      18.3,
+      18.4,
+      18.5,
+      18.6,
+      18.7,
+      18.8,
+      18.9,
+      19,
+      19.1,
+      19.2,
+      19.3,
+      19.4,
+      19.5,
+      19.6,
+      19.7,
+      19.8,
+      19.9,
+      20,
+      20.1,
+      20.2,
+      20.3,
+      20.4,
+      20.5,
+      20.6,
+      20.7,
+      20.8,
+      20.9,
+      21,
+      21.1,
+      21.2,
+      21.3,
+      21.4,
+      21.5,
+      21.6,
+      21.7,
+      21.8,
+      21.9,
+      22,
+      22.1,
+      22.2,
+      22.3,
+      22.4,
+      22.5,
+      22.6,
+      22.7,
+      22.8,
+      22.9,
+      23,
+      23.1,
+      23.2,
+      23.3,
+      23.4,
+      23.5,
+      23.6,
+      23.7,
+      23.8,
+      23.9,
+      24,
+      24.1,
+      24.2,
+      24.3,
+      24.4,
+      24.5,
+      24.6,
+      24.7,
+      24.8,
+      24.9,
+      25,
+      25.1,
+      25.2,
+      25.3,
+      25.4,
+      25.5,
+      25.6,
+      25.7,
+      25.8,
+      25.9,
+      26,
+      26.1,
+      26.2,
+      26.3,
+      26.4,
+      26.5,
+      26.6,
+      26.7,
+      26.8,
+      26.9,
+      27,
+      27.1,
+      27.2,
+      27.3,
+      27.4,
+      27.5,
+      27.6,
+      27.7,
+      27.8,
+      27.9,
+      28,
+      28.1,
+      28.2,
+      28.3,
+      28.4,
+      28.5,
+      28.6,
+      28.7,
+      28.8,
+      28.9,
+      29,
+      29.1,
+      29.2,
+      29.3,
+      29.4,
+      29.5,
+      29.6,
+      29.7,
+      29.8,
+      29.9,
+      30
+    ],
+    "phases": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "places": [
+      "lumen",
+      "cytosol",
+      "interstitium"
+    ],
+    "sodium": [
+      "enter",
+      "pump"
+    ],
+    "seeks": 0,
+    "pointer": {
+      "type": "mouse",
+      "trusted": true,
+      "target": "CANVAS",
+      "x": 700,
+      "y": 380
+    }
+  },
+  "elapsed": 30.336,
+  "pointer": {
+    "type": "mouse",
+    "trusted": true,
+    "target": "CANVAS",
+    "x": 700,
+    "y": 380
+  },
+  "active": {
+    "viewport": [
+      1280,
+      720
+    ],
+    "overflow": false,
+    "panel": {
+      "left": 16,
+      "right": 410,
+      "top": 293.328125,
+      "bottom": 708
+    },
+    "controls": {
+      "left": 33,
+      "right": 393,
+      "top": 634.921875,
+      "bottom": 672.609375
+    },
+    "pins": [
+      {
+        "left": 719,
+        "right": 779,
+        "top": 369.484375,
+        "bottom": 390.484375
+      },
+      {
+        "left": 821,
+        "right": 869,
+        "top": 323.984375,
+        "bottom": 344.984375
+      },
+      {
+        "left": 1028.46875,
+        "right": 1088.46875,
+        "top": 386.90625,
+        "bottom": 407.90625
+      }
+    ]
+  },
+  "replayAt": 0.3,
+  "pause": {
+    "time": 21.5,
+    "ms": 1100
+  },
+  "sideRestored": true,
+  "searchDetail": true,
+  "status": "passed"
+}

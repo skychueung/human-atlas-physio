@@ -1,0 +1,16 @@
+.hemostasis-panel { --hemo-wall:#9a4a40; --hemo-lumen:#f2ded4; --hemo-cell:#c2413a; --hemo-collagen:#d8b56a; --hemo-platelet:#6b4a86; --hemo-fibrin:#9fb6a8; --hemo-clot:#5c2430; }
+.hemostasis-panel footer a { white-space:nowrap; }
+.hemo-wall { fill:var(--hemo-wall); }
+.hemo-lumen { fill:var(--hemo-lumen); }
+.hemo-gap { fill:var(--p-paper); }
+.hemo-collagen { stroke:var(--hemo-collagen); stroke-width:2.6; stroke-linecap:round; }
+.hemo-cell { fill:var(--hemo-cell); }
+.hemo-platelet { fill:var(--hemo-platelet); stroke:var(--p-paper); stroke-width:.8; }
+.hemo-fibrin { stroke:var(--hemo-fibrin); stroke-linecap:round; }
+.hemo-clot { fill:var(--hemo-clot); stroke:var(--p-paper); stroke-width:1; }
+.hemostasis-lesson .hemostasis-pin { --leader:19px; transform:translate(var(--leader),calc(-50% + var(--pin-offset))); font-size:12px; }
+.hemostasis-lesson .hemostasis-pin.pin-left { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))); }
+.hemostasis-lesson .hemostasis-pin::before { width:calc(var(--leader) - 7px); pointer-events:none; }
+@media(max-width:699px) and (orientation:portrait) { .hemostasis-lesson .hemostasis-pin { --leader:13px; font-size:11px; } }
+@media(orientation:landscape) and (max-height:400px) { .studio.hemostasis-lesson { min-height:0; height:100dvh; } }
+@media(prefers-color-scheme:dark) { .hemostasis-panel { --hemo-wall:#d78a80; --hemo-lumen:#4a3a34; --hemo-cell:#ff9a92; --hemo-collagen:#e5c470; --hemo-platelet:#d3b4ea; --hemo-fibrin:#bfe0d0; --hemo-clot:#c9709f; } }

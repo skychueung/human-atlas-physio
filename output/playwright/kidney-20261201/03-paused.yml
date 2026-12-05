@@ -1,0 +1,26 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - generic "Interactive human anatomy. Drag to orbit, pinch or scroll to zoom, and tap a structure to inspect it." [ref=e19]
+    - generic: 垂体后叶（定位）
+    - button "点击右肾开始播放" [ref=e20] [cursor=pointer]: 右肾
+    - button "点击左肾开始播放" [ref=e21] [cursor=pointer]: 左肾
+  - region "ADH 与集合管" [ref=e12]:
+    - text: 415 基础机制 03 · 人体原位
+    - heading "集合管增加水通道" [level=2] [ref=e22]
+    - paragraph [ref=e14]: ADH 从血侧结合主细胞基底外侧的 V2 受体，经 cAMP–PKA 信号使储存的 AQP2 插入管腔侧膜，而不是把水直接泵入血液。
+    - img "肾内集合管局部放大" [ref=e23]:
+      - generic [ref=e28]: 管腔
+      - generic [ref=e29]: 主细胞
+      - generic [ref=e30]: 间质
+      - generic [ref=e31]: 直小血管
+      - generic [ref=e35]: AQP2
+      - generic [ref=e36]: AQP3/4
+      - generic [ref=e37]: 水流向 →
+    - generic [ref=e15]:
+      - text: ◆ 紫：ADH ● 蓝：水 ｜ 垂体整体定位，路径、比例和时间为示意。
+      - link "机制依据 ↗" [ref=e16] [cursor=pointer]:
+        - /url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4284417/
+    - generic [ref=e17]:
+      - button "继续" [active] [ref=e38] [cursor=pointer]
+      - slider "肾脏演示进度" [ref=e39]: "15"
+      - button "退出演示" [ref=e18] [cursor=pointer]

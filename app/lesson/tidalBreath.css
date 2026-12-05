@@ -1,0 +1,7 @@
+.breath-panel {--air:#195778;--lung:#d9e7df;--dome:#85572e}
+.breath-lung {fill:var(--lung);stroke:var(--p-muted);stroke-width:1.8}.breath-airway,.breath-arrow,.breath-dome,.breath-rail,.breath-ref {fill:none;stroke-linecap:round;stroke-linejoin:round}
+.breath-airway {stroke:var(--p-muted);stroke-width:1.6}.breath-arrow {stroke:var(--air);stroke-width:2.8}.breath-dome {stroke:var(--dome);stroke-width:3.6}
+.breath-rail {stroke:var(--p-edge);stroke-width:3}.breath-ref {stroke:var(--p-muted);stroke-width:1.2;stroke-dasharray:3 3}.breath-pressure {fill:var(--air)}
+.breath-lesson .breath-pin {--leader:20px;transform:translate(var(--leader),-50%);font-size:12px}.breath-lesson .breath-pin.pin-left {transform:translate(calc(-100% - var(--leader)),-50%)}.breath-lesson .breath-pin::before {width:var(--leader);pointer-events:none}
+@media(max-width:699px) and (orientation:portrait){.breath-lesson .breath-pin {--leader:12px;font-size:11px}}
+@media(prefers-color-scheme:dark){.breath-panel {--air:#a2d2ec;--lung:#334c44;--dome:#e5bc91}}

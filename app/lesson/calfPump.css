@@ -1,0 +1,7 @@
+.calf-panel {--calf-blood:#006293;--calf-inlet:#a34812;--calf-lumen:#e2eeed}.calf-panel footer a {white-space:nowrap}
+.calf-channel {fill:var(--calf-lumen)}.calf-wall,.calf-cusps {fill:none;stroke:var(--p-muted);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.calf-cusps {stroke:var(--p-ink);stroke-width:2.6}
+.calf-a {fill:var(--calf-blood);stroke:var(--p-paper);stroke-width:1.2}.calf-b {fill:var(--p-paper);stroke:var(--calf-inlet);stroke-width:2.6;stroke-linejoin:round}
+.calf-lesson .calf-pin {--leader:23px;--gap:7px;transform:translate(var(--leader),calc(-50% + var(--pin-offset)));font-size:12px}.calf-lesson .calf-pin.pin-left {transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset)))}.calf-lesson .calf-pin::before {width:calc(var(--leader) - var(--gap));pointer-events:none}
+@media(max-width:699px) and (orientation:portrait){.calf-lesson .calf-pin {--leader:15px;--gap:6px;font-size:11px}}
+@media(orientation:landscape) and (max-height:400px){.studio.calf-lesson {height:100dvh;min-height:0}}
+@media(prefers-color-scheme:dark){.calf-panel {--calf-blood:#8ed3fa;--calf-inlet:#ffb487;--calf-lumen:#344944}}

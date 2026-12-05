@@ -1,0 +1,208 @@
+{
+  "part": {
+    "id": "FJ2219",
+    "name": "Left brachial artery",
+    "concept": "FMA22692",
+    "vertices": 383,
+    "triangles": 762
+  },
+  "lumen": {
+    "center": [
+      0.1744,
+      1.268,
+      -0.0246
+    ],
+    "radius": 0.0017,
+    "wall": 0.0029,
+    "rayCrossings": {
+      "1,0,0": 1,
+      "-1,0,0": 1,
+      "0,1,0": 1,
+      "0,-1,0": 1,
+      "0,0,1": 1,
+      "0,0,-1": 1
+    },
+    "samples": 369,
+    "outside": 0
+  },
+  "anchors": {
+    "injury": 0.000053,
+    "up": 0.001313,
+    "down": 0.002017
+  },
+  "pixels": {
+    "1280x720": {
+      "distance": 0.075,
+      "injury": [
+        846,
+        360
+      ],
+      "up": [
+        809,
+        218
+      ],
+      "down": [
+        883,
+        502
+      ],
+      "band": {
+        "left": 809,
+        "right": 883,
+        "top": 218,
+        "bottom": 502
+      }
+    },
+    "375x812": {
+      "distance": 0.142,
+      "injury": [
+        188,
+        230
+      ],
+      "up": [
+        167,
+        147
+      ],
+      "down": [
+        210,
+        313
+      ],
+      "band": {
+        "left": 167,
+        "right": 210,
+        "top": 147,
+        "bottom": 313
+      }
+    }
+  },
+  "clockSamples": 3201,
+  "phases": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "checkpoints": [
+    {
+      "at": 0,
+      "phase": 0,
+      "spasm": 0,
+      "platelets": 0,
+      "plateletCount": 0,
+      "fibrin": 0,
+      "clot": 0,
+      "flow": 1,
+      "injuryOpen": 0
+    },
+    {
+      "at": 4,
+      "phase": 0,
+      "spasm": 0,
+      "platelets": 0,
+      "plateletCount": 0,
+      "fibrin": 0,
+      "clot": 0,
+      "flow": 1,
+      "injuryOpen": 0
+    },
+    {
+      "at": 8,
+      "phase": 1,
+      "spasm": 0.741,
+      "platelets": 0,
+      "plateletCount": 0,
+      "fibrin": 0,
+      "clot": 0,
+      "flow": 0.625,
+      "injuryOpen": 1
+    },
+    {
+      "at": 10,
+      "phase": 1,
+      "spasm": 1,
+      "platelets": 0,
+      "plateletCount": 0,
+      "fibrin": 0,
+      "clot": 0,
+      "flow": 0.25,
+      "injuryOpen": 1
+    },
+    {
+      "at": 14,
+      "phase": 2,
+      "spasm": 1,
+      "platelets": 0.104,
+      "plateletCount": 1,
+      "fibrin": 0,
+      "clot": 0,
+      "flow": 0.25,
+      "injuryOpen": 1
+    },
+    {
+      "at": 18,
+      "phase": 2,
+      "spasm": 1,
+      "platelets": 1,
+      "plateletCount": 6,
+      "fibrin": 0,
+      "clot": 0,
+      "flow": 0.25,
+      "injuryOpen": 1
+    },
+    {
+      "at": 21,
+      "phase": 3,
+      "spasm": 1,
+      "platelets": 1,
+      "plateletCount": 6,
+      "fibrin": 0.074,
+      "clot": 0.156,
+      "flow": 0.25,
+      "injuryOpen": 1
+    },
+    {
+      "at": 24,
+      "phase": 3,
+      "spasm": 1,
+      "platelets": 1,
+      "plateletCount": 6,
+      "fibrin": 0.741,
+      "clot": 1,
+      "flow": 0.25,
+      "injuryOpen": 1
+    },
+    {
+      "at": 27,
+      "phase": 4,
+      "spasm": 0.806,
+      "platelets": 1,
+      "plateletCount": 6,
+      "fibrin": 1,
+      "clot": 1,
+      "flow": 0.606,
+      "injuryOpen": 0.352
+    },
+    {
+      "at": 30,
+      "phase": 4,
+      "spasm": 0.306,
+      "platelets": 1,
+      "plateletCount": 6,
+      "fibrin": 1,
+      "clot": 1,
+      "flow": 0.8,
+      "injuryOpen": 0
+    },
+    {
+      "at": 32,
+      "phase": 4,
+      "spasm": 0.25,
+      "platelets": 1,
+      "plateletCount": 6,
+      "fibrin": 1,
+      "clot": 1,
+      "flow": 0.8,
+      "injuryOpen": 0
+    }
+  ]
+}

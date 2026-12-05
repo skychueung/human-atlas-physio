@@ -1,0 +1,152 @@
+{
+  "part": {
+    "id": "FJ2541",
+    "name": "Trachea",
+    "concept": "FMA7394",
+    "vertices": 1172,
+    "triangles": 2196
+  },
+  "panel": {
+    "halfWidth": 0.0055,
+    "halfHeight": 0.034,
+    "onPanel": 192,
+    "onTrachea": 192,
+    "worstBack": 0.0034
+  },
+  "anchors": {
+    "trachea": 0,
+    "cilia": 0,
+    "larynx": 0
+  },
+  "pixels": {
+    "1280x720": {
+      "distance": 0.23,
+      "trachea": [
+        813,
+        521
+      ],
+      "cilia": [
+        865,
+        407
+      ],
+      "larynx": [
+        838,
+        61
+      ],
+      "panelTop": [
+        846,
+        244
+      ],
+      "panelBottom": [
+        842,
+        595
+      ]
+    },
+    "375x812": {
+      "distance": 0.406,
+      "trachea": [
+        167,
+        332
+      ],
+      "cilia": [
+        201,
+        260
+      ],
+      "larynx": [
+        183,
+        43
+      ],
+      "panelTop": [
+        188,
+        156
+      ],
+      "panelBottom": [
+        185,
+        380
+      ]
+    }
+  },
+  "clockSamples": 3001,
+  "phases": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "cohort": {
+    "particles": 6
+  },
+  "checkpoints": [
+    {
+      "at": 0,
+      "phase": 0,
+      "s": 0.26,
+      "landed": 0,
+      "dust0": 0.047
+    },
+    {
+      "at": 4,
+      "phase": 0,
+      "s": 0.26,
+      "landed": 0,
+      "dust0": 0.047
+    },
+    {
+      "at": 8,
+      "phase": 1,
+      "s": 0.26,
+      "landed": 3,
+      "dust0": 0.047
+    },
+    {
+      "at": 12,
+      "phase": 2,
+      "s": 0.26,
+      "landed": 6,
+      "dust0": 0.047
+    },
+    {
+      "at": 16,
+      "phase": 2,
+      "s": 0.364,
+      "landed": 6,
+      "dust0": 0.15
+    },
+    {
+      "at": 20,
+      "phase": 3,
+      "s": 0.597,
+      "landed": 6,
+      "dust0": 0.384
+    },
+    {
+      "at": 24,
+      "phase": 4,
+      "s": 0.846,
+      "landed": 6,
+      "dust0": 0.632
+    },
+    {
+      "at": 26,
+      "phase": 4,
+      "s": 0.939,
+      "landed": 6,
+      "dust0": 0.726
+    },
+    {
+      "at": 28,
+      "phase": 4,
+      "s": 0.993,
+      "landed": 6,
+      "dust0": 0.779
+    },
+    {
+      "at": 30,
+      "phase": 4,
+      "s": 1,
+      "landed": 6,
+      "dust0": 0.787
+    }
+  ]
+}

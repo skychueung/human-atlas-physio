@@ -1,0 +1,108 @@
+{
+  "status": "passed",
+  "samples": {
+    "air": {
+      "gas": {
+        "x": 89.15935516357422,
+        "y": 25.213571548461914
+      },
+      "disc": {
+        "x": 128.75413513183594,
+        "y": 88
+      },
+      "cellInLumen": true,
+      "oxygenInLumen": false,
+      "oxygenInFibre": false,
+      "retained": true
+    },
+    "loaded": {
+      "gas": {
+        "x": 179.2133331298828,
+        "y": 87.21202850341797
+      },
+      "disc": {
+        "x": 173.80606079101562,
+        "y": 88
+      },
+      "cellInLumen": true,
+      "oxygenInLumen": true,
+      "oxygenInFibre": false,
+      "retained": true
+    },
+    "muscleBlood": {
+      "gas": {
+        "x": 136.69338989257812,
+        "y": 42.88125991821289
+      },
+      "disc": {
+        "x": 128.00375366210938,
+        "y": 41
+      },
+      "cellInLumen": true,
+      "oxygenInLumen": true,
+      "oxygenInFibre": false,
+      "retained": true
+    },
+    "interstitium": {
+      "gas": {
+        "x": 170.2222900390625,
+        "y": 73.08087158203125
+      },
+      "disc": {
+        "x": 146.01124572753906,
+        "y": 41
+      },
+      "cellInLumen": true,
+      "oxygenInLumen": false,
+      "oxygenInFibre": false,
+      "retained": true
+    },
+    "muscleFibre": {
+      "gas": {
+        "x": 187.83087158203125,
+        "y": 103.86370086669922
+      },
+      "disc": {
+        "x": 161.02699279785156,
+        "y": 41
+      },
+      "cellInLumen": true,
+      "oxygenInLumen": false,
+      "oxygenInFibre": true,
+      "retained": true
+    },
+    "return": {
+      "gas": {
+        "x": 190,
+        "y": 111
+      },
+      "disc": null,
+      "cellInLumen": null,
+      "oxygenInLumen": false,
+      "oxygenInFibre": true,
+      "retained": false
+    },
+    "end": {
+      "gas": {
+        "x": 190,
+        "y": 111
+      },
+      "disc": null,
+      "cellInLumen": null,
+      "oxygenInLumen": false,
+      "oxygenInFibre": true,
+      "retained": false
+    }
+  },
+  "pageErrors": [],
+  "hit": {
+    "x": 619,
+    "y": 215,
+    "target": "CANVAS"
+  },
+  "pausedAt": "6.2",
+  "naturalEnd": 32,
+  "replay": true,
+  "leftLung": true,
+  "mobileLayout": true
+}

@@ -1,0 +1,146 @@
+{
+  "part": {
+    "id": "FJ3150",
+    "name": "Left lobe of thymus",
+    "concept": "FMA71195",
+    "vertices": 491,
+    "triangles": 824
+  },
+  "disc": {
+    "radius": 0.0055,
+    "onDisc": 192,
+    "onLobe": 192,
+    "frontDistance": 0.0032
+  },
+  "anchors": {
+    "entry": 0.000006
+  },
+  "pixels": {
+    "1280x720": {
+      "distance": 0.115,
+      "thymus": [
+        879,
+        194
+      ],
+      "cortex": [
+        766,
+        359
+      ],
+      "medulla": [
+        916,
+        484
+      ]
+    },
+    "375x812": {
+      "distance": 0.203,
+      "thymus": [
+        210,
+        121
+      ],
+      "cortex": [
+        137,
+        229
+      ],
+      "medulla": [
+        231,
+        306
+      ]
+    }
+  },
+  "clockSamples": 3001,
+  "phases": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "cohort": {
+    "enter": 9,
+    "cortexFail": 4,
+    "medullaFail": 3,
+    "mature": 2
+  },
+  "checkpoints": [
+    {
+      "at": 0,
+      "phase": 0,
+      "entered": 0,
+      "mature": 0,
+      "eliminated": 0,
+      "alive": 0
+    },
+    {
+      "at": 4,
+      "phase": 0,
+      "entered": 0,
+      "mature": 0,
+      "eliminated": 0,
+      "alive": 0
+    },
+    {
+      "at": 8,
+      "phase": 1,
+      "entered": 9,
+      "mature": 0,
+      "eliminated": 0,
+      "alive": 9
+    },
+    {
+      "at": 12,
+      "phase": 2,
+      "entered": 9,
+      "mature": 0,
+      "eliminated": 0,
+      "alive": 9
+    },
+    {
+      "at": 16,
+      "phase": 2,
+      "entered": 9,
+      "mature": 0,
+      "eliminated": 2,
+      "alive": 6
+    },
+    {
+      "at": 20,
+      "phase": 3,
+      "entered": 9,
+      "mature": 0,
+      "eliminated": 4,
+      "alive": 5
+    },
+    {
+      "at": 24,
+      "phase": 4,
+      "entered": 9,
+      "mature": 2,
+      "eliminated": 7,
+      "alive": 2
+    },
+    {
+      "at": 26,
+      "phase": 4,
+      "entered": 9,
+      "mature": 2,
+      "eliminated": 7,
+      "alive": 2
+    },
+    {
+      "at": 28,
+      "phase": 4,
+      "entered": 9,
+      "mature": 2,
+      "eliminated": 7,
+      "alive": 2
+    },
+    {
+      "at": 30,
+      "phase": 4,
+      "entered": 9,
+      "mature": 2,
+      "eliminated": 7,
+      "alive": 2
+    }
+  ]
+}

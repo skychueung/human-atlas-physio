@@ -1,0 +1,71 @@
+.oxygen-lesson {
+  --o2-surface:#fcfcfb; --o2-ink:#203730; --o2-muted:#526a61; --o2-edge:#b8ccc3;
+  --o2-rbc:#e34948; --o2-gas:#2a78d6; --o2-air:#e7f2f6; --o2-lumen:#f9eeee;
+  --o2-wall:#cbaca3; --o2-space:#fbf6ed; --o2-fibre:#eee0d3; --o2-chip:#1d453b;
+}
+.oxygen-panel, .oxygen-lens { color:var(--o2-ink); background:var(--o2-surface); border:1px solid var(--o2-edge); box-shadow:0 5px 25px #183e2c16; }
+.oxygen-panel { position:absolute; z-index:6; bottom:max(14px, env(safe-area-inset-bottom)); left:16px; width:min(355px,calc(100% - 32px)); padding:13px 16px 11px; border-radius:14px; }
+.oxygen-lesson .oxygen-panel button { font:600 12px/1.3 system-ui,sans-serif; background:transparent; color:var(--o2-ink); border:1px solid var(--o2-edge); border-radius:6px; }
+.o2-topline,.o2-controls,.o2-legend,.o2-legend span,.oxygen-panel .o2-transport,.oxygen-panel .o2-replay,.oxygen-panel .o2-exit { display:flex; align-items:center; }
+.o2-topline { justify-content:space-between; gap:8px; color:var(--o2-muted); font-size:12px; font-weight:700; }
+.o2-topline b { color:var(--o2-edge); margin:0 5px; }
+.oxygen-lesson .oxygen-panel .o2-exit { gap:3px; padding:4px 6px; border-color:transparent; color:var(--o2-muted); }
+.o2-status { font-size:10px; letter-spacing:.07em; color:var(--o2-muted); margin-top:6px; }
+.oxygen-lesson .oxygen-panel h2 { margin:2px 0 5px; font:650 clamp(17px,1.65vw,23px)/1.25 system-ui,sans-serif; color:var(--o2-ink); }
+.o2-copy { font-size:13px; line-height:1.55; margin:0 0 7px; }
+.o2-legend { gap:18px; flex-wrap:wrap; font-size:11px; font-weight:600; padding-block:3px; color:var(--o2-ink); }
+.o2-legend span { gap:6px; }
+.o2-rbc-symbol { display:inline-block; width:17px; height:10px; border-radius:50%; border:3px solid var(--o2-rbc); background:#a33639; transform:rotate(-12deg); }
+.o2-pair-symbol { position:relative; display:inline-block; width:15px; height:8px; }
+.o2-pair-symbol::before,.o2-pair-symbol::after { content:''; position:absolute; width:8px; height:8px; border-radius:50%; background:var(--o2-gas); }
+.o2-pair-symbol::after { left:7px; }
+.o2-steps { display:grid; grid-template-columns:repeat(6,1fr); gap:3px; margin:9px 0 8px; }
+.oxygen-lesson .oxygen-panel .o2-steps button { border:0; border-top:3px solid var(--o2-edge); border-radius:0; padding:5px 0 4px; line-height:1.3; font-size:10px; color:var(--o2-muted); white-space:nowrap; }
+.oxygen-lesson .oxygen-panel .o2-steps button[aria-current] { border-top-color:var(--o2-chip); color:var(--o2-ink); font-weight:750; }
+.o2-controls { gap:6px; }
+.oxygen-lesson .oxygen-panel .o2-controls button { padding:7px 9px; gap:3px; white-space:nowrap; }
+.oxygen-lesson .oxygen-panel .o2-transport { color:#fff; background:#245647; border-color:#245647; }
+.o2-controls input { min-width:45px; flex:1; accent-color:#34695b; cursor:pointer; }
+.o2-note { display:block; font-size:10px; color:var(--o2-muted); margin-top:7px; }
+.o2-note a { color:inherit; text-decoration:underline; text-underline-offset:2px; }
+.oxygen-cell-tag,.oxygen-lens,.oxygen-leader { position:absolute; z-index:3; pointer-events:none; }
+.oxygen-cell-tag { top:var(--o2-cell-y); left:var(--o2-cell-x); transform:translate(7px,-115%); font:700 10px/1.4 system-ui,sans-serif; border:1px solid #fff; border-radius:4px; padding:1px 4px; color:#fff; background:#873639; white-space:nowrap; }
+.oxygen-leader { top:var(--o2-anchor-y); left:var(--o2-anchor-x); width:var(--o2-lead); border-top:1.5px dotted #567b74; transform-origin:left center; transform:rotate(var(--o2-angle)); }
+.oxygen-leader::before { content:''; position:absolute; left:-3px; top:-3px; width:6px; height:6px; border-radius:50%; border:1.5px solid #4f6b64; background:#fafbf6; }
+.oxygen-lens { left:var(--o2-lens-x,60%); top:var(--o2-lens-y,20%); width:clamp(209px,22vw,277px); border-radius:10px; overflow:hidden; }
+.oxygen-lens header { display:flex; padding:7px 9px; justify-content:space-between; align-items:center; gap:5px; }
+.oxygen-lens header span,.oxygen-lens p { font-size:10px; color:var(--o2-muted); }
+.oxygen-lens header strong { font-size:12px; font-weight:650; }
+.oxygen-lens svg { display:block; width:100%; height:auto; }
+.oxygen-lens svg text { fill:var(--o2-ink); font:600 12px system-ui,sans-serif; }
+.oxygen-lens svg .o2-svg-id { font:750 11px system-ui,sans-serif; }
+.oxygen-lens p { padding:6px 9px; margin:0; color:var(--o2-ink); line-height:1.35; }
+.o2-air { fill:var(--o2-air); }.o2-lumen { fill:var(--o2-lumen); }.o2-wall { fill:var(--o2-wall); }.o2-space { fill:var(--o2-space); }.o2-fibre { fill:var(--o2-fibre); }
+.o2-boundary { fill:none; stroke:#977f79; stroke-width:1.1; }
+.o2-disc { fill:var(--o2-rbc); stroke:#983c40; stroke-width:1.5; }
+.o2-dimple { fill:#a9363e; }.o2-molecule { fill:var(--o2-gas); stroke:var(--o2-surface); stroke-width:.8; }
+.o2-arrowhead { fill:var(--o2-gas); }.o2-diff-arrow { fill:none; stroke:var(--o2-gas); stroke-width:2; stroke-dasharray:3 3; }
+.oxygen-lesson .oxygen-pin[hidden] { display:none; }
+@media(max-width:699px) {
+  .oxygen-lesson { --o2-controls-space:clamp(238px,33dvh,273px); }
+  .oxygen-panel { left:6px; bottom:max(4px,env(safe-area-inset-bottom)); width:calc(100% - 12px); max-height:var(--o2-controls-space); overflow:auto; padding:9px 11px; }
+  .oxygen-panel .o2-topline,.o2-copy { font-size:12px; }.o2-copy { line-height:1.45; margin-bottom:4px; }
+  .o2-steps { margin:4px 0; }.o2-status,.o2-note { margin-top:3px; }
+  .oxygen-lens { width:clamp(210px,62vw,266px); }
+  .oxygen-lens header { display:block; padding:4px 7px; }
+  .oxygen-lens header span,.oxygen-lens header strong { display:block; }
+  .oxygen-lens header strong { font-size:12px; }
+  .oxygen-lens svg text { font-size:14.5px; }
+  .oxygen-lens svg .o2-svg-id { font-size:14px; }
+  .oxygen-lens p { padding:4px 7px; font-size:11px; }
+  .oxygen-lesson .oxygen-pin { font-size:11px; }
+  .oxygen-lesson .oxygen-pin.pin-left { transform:translate(calc(-100% - 8px),calc(-50% + var(--pin-offset))); }
+  .oxygen-lesson .oxygen-pin.pin-left::before { width:8px; }
+}
+@media(min-width:700px) and (max-height:520px) {
+  .oxygen-panel { left:7px; bottom:6px; width:31vw; max-height:96dvh; overflow:auto; padding:8px 10px; }.oxygen-lens{width:min(26vw,218px);}
+}
+@media(prefers-color-scheme:dark) {
+  .oxygen-lesson { --o2-surface:#1a211f; --o2-ink:#eef2ee; --o2-muted:#c2cfca; --o2-edge:#5b7067; --o2-rbc:#e66767; --o2-gas:#3987e5; --o2-chip:#abcfc2; --o2-air:#243843; --o2-lumen:#402d32; --o2-wall:#71585b; --o2-space:#333526; --o2-fibre:#43382c; }
+}
+@media(prefers-reduced-motion:reduce) { .oxygen-lesson * { transition:none!important; } }

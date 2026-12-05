@@ -1,0 +1,22 @@
+.jejunal-panel { --jej-cell:#f6ecd8; --jej-membrane:#2f5d4f; --jej-glucose:#a05a10; --jej-na:#1f6f8b; --jej-pump:#6b4a86; }
+.jejunal-panel footer a { white-space:nowrap; }
+.jej-cell { fill:var(--jej-cell); stroke:var(--p-edge); stroke-width:1; }
+.jej-membrane { stroke:var(--jej-membrane); stroke-width:2.4; stroke-linecap:round; }
+.jej-transporter { fill:var(--p-paper); stroke:var(--jej-membrane); stroke-width:1.4; }
+.jej-glyph[data-on="1"] .jej-transporter { fill:var(--jej-membrane); }
+.jej-pump-ring { fill:var(--p-paper); stroke:var(--jej-pump); stroke-width:1.8; }
+.jej-glyph[data-on="1"] .jej-pump-ring { fill:var(--jej-pump); }
+.jej-pump-arrow { fill:none; stroke:var(--jej-pump); stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+.jej-glucose { fill:var(--jej-glucose); stroke:var(--p-paper); stroke-width:1.6; }
+.jej-na { fill:var(--jej-na); stroke:var(--p-paper); stroke-width:1.2; }
+.jej-na-arrow { fill:none; stroke:var(--jej-na); stroke-width:1.6; stroke-linecap:round; }
+.jejunal-lesson .jejunal-pin { --leader:19px; transform:translate(var(--leader),calc(-50% + var(--pin-offset))); font-size:12px; }
+.jejunal-lesson .jejunal-pin.pin-left { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))); }
+.jejunal-lesson .jejunal-pin::before { width:calc(var(--leader) - 7px); pointer-events:none; }
+.jejunal-lesson .jejunal-pin:is([data-organ="肠腔侧"],[data-organ="组织液侧"]) { --leader:15px; transform:translate(-50%,calc(-100% - var(--leader))); }
+.jejunal-lesson .jejunal-pin[data-organ="组织液侧"] { transform:translate(-50%,var(--leader)); }
+.jejunal-lesson .jejunal-pin:is([data-organ="肠腔侧"],[data-organ="组织液侧"])::before { right:auto; left:50%; top:100%; width:0; height:var(--leader); border-top:0; border-left:1px solid #68867b; }
+.jejunal-lesson .jejunal-pin[data-organ="组织液侧"]::before { top:auto; bottom:100%; }
+@media(max-width:699px) and (orientation:portrait) { .jejunal-lesson .jejunal-pin { --leader:13px; font-size:11px; } }
+@media(orientation:landscape) and (max-height:400px) { .studio.jejunal-lesson { min-height:0; height:100dvh; } }
+@media(prefers-color-scheme:dark) { .jejunal-panel { --jej-cell:#3b3a2c; --jej-membrane:#bfe0d0; --jej-glucose:#ffba6e; --jej-na:#8fd4f2; --jej-pump:#d3b4ea; } }

@@ -1,0 +1,16 @@
+.saltatory-panel { --salt-wrap:#cdded5; --salt-outline:#385951; --salt-current:#006293; --salt-active:#9e4013; }
+.saltatory-panel footer a { white-space:nowrap; }
+.salt-axis, .salt-spread, .salt-bar, .salt-influx { fill:none; stroke-linecap:round; stroke-linejoin:round; }
+.salt-axis { stroke:var(--salt-outline); stroke-width:2; }
+.salt-myelin { fill:var(--salt-wrap); stroke:var(--salt-outline); stroke-width:1; }
+.salt-spread { stroke:var(--salt-current); stroke-width:3; }
+.salt-node { fill:var(--p-paper); stroke:var(--salt-outline); stroke-width:2; }
+.salt-firing { fill:var(--salt-active); }
+.salt-bar { stroke:var(--salt-outline); stroke-width:2; }
+.salt-influx { stroke:var(--salt-active); stroke-width:1.8; }
+.saltatory-lesson .saltatory-pin { --leader:19px; transform:translate(var(--leader),calc(-50% + var(--pin-offset))); font-size:12px; }
+.saltatory-lesson .saltatory-pin.pin-left { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))); }
+.saltatory-lesson .saltatory-pin::before { width:calc(var(--leader) - 7px); pointer-events:none; }
+@media(max-width:699px) and (orientation:portrait) { .saltatory-lesson .saltatory-pin { --leader:13px; font-size:11px; } }
+@media(orientation:landscape) and (max-height:400px) { .studio.saltatory-lesson { min-height:0; height:100dvh; } }
+@media(prefers-color-scheme:dark) { .saltatory-panel { --salt-wrap:#385048; --salt-outline:#bed9cb; --salt-current:#88cef6; --salt-active:#ffad8a; } }

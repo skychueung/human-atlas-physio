@@ -1,0 +1,24 @@
+.tear-panel { --tear-sclera:#eef2f0; --tear-cornea:#c3dde8; --tear-gland:#d7b7a2; --tear-film:#a9cfdd; --tear-front:#2f6f92; --tear-duct:#2a5a74; --tear-dust:#8a5a2b; --tear-tissue:#6b8579 }
+.tear-inset .tear-sclera { fill:var(--tear-sclera); stroke:var(--p-muted); stroke-width:1.2 }
+.tear-inset .tear-cornea { fill:none; stroke:var(--tear-front); stroke-width:1.5; opacity:.8 }
+.tear-inset .tear-lid { fill:none; stroke:var(--tear-tissue); stroke-width:1.4 }
+.tear-inset .tear-gland { fill:var(--tear-gland); stroke:var(--tear-tissue); stroke-width:1.1 }
+.tear-inset .tear-duct-line, .tear-inset .tear-canaliculus, .tear-inset .tear-nasolacrimal { fill:none; stroke:var(--tear-duct); stroke-width:1.5; stroke-linecap:round }
+.tear-inset .tear-film { fill:none; stroke:var(--tear-film); stroke-width:3.2; stroke-linecap:round }
+.tear-inset .tear-front { fill:none; stroke:var(--tear-front); stroke-width:3.6; stroke-linecap:round }
+.tear-inset .tear-bead { fill:var(--tear-film) }
+.tear-inset .tear-punctum { fill:var(--tear-duct) }
+.tear-inset .tear-sac { fill:var(--tear-duct); opacity:.75 }
+.tear-inset .tear-duct-drop { fill:var(--tear-duct) }
+.tear-inset .tear-concha { fill:none; stroke:var(--tear-tissue); stroke-width:1.2 }
+.tear-inset .tear-dust { fill:var(--tear-dust); stroke:var(--p-paper); stroke-width:1 }
+.tear-inset text { font-size:9px; fill:var(--p-muted) }
+.tear-lesson .tear-pin { --leader:16px; transform:translate(var(--leader),calc(-50% + var(--pin-offset))); font-size:12px }
+.tear-lesson .tear-pin.pin-left { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))) }
+.tear-lesson .tear-pin::before { width:calc(var(--leader) - 6px); pointer-events:none }
+@media(max-width:699px) and (orientation:portrait) { .tear-lesson .tear-pin { --leader:10px; font-size:11px }
+  /* The gland sits near the right edge on a phone, so its label is drawn to the left there. */
+  .tear-lesson .tear-pin[data-organ="泪腺"] { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))) }
+  .tear-lesson .tear-pin[data-organ="泪腺"]::before { right:auto; left:100% } }
+@media(orientation:landscape) and (max-height:400px) { .studio.tear-lesson { min-height:0; height:100dvh; } }
+@media(prefers-color-scheme:dark) { .tear-panel { --tear-sclera:#dfe8e5; --tear-cornea:#6fa6bd; --tear-gland:#a98a78; --tear-film:#5d8ea3; --tear-front:#9fd2e8; --tear-duct:#9cc4d6; --tear-dust:#e5c470; --tear-tissue:#b9cdc1 } }

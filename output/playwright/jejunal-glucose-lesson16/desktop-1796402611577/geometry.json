@@ -1,0 +1,121 @@
+{
+  "section": {
+    "forwardWall": 0.013433859280839584,
+    "backWall": 0.008396804287664794,
+    "brushGap": 0.0011044765977429778,
+    "basalGap": 0.0010954132564997322,
+    "interGap": 0.003095313123993131,
+    "span": {
+      "brush": 0.012329999999999999,
+      "cytosol": 0.01343,
+      "basal": 0.01453,
+      "interstitium": 0.01653
+    },
+    "length": 0.01343
+  },
+  "entryPixels": {
+    "1280x720": {
+      "x": 700,
+      "y": 380,
+      "distance": 0.07,
+      "sites": {
+        "lumen": [
+          845,
+          360
+        ],
+        "brush": [
+          997,
+          369
+        ],
+        "basal": [
+          1029,
+          370
+        ],
+        "interstitium": [
+          1058,
+          372
+        ]
+      }
+    },
+    "375x812": {
+      "x": 92,
+      "y": 247,
+      "distance": 0.12171306209850108,
+      "sites": {
+        "lumen": [
+          188,
+          233
+        ],
+        "brush": [
+          285,
+          239
+        ],
+        "basal": [
+          304,
+          240
+        ],
+        "interstitium": [
+          322,
+          241
+        ]
+      }
+    }
+  },
+  "clockSamples": 3001,
+  "phases": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "placeTransitions": [
+    {
+      "at": 9.62,
+      "from": "lumen",
+      "to": "cytosol"
+    },
+    {
+      "at": 20.4,
+      "from": "cytosol",
+      "to": "interstitium"
+    }
+  ],
+  "checkpoints": [
+    {
+      "at": 0,
+      "glucose": 0,
+      "place": "lumen"
+    },
+    {
+      "at": 5,
+      "glucose": 0,
+      "place": "lumen"
+    },
+    {
+      "at": 10.6,
+      "glucose": 0.01343,
+      "place": "cytosol"
+    },
+    {
+      "at": 16.5,
+      "glucose": 0.01343,
+      "place": "cytosol"
+    },
+    {
+      "at": 20.4,
+      "glucose": 0.01453,
+      "place": "interstitium"
+    },
+    {
+      "at": 23,
+      "glucose": 0.01653,
+      "place": "interstitium"
+    },
+    {
+      "at": 30,
+      "glucose": 0.01653,
+      "place": "interstitium"
+    }
+  ]
+}

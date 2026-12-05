@@ -1,0 +1,26 @@
+.cori-panel { --c-ink:#143d37; --c-muted:#49685e; --c-edge:#b8cec4; --c-paper:#fffefa; --c-inset:#edf4ee; position:absolute; z-index:5; left:16px; bottom:max(12px,env(safe-area-inset-bottom)); width:min(370px,calc(100% - 32px)); max-height:94%; overflow:auto; padding:13px 16px; border:1px solid var(--c-edge); border-radius:14px; background:var(--c-paper); color:var(--c-ink); box-shadow:0 5px 25px #183e2c16; }
+.cori-panel header,.cori-controls,.cori-ledger,.cori-panel button { display:flex; align-items:center; }
+.cori-panel header { justify-content:space-between; font:650 12px system-ui,sans-serif; color:var(--c-muted); }.cori-panel header b { padding-inline:5px; }
+.cori-panel button { justify-content:center; gap:4px; border:1px solid var(--c-edge); background:var(--c-paper); color:var(--c-ink); padding:6px 8px; font:650 12px/1.3 system-ui,sans-serif; }
+.cori-panel header button { border:0; padding:4px; }
+.cori-panel h2 { color:var(--c-ink); margin:2px 0 6px; font:650 clamp(18px,1.6vw,23px)/1.25 system-ui,sans-serif; }
+.cori-kicker,.cori-panel footer { margin:5px 0 0; color:var(--c-muted); font:500 11px/1.4 system-ui,sans-serif; }.cori-panel footer a { color:inherit; text-decoration:underline; }
+.cori-copy { margin:0; font-size:13px; line-height:1.5; }
+.cori-ledger { gap:10px; margin:7px 0; padding:4px 8px; border:1px solid var(--c-edge); border-radius:8px; background:var(--c-inset); }
+.cori-ledger svg { flex:0 0 72px; height:40px; fill:var(--c-ink); }
+.cori-ledger strong,.cori-ledger span { display:block; }.cori-ledger strong { font-size:13px; }.cori-ledger span { color:var(--c-muted); font-size:11px; }
+.cori-panel nav { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:3px; margin:6px 0; }
+.cori-panel nav button { display:block; border:0; border-top:3px solid var(--c-edge); border-radius:0; padding:5px 0; font-size:10px; }
+.cori-panel nav [aria-current] { border-color:var(--c-ink); }
+.cori-controls { gap:6px; }.cori-panel .cori-play { background:#28574b; border-color:#28574b; color:white; }.cori-controls input { flex:1; min-width:45px; accent-color:#34695b; }
+.cori-tag { position:absolute; z-index:3; pointer-events:none; left:var(--cori-x); top:var(--cori-y); transform:translate(6px,calc(-100% - 8px)); font:700 11px/1.4 system-ui,sans-serif; padding:2px 5px; border-radius:4px; background:#184b42; color:white; white-space:nowrap; }
+.cori-lesson .cori-pin::before { pointer-events:none; }
+.cori-lesson .cori-pin[data-active="true"] { outline:1px solid #457364; }
+@media(max-width:699px) and (orientation:portrait) {
+  .cori-panel { left:6px; bottom:max(4px,env(safe-area-inset-bottom)); width:calc(100% - 12px); max-height:44dvh; padding:8px 11px; }
+  .cori-panel h2 { font-size:17px; margin-bottom:4px; }.cori-copy { font-size:12px; line-height:1.4; }
+  .cori-ledger,.cori-panel nav { margin:4px 0; }.cori-ledger svg { height:32px; }
+  .cori-lesson .cori-pin { font-size:11px; }.cori-tag { font-size:10px; }
+}
+@media(orientation:landscape) and (max-height:540px) { .cori-panel { left:5px; bottom:4px; width:39%; padding:8px; } }
+@media(prefers-color-scheme:dark) { .cori-panel { --c-ink:#eaf3ed; --c-muted:#bfd0c6; --c-edge:#557267; --c-paper:#1b2420; --c-inset:#26372e; } }

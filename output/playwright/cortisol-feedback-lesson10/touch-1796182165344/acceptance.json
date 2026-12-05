@@ -1,0 +1,37 @@
+{
+  "dir": "output/playwright/cortisol-feedback-lesson10/touch-1796182165344",
+  "mode": "touch",
+  "errors": [],
+  "samples": {},
+  "regressions": [],
+  "sites": {
+    "下丘脑": {
+      "x": 185,
+      "y": 56,
+      "target": "CANVAS"
+    },
+    "垂体": {
+      "x": 186,
+      "y": 66,
+      "target": "CANVAS"
+    },
+    "右肾上腺": {
+      "x": 156,
+      "y": 398,
+      "target": "CANVAS"
+    },
+    "左肾上腺": {
+      "x": 225,
+      "y": 382,
+      "target": "CANVAS"
+    }
+  },
+  "pointer": {
+    "type": "touch",
+    "target": "CANVAS",
+    "x": 225,
+    "y": 382
+  },
+  "status": "failed",
+  "failure": "Error: Touch feedback: {\"t\":30,\"phase\":4,\"title\":\"皮质醇反馈到两个上游部位\",\"route\":\"血中皮质醇 ⊣ 下丘脑和垂体前叶\",\"inhibit\":[\"hypothalamus\",\"pituitary\"],\"release\":{\"crh\":{\"width\":18.06999969482422,\"height\":5,\"stroke\":\"1px\"},\"acth\":{\"width\":18.200000762939453,\"height\":5,\"stroke\":\"1px\"}},\"pins\":[\"下丘脑 · CRH↓\",\"垂体 · ACTH↓\",\"右肾上腺\",\"左肾上腺\"],\"signals\":[],\"brakes\":[{\"n\":8,\"x\":180.5,\"y\":53.5,\"w\":2,\"h\":4},{\"n\":6,\"x\":180.5,\"y\":58,\"w\":2,\"h\":3},{\"n\":6,\"x\":189.5,\"y\":68,\"w\":2,\"h\":3},{\"n\":15,\"x\":191.6,\"y\":64.2,\"w\":9,\"h\":4}]}"
+}

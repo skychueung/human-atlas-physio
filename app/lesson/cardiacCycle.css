@@ -1,0 +1,40 @@
+.cycle-panel {
+  --ink:#283b37; --muted:#52645c; --paper:#fffefa; --edge:#c4cec6; --inset:#f5f4ee;
+  --blood:#963749; --lumen:#efdbd6; --wall:#836765; --valve:#275c50;
+  position:absolute; z-index:5; left:16px; bottom:max(12px,env(safe-area-inset-bottom));
+  width:min(394px,43vw); max-height:calc(100% - 24px); overflow:auto; padding:13px 16px;
+  color:var(--ink); background:var(--paper); border:1px solid var(--edge); border-radius:14px; box-shadow:0 5px 25px #183e2c16;
+}
+.cycle-panel header,.cycle-panel button,.cycle-controls,.cycle-inset figcaption,.cycle-state { display:flex; align-items:center; }
+.cycle-panel header { justify-content:space-between; font:650 12px/1.4 system-ui,sans-serif; color:var(--muted); }
+.cycle-panel header b { padding-inline:4px; }
+.cycle-panel button { justify-content:center; gap:4px; padding:6px 8px; border:1px solid var(--edge); color:var(--ink); background:var(--paper); font:650 12px/1.4 system-ui,sans-serif; }
+.cycle-panel header button { border:0; padding:4px; }
+.cycle-panel h2 { margin:4px 0; color:var(--ink); font:650 clamp(17px,1.7vw,23px)/1.3 system-ui,sans-serif; }
+.cycle-copy,.cycle-state { font-size:13px; line-height:1.45; margin:0; }
+.cycle-inset { border:1px solid var(--edge); background:var(--inset); border-radius:8px; margin:7px 0 4px; padding:3px 6px 5px; }
+.cycle-inset svg { display:block; width:100%; height:123px; color:var(--blood); }
+.cycle-inset svg text { fill:var(--ink); font:600 13.5px system-ui,sans-serif; }
+.cycle-chambers path { fill:var(--lumen); stroke:var(--wall); stroke-width:2; }
+.cycle-leaflets { fill:none; stroke:var(--valve); stroke-width:3.4; stroke-linecap:round; }
+.cycle-arrowhead { fill:var(--blood); }.cycle-divider,.cycle-rail { stroke:var(--edge); }.cycle-rail { stroke-width:3; }
+.cycle-pressure { fill:var(--ink); }.cycle-guide { stroke:var(--wall); stroke-width:1; }
+.cycle-inset figcaption { justify-content:center; gap:18px; color:var(--muted); font-size:12px; }.cycle-inset figcaption b { color:var(--ink); }
+.cycle-state { justify-content:space-between; gap:6px; font-size:12px; }.cycle-state span { color:var(--muted); }
+.cycle-panel nav { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:3px; margin:7px 0; }
+.cycle-panel nav button { border:0; border-top:3px solid var(--edge); border-radius:0; padding:4px 0; font-size:11px; }
+.cycle-panel nav [aria-current] { border-color:var(--valve); }
+.cycle-controls { gap:6px; }.cycle-panel .cycle-primary { color:white; background:#28574b; border-color:#28574b; }
+.cycle-controls input { flex:1; min-width:35px; accent-color:#34695b; }.cycle-controls output { white-space:nowrap; font:550 11px system-ui,sans-serif; font-variant-numeric:tabular-nums; }
+.cycle-panel footer { margin:6px 0 0; font:500 11px/1.4 system-ui,sans-serif; color:var(--muted); }.cycle-panel footer a { color:inherit; text-decoration:underline; }
+.cycle-lesson .cycle-pin { --leader:17px; font-size:12px; transform:translate(var(--leader),calc(-50% + var(--pin-offset))); }
+.cycle-lesson .cycle-pin.pin-left { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))); }
+.cycle-lesson .cycle-pin::before { width:var(--leader); pointer-events:none; }.cycle-lesson .cycle-pin[data-open="true"] { outline:1px solid #295c50; }
+@media (max-width:699px) and (orientation:portrait) {
+  .cycle-panel { left:6px; width:calc(100% - 12px); bottom:max(5px,env(safe-area-inset-bottom)); max-height:52dvh; padding:9px 11px; }
+  .cycle-panel h2 { font-size:17px; }.cycle-copy { font-size:12px; }.cycle-inset svg { height:107px; }
+  .cycle-inset,.cycle-panel nav { margin:4px 0; }.cycle-panel nav button { min-height:26px; }.cycle-controls button { min-height:30px; }
+  .cycle-lesson .cycle-pin { --leader:10px; font-size:11px; }
+}
+@media (orientation:landscape) and (max-height:540px) { .cycle-panel { left:5px; bottom:4px; padding:8px; max-height:calc(100% - 8px); }.cycle-inset svg { height:85px; } }
+@media (prefers-color-scheme:dark) { .cycle-panel { --ink:#f0f4ee; --muted:#c8d3cb; --paper:#1d2521; --edge:#586e61; --inset:#29342f; --blood:#f7a0ab; --lumen:#4c363b; --wall:#cba8a5; --valve:#a3d3bd; } }

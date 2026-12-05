@@ -1,0 +1,110 @@
+{
+  "dir": "output/playwright/tidal-breath-lesson09/touch-1796179708090",
+  "mode": "touch",
+  "samples": {},
+  "errors": [],
+  "regressions": [],
+  "hit": {
+    "x": 121,
+    "y": 290,
+    "target": "CANVAS"
+  },
+  "pointer": {
+    "type": "touch",
+    "target": "CANVAS",
+    "x": 121,
+    "y": 290
+  },
+  "mobile": {
+    "full": {
+      "t": 14.5,
+      "phase": 2,
+      "title": "肺仍较大，净气流已停",
+      "flow": "none",
+      "arrow": null,
+      "pressureY": 62,
+      "caption": "肺泡压等于大气压 · 无净气流",
+      "lung": "M77 20 C55 15 22 46 18 94 Q51 86 87 93 Q83 63 82 47 Z",
+      "lungHeight": 74.52737426757812,
+      "dome": "M15 98 Q51 90 90 97 Q129 90 165 98",
+      "trachea": "气管 · 无净气流"
+    },
+    "exp": {
+      "t": 21.5,
+      "phase": 3,
+      "title": "吸气肌舒张，空气流出",
+      "flow": "out",
+      "arrow": "rotate(180 90 22)",
+      "pressureY": 39.09090909090909,
+      "caption": "肺泡压高于大气压 · 空气流出",
+      "lung": "M77 20 C55 15 24 46 20 90.5 Q51 69.5 87 85.5 Q83 63 82 47 Z",
+      "lungHeight": 71.02862548828125,
+      "dome": "M17 94.5 Q51 73.5 90 89.5 Q129 73.5 163 94.5",
+      "trachea": "气管 · 空气流出"
+    },
+    "idle": {
+      "size": [
+        375,
+        812
+      ],
+      "overflow": false,
+      "panel": {
+        "top": 671.921875,
+        "bottom": 807,
+        "left": 6,
+        "right": 369
+      },
+      "controls": null,
+      "pins": [
+        {
+          "top": 279.515625,
+          "bottom": 299.515625,
+          "left": 41.265625,
+          "right": 108.65625
+        },
+        {
+          "top": 108.0625,
+          "bottom": 128.0625,
+          "left": 200.6875,
+          "right": 234.6875
+        }
+      ]
+    },
+    "active": {
+      "size": [
+        375,
+        812
+      ],
+      "overflow": false,
+      "panel": {
+        "top": 470.796875,
+        "bottom": 807,
+        "left": 6,
+        "right": 369
+      },
+      "controls": {
+        "top": 737.921875,
+        "bottom": 775.609375,
+        "left": 18,
+        "right": 357
+      },
+      "pins": [
+        {
+          "top": 287.265625,
+          "bottom": 307.265625,
+          "left": 74.65625,
+          "right": 108.65625
+        },
+        {
+          "top": 108.0625,
+          "bottom": 128.0625,
+          "left": 200.6875,
+          "right": 290.078125
+        }
+      ]
+    },
+    "exit": true,
+    "previousPupil": true
+  },
+  "status": "passed"
+}

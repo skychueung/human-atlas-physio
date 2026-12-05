@@ -1,0 +1,111 @@
+{
+  "dir": "output/playwright/cardiac-cycle-lesson07/touch-1796175746450",
+  "mode": "touch",
+  "samples": {},
+  "regressions": [],
+  "errors": [],
+  "hit": {
+    "x": 228,
+    "y": 293,
+    "target": "CANVAS"
+  },
+  "pointer": "touch",
+  "mobile": {
+    "idle": {
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "panel": {
+        "left": 6,
+        "right": 369,
+        "top": 673.140625,
+        "bottom": 807
+      },
+      "controls": null,
+      "pins": [
+        {
+          "left": 237.703125,
+          "right": 327.09375,
+          "top": 283.375,
+          "bottom": 303.375
+        },
+        {
+          "left": 110.671875,
+          "right": 166.671875,
+          "top": 201.984375,
+          "bottom": 221.984375
+        },
+        {
+          "left": 212.375,
+          "right": 257.375,
+          "top": 235.359375,
+          "bottom": 255.359375
+        }
+      ]
+    },
+    "active": {
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "panel": {
+        "left": 6,
+        "right": 369,
+        "top": 438.421875,
+        "bottom": 807
+      },
+      "controls": {
+        "left": 18,
+        "right": 357,
+        "top": 737.921875,
+        "bottom": 775.609375
+      },
+      "pins": [
+        {
+          "left": 237.703125,
+          "right": 293.703125,
+          "top": 283.375,
+          "bottom": 303.375
+        },
+        {
+          "left": 88.28125,
+          "right": 166.671875,
+          "top": 201.984375,
+          "bottom": 221.984375
+        },
+        {
+          "left": 212.375,
+          "right": 279.765625,
+          "top": 235.359375,
+          "bottom": 255.359375
+        }
+      ]
+    },
+    "paused": {
+      "t": 18,
+      "phase": "2",
+      "title": "两瓣再闭，左室降压",
+      "mitral": {
+        "open": false,
+        "shape": "M48 48 Q54 50 63 52 Q71 50 78 48"
+      },
+      "aortic": {
+        "open": false,
+        "shape": "M108 48 Q114 47 123 43 Q132 47 138 48"
+      },
+      "flow": "closed",
+      "direction": null,
+      "dot": null,
+      "volumePath": "M48 48 C44 64 59 77 97 83 C114 81 136 65 138 48",
+      "height": 35,
+      "pressureY": 69.4,
+      "legend": "无跨瓣血流\n收缩末容积不变",
+      "bodyLabels": [
+        "左心室腔",
+        "主动脉瓣 · 闭",
+        "二尖瓣 · 闭"
+      ]
+    },
+    "exit": true
+  },
+  "status": "passed"
+}

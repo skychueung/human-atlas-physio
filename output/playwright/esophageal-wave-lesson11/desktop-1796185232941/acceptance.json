@@ -1,0 +1,45 @@
+{
+  "dir": "output/playwright/esophageal-wave-lesson11/desktop-1796185232941",
+  "mode": "desktop",
+  "check": "compare contraction band to resting esophageal wall pixels in the same view",
+  "bands": [
+    {
+      "file": "upper",
+      "pixels": 224,
+      "overRestingTissue": 224,
+      "bounds": [
+        802,
+        179,
+        826,
+        187
+      ],
+      "medianGreenMinusRed": 13
+    },
+    {
+      "file": "middle",
+      "pixels": 189,
+      "overRestingTissue": 189,
+      "bounds": [
+        805,
+        355,
+        828,
+        362
+      ],
+      "medianGreenMinusRed": 4
+    },
+    {
+      "file": "distal",
+      "pixels": 240,
+      "overRestingTissue": 145,
+      "bounds": [
+        808,
+        454,
+        832,
+        464
+      ],
+      "medianGreenMinusRed": 3
+    }
+  ],
+  "status": "failed",
+  "failure": "Error: [{\"file\":\"upper\",\"pixels\":224,\"overRestingTissue\":224,\"bounds\":[802,179,826,187],\"medianGreenMinusRed\":13},{\"file\":\"middle\",\"pixels\":189,\"overRestingTissue\":189,\"bounds\":[805,355,828,362],\"medianGreenMinusRed\":4},{\"file\":\"distal\",\"pixels\":240,\"overRestingTissue\":145,\"bounds\":[808,454,832,464],\"medianGreenMinusRed\":3}]"
+}

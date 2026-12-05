@@ -1,0 +1,17 @@
+- main [ref=f1e3]:
+  - generic [ref=f1e63]:
+    - generic "Interactive human anatomy. Drag to orbit, pinch or scroll to zoom, and tap a structure to inspect it." [ref=f1e64]
+    - generic: 小肠
+    - button "点击胰腺开始播放" [ref=f1e65] [cursor=pointer]: 胰腺
+    - generic: 肝脏
+    - generic: 右股外侧肌
+  - region "人体血流演示" [ref=f1e57]:
+    - text: 原位三维演示 · 餐后血糖
+    - heading "胰腺释放胰岛素" [level=2] [ref=f1e69]
+    - paragraph [ref=f1e59]: ● 葡萄糖 ◆ 胰岛素
+    - paragraph [ref=f1e60]: 胰岛 → 门静脉系统 → 肝。部分胰岛素经过肝脏，经心肺和动脉到达肌肉。
+    - text: 路径按模型血管位置简化连接，并非逐血管流速模拟。
+    - generic [ref=f1e61]:
+      - button "继续" [active] [ref=f1e70] [cursor=pointer]
+      - slider "三维播放进度" [ref=f1e68]: "9.9"
+      - button "退出演示" [ref=f1e62] [cursor=pointer]

@@ -1,0 +1,15 @@
+.lens-panel { --lens-fill:#c3e0e9; --lens-edge:#006293; --lens-ray:#925219; --lens-tissue:#536d61 }
+.lens-inset .lens-ray, .lens-inset .lens-zonule, .lens-inset .lens-retina, .lens-inset .lens-crown { fill:none; stroke-linecap:round; stroke-linejoin:round }
+.lens-inset .lens-ray { stroke:var(--lens-ray); stroke-width:1.8 }
+.lens-inset .lens-capsule { fill:var(--lens-fill); stroke:var(--lens-edge); stroke-width:1.7 }
+.lens-inset .lens-pole { fill:var(--lens-edge) }.lens-inset .lens-spot { fill:var(--lens-ray) }
+.lens-inset .lens-zonule { stroke:var(--lens-tissue); stroke-width:1.6 }.lens-inset .lens-crown { stroke:var(--lens-tissue); stroke-width:5 }
+.lens-inset .lens-retina { stroke:var(--lens-tissue); stroke-width:2.5 }
+.lens-lesson .lens-pin { --leader:22px; transform:translate(var(--leader),calc(-50% + var(--pin-offset))) }
+.lens-lesson .lens-pin.pin-left { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))) }
+.lens-lesson .lens-pin::before { width:calc(var(--leader) - 7px); pointer-events:none }
+.lens-lesson .lens-pin[data-organ="左晶状体"] { margin-top:14px }
+.lens-lesson .lens-pin[data-organ="左晶状体"]::before { width:var(--leader); transform:rotate(-32deg); transform-origin:left center }
+@media(max-width:699px) and (orientation:portrait){.lens-lesson .lens-pin { --leader:13px; font-size:11px }.lens-lesson .lens-pin[data-organ="左晶状体"] { margin-top:9px }}
+@media(orientation:landscape) and (max-height:400px){.studio.lens-lesson {height:100dvh;min-height:0}}
+@media(prefers-color-scheme:dark){.lens-panel { --lens-fill:#274a5d; --lens-edge:#88cdef; --lens-ray:#ffbd83; --lens-tissue:#b9cdc1 }}

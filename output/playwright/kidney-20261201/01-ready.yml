@@ -1,0 +1,15 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - generic "Interactive human anatomy. Drag to orbit, pinch or scroll to zoom, and tap a structure to inspect it." [ref=e19]
+    - generic: 垂体后叶（定位）
+    - button "点击右肾开始播放" [ref=e20] [cursor=pointer]: 右肾 · 点击播放
+    - button "点击左肾开始播放" [ref=e21] [cursor=pointer]: 左肾 · 点击播放
+  - region "ADH 与集合管" [ref=e12]:
+    - text: 415 基础机制 03 · 人体原位
+    - heading "点击左肾或右肾开始" [level=2] [ref=e13]
+    - paragraph [ref=e14]: 双肾同时响应。先看紫色激素从头部入血，再看蓝色水从集合管回到血液。
+    - generic [ref=e15]:
+      - text: ◆ 紫：ADH ● 蓝：水 ｜ 垂体整体定位，路径、比例和时间为示意。
+      - link "机制依据 ↗" [ref=e16] [cursor=pointer]:
+        - /url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4284417/
+    - button "退出演示" [ref=e18] [cursor=pointer]

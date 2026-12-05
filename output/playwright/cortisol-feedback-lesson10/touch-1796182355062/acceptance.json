@@ -1,0 +1,211 @@
+{
+  "dir": "output/playwright/cortisol-feedback-lesson10/touch-1796182355062",
+  "mode": "touch",
+  "errors": [],
+  "samples": {},
+  "regressions": [],
+  "sites": {
+    "下丘脑": {
+      "x": 185,
+      "y": 56,
+      "target": "CANVAS"
+    },
+    "垂体": {
+      "x": 186,
+      "y": 66,
+      "target": "CANVAS"
+    },
+    "右肾上腺": {
+      "x": 156,
+      "y": 398,
+      "target": "CANVAS"
+    },
+    "左肾上腺": {
+      "x": 225,
+      "y": 382,
+      "target": "CANVAS"
+    }
+  },
+  "pointer": {
+    "type": "touch",
+    "target": "CANVAS",
+    "x": 225,
+    "y": 382
+  },
+  "mobile": {
+    "idle": {
+      "size": [
+        375,
+        812
+      ],
+      "overflow": false,
+      "panel": {
+        "left": 6,
+        "right": 369,
+        "top": 671.921875,
+        "bottom": 807
+      },
+      "controls": null,
+      "pins": [
+        {
+          "left": 116.609375,
+          "right": 161.609375,
+          "top": 46.3125,
+          "bottom": 66.3125
+        },
+        {
+          "left": 209.40625,
+          "right": 243.40625,
+          "top": 55.578125,
+          "bottom": 75.578125
+        },
+        {
+          "left": 54.265625,
+          "right": 143.65625,
+          "top": 387.625,
+          "bottom": 407.625
+        },
+        {
+          "left": 236.671875,
+          "right": 326.0625,
+          "top": 372.234375,
+          "bottom": 392.234375
+        }
+      ]
+    },
+    "active": {
+      "size": [
+        375,
+        812
+      ],
+      "overflow": false,
+      "panel": {
+        "left": 6,
+        "right": 369,
+        "top": 458.796875,
+        "bottom": 807
+      },
+      "controls": {
+        "left": 18,
+        "right": 357,
+        "top": 737.921875,
+        "bottom": 775.609375
+      },
+      "pins": [
+        {
+          "left": 75.59375,
+          "right": 161.609375,
+          "top": 46.3125,
+          "bottom": 66.3125
+        },
+        {
+          "left": 209.40625,
+          "right": 291.71875,
+          "top": 55.578125,
+          "bottom": 75.578125
+        },
+        {
+          "left": 87.65625,
+          "right": 143.65625,
+          "top": 387.625,
+          "bottom": 407.625
+        },
+        {
+          "left": 236.671875,
+          "right": 292.671875,
+          "top": 372.234375,
+          "bottom": 392.234375
+        }
+      ]
+    },
+    "delivery": {
+      "t": 14.5,
+      "phase": 2,
+      "title": "ACTH 随血到达两侧肾上腺",
+      "route": "垂体前叶 → ACTH 经体循环 → 双侧皮质",
+      "inhibit": [],
+      "release": {
+        "crh": {
+          "width": 48,
+          "height": 5,
+          "stroke": "1px"
+        },
+        "acth": {
+          "width": 47,
+          "height": 5,
+          "stroke": "1px"
+        }
+      },
+      "pins": [
+        "下丘脑",
+        "垂体 · ACTH",
+        "右肾上腺 · 靶点",
+        "左肾上腺 · 靶点"
+      ],
+      "signals": [
+        {
+          "n": 36,
+          "x": 162.56,
+          "y": 379.06,
+          "w": 8,
+          "h": 8
+        },
+        {
+          "n": 38,
+          "x": 216.89,
+          "y": 363.37,
+          "w": 7,
+          "h": 8
+        }
+      ],
+      "brakes": []
+    },
+    "feedback": {
+      "t": 30,
+      "phase": 4,
+      "title": "皮质醇反馈到两个上游部位",
+      "route": "血中皮质醇 ⊣ 下丘脑和垂体前叶",
+      "inhibit": [
+        "hypothalamus",
+        "pituitary"
+      ],
+      "release": {
+        "crh": {
+          "width": 18.06999969482422,
+          "height": 5,
+          "stroke": "1px"
+        },
+        "acth": {
+          "width": 18.200000762939453,
+          "height": 5,
+          "stroke": "1px"
+        }
+      },
+      "pins": [
+        "下丘脑 · CRH↓",
+        "垂体 · ACTH↓",
+        "右肾上腺",
+        "左肾上腺"
+      ],
+      "signals": [],
+      "brakes": [
+        {
+          "n": 24,
+          "x": 178.83,
+          "y": 55.67,
+          "w": 10,
+          "h": 8
+        },
+        {
+          "n": 24,
+          "x": 191.17,
+          "y": 65.33,
+          "w": 10,
+          "h": 8
+        }
+      ]
+    },
+    "exit": true
+  },
+  "status": "passed"
+}

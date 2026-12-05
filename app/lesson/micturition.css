@@ -1,0 +1,17 @@
+.micturition-panel { --mic-bladder:#e8d9c8; --mic-sphincter:#2f5d4f; --mic-open:#8fa39a; --mic-urine:#b08a3e; --mic-signal:#2d6fa8; }
+.micturition-panel footer a { white-space:nowrap; }
+.mic-bladder { fill:var(--mic-bladder); stroke:var(--p-edge); stroke-width:1.2; }
+.mic-urine { fill:var(--mic-urine); stroke:var(--p-paper); stroke-width:1; }
+.mic-urethra { stroke:var(--mic-sphincter); stroke-width:2.4; stroke-linecap:round; }
+.mic-sphincter { fill:var(--mic-sphincter); stroke:var(--p-paper); stroke-width:1.2; }
+.mic-glyph[data-on="1"] .mic-sphincter { fill:var(--mic-open); }
+.mic-bolus { fill:var(--mic-urine); stroke:var(--p-paper); stroke-width:1.4; }
+.mic-signal { fill:var(--mic-signal); stroke:var(--p-paper); stroke-width:1.2; }
+.micturition-lesson .micturition-pin { --leader:19px; transform:translate(var(--leader),calc(-50% + var(--pin-offset))); font-size:12px; }
+.micturition-lesson .micturition-pin.pin-left { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))); }
+.micturition-lesson .micturition-pin::before { width:calc(var(--leader) - 7px); pointer-events:none; }
+.micturition-lesson .micturition-pin:is([data-organ="膀胱颈"],[data-organ="尿道外口"]) { --leader:15px; transform:translate(-50%,var(--leader)); }
+.micturition-lesson .micturition-pin:is([data-organ="膀胱颈"],[data-organ="尿道外口"])::before { right:auto; left:50%; top:auto; bottom:100%; width:0; height:var(--leader); border-top:0; border-left:1px solid #68867b; }
+@media(max-width:699px) and (orientation:portrait) { .micturition-lesson .micturition-pin { --leader:13px; font-size:11px; } }
+@media(orientation:landscape) and (max-height:400px) { .studio.micturition-lesson { min-height:0; height:100dvh; } }
+@media(prefers-color-scheme:dark) { .micturition-panel { --mic-bladder:#3b3a2c; --mic-sphincter:#bfe0d0; --mic-open:#6f857c; --mic-urine:#e5c470; --mic-signal:#8fd4f2; } }

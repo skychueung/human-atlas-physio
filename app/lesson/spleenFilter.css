@@ -1,0 +1,19 @@
+.spleen-panel { --spl-pulp:#e7c7bc; --spl-cord:#b98c74; --spl-sinus:#8fa6c4; --spl-capsule:#2f5d4f; --spl-aged:#6a2f52; --spl-healthy:#b4433c; --spl-macro:#6b4a86; --spl-iron:#8a6a1f; }
+.spleen-panel footer a { white-space:nowrap; }
+.spl-pulp { fill:var(--spl-pulp); stroke:var(--p-edge); stroke-width:1; }
+.spl-capsule { stroke:var(--spl-capsule); stroke-width:2.2; stroke-linecap:round; }
+.spl-cord { fill:var(--spl-cord); }
+.spl-sinus { fill:var(--spl-sinus); stroke:var(--p-edge); stroke-width:1; }
+.spl-macro { fill:var(--p-paper); stroke:var(--spl-macro); stroke-width:2; }
+.spl-glyph[data-macrophage="1"] .spl-macro { fill:var(--spl-macro); }
+.spl-aged { fill:var(--spl-aged); stroke:var(--p-paper); stroke-width:1.4; }
+.spl-healthy { fill:var(--spl-healthy); stroke:var(--p-paper); stroke-width:1.2; }
+.spl-iron { fill:var(--spl-iron); stroke:var(--p-paper); stroke-width:1.2; }
+.spleen-lesson .spleen-pin { --leader:19px; transform:translate(var(--leader),calc(-50% + var(--pin-offset))); font-size:12px; }
+.spleen-lesson .spleen-pin.pin-left { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))); }
+.spleen-lesson .spleen-pin::before { width:calc(var(--leader) - 7px); pointer-events:none; }
+.spleen-lesson .spleen-pin:is([data-organ="红髓"],[data-organ="静脉窦"]) { --leader:15px; transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))); }
+.spleen-lesson .spleen-pin:is([data-organ="红髓"],[data-organ="静脉窦"])::before { right:auto; left:100%; }
+@media(max-width:699px) and (orientation:portrait) { .spleen-lesson .spleen-pin { --leader:13px; font-size:11px; } }
+@media(orientation:landscape) and (max-height:400px) { .studio.spleen-lesson { min-height:0; height:100dvh; } }
+@media(prefers-color-scheme:dark) { .spleen-panel { --spl-pulp:#4a3a34; --spl-cord:#d7ab8e; --spl-sinus:#a9c2df; --spl-capsule:#bfe0d0; --spl-aged:#e5a3a0; --spl-healthy:#ff9a92; --spl-macro:#d3b4ea; --spl-iron:#e5c470; } }

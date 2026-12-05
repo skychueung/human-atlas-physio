@@ -1,0 +1,143 @@
+- main [ref=e3]:
+  - generic "Interactive human anatomy. Drag to orbit, pinch or scroll to zoom, and tap a structure to inspect it." [ref=e19]
+  - generic:
+    - generic: INTERACTIVE ANATOMY
+    - heading "Human Atlas 3D" [level=1]:
+      - text: Human Atlas
+      - generic: 3D
+    - generic: 2,234 modeled pieces · BodyParts3D
+  - navigation "Explorer panels" [ref=e40]:
+    - button "基础生理" [ref=e41] [cursor=pointer]
+    - button "Search anatomy" [ref=e42] [cursor=pointer]:
+      - generic [ref=e43]: Find a structure
+      - generic [ref=e44]: /
+    - button "About this atlas" [ref=e45] [cursor=pointer]
+  - region "Anatomical layers" [ref=e46]:
+    - generic [ref=e47]:
+      - generic [ref=e48]: Systems
+      - generic [ref=e49]: "15"
+    - generic [ref=e50]:
+      - button "All" [ref=e51] [cursor=pointer]
+      - button "Skeleton" [ref=e52] [cursor=pointer]
+      - button "Organs" [ref=e53] [cursor=pointer]
+    - generic [ref=e54]:
+      - generic [ref=e55]:
+        - button "Skeleton 296" [ref=e56] [cursor=pointer]:
+          - text: Skeleton
+          - generic [ref=e58]: "296"
+        - switch "Show skeleton" [checked] [ref=e59]
+        - checkbox [checked] [aria-hidden] [ref=e60]
+      - generic [ref=e61]:
+        - button "Muscles 402" [ref=e62] [cursor=pointer]:
+          - text: Muscles
+          - generic [ref=e64]: "402"
+        - switch "Show muscles" [checked] [ref=e65]
+        - checkbox [checked] [aria-hidden] [ref=e66]
+      - generic [ref=e67]:
+        - button "Heart 23" [ref=e68] [cursor=pointer]:
+          - text: Heart
+          - generic [ref=e70]: "23"
+        - switch "Show heart" [checked] [ref=e71]
+        - checkbox [checked] [aria-hidden] [ref=e72]
+      - generic [ref=e73]:
+        - button "Sensory organs 45" [ref=e74] [cursor=pointer]:
+          - text: Sensory organs
+          - generic [ref=e76]: "45"
+        - switch "Show sensory organs" [checked] [ref=e77]
+        - checkbox [checked] [aria-hidden] [ref=e78]
+      - generic [ref=e79]:
+        - button "Arteries 639" [ref=e80] [cursor=pointer]:
+          - text: Arteries
+          - generic [ref=e82]: "639"
+        - switch "Show arteries" [checked] [ref=e83]
+        - checkbox [checked] [aria-hidden] [ref=e84]
+      - generic [ref=e85]:
+        - button "Veins 404" [ref=e86] [cursor=pointer]:
+          - text: Veins
+          - generic [ref=e88]: "404"
+        - switch "Show veins" [checked] [ref=e89]
+        - checkbox [checked] [aria-hidden] [ref=e90]
+      - generic [ref=e91]:
+        - button "Nervous system 139" [ref=e92] [cursor=pointer]:
+          - text: Nervous system
+          - generic [ref=e94]: "139"
+        - switch "Show nervous system" [checked] [ref=e95]
+        - checkbox [checked] [aria-hidden] [ref=e96]
+      - generic [ref=e97]:
+        - button "Respiratory 119" [ref=e98] [cursor=pointer]:
+          - text: Respiratory
+          - generic [ref=e100]: "119"
+        - switch "Show respiratory" [checked] [ref=e101]
+        - checkbox [checked] [aria-hidden] [ref=e102]
+      - generic [ref=e103]:
+        - button "Digestive 97" [ref=e104] [cursor=pointer]:
+          - text: Digestive
+          - generic [ref=e106]: "97"
+        - switch "Show digestive" [checked] [ref=e107]
+        - checkbox [checked] [aria-hidden] [ref=e108]
+      - generic [ref=e109]:
+        - button "Urinary 6" [ref=e110] [cursor=pointer]:
+          - text: Urinary
+          - generic [ref=e112]: "6"
+        - switch "Show urinary" [checked] [ref=e113]
+        - checkbox [checked] [aria-hidden] [ref=e114]
+      - generic [ref=e115]:
+        - button "Lymphatic 3" [ref=e116] [cursor=pointer]:
+          - text: Lymphatic
+          - generic [ref=e118]: "3"
+        - switch "Show lymphatic" [checked] [ref=e119]
+        - checkbox [checked] [aria-hidden] [ref=e120]
+      - generic [ref=e121]:
+        - button "Endocrine 4" [ref=e122] [cursor=pointer]:
+          - text: Endocrine
+          - generic [ref=e124]: "4"
+        - switch "Show endocrine" [checked] [ref=e125]
+        - checkbox [checked] [aria-hidden] [ref=e126]
+      - generic [ref=e127]:
+        - button "Reproductive 12" [ref=e128] [cursor=pointer]:
+          - text: Reproductive
+          - generic [ref=e130]: "12"
+        - switch "Show reproductive" [checked] [ref=e131]
+        - checkbox [checked] [aria-hidden] [ref=e132]
+      - generic [ref=e133]:
+        - button "Body surface 5" [ref=e134] [cursor=pointer]:
+          - text: Body surface
+          - generic [ref=e136]: "5"
+        - switch "Show body surface" [ref=e137]
+        - checkbox [aria-hidden] [ref=e138]
+      - generic [ref=e139]:
+        - button "Connective tissue 40" [ref=e140] [cursor=pointer]:
+          - text: Connective tissue
+          - generic [ref=e142]: "40"
+        - switch "Show connective tissue" [checked] [ref=e143]
+        - checkbox [checked] [aria-hidden] [ref=e144]
+    - generic [ref=e145]:
+      - generic [ref=e146]: 2,229 pieces visible
+      - button "Hide all" [ref=e147] [cursor=pointer]
+  - navigation "Camera controls" [ref=e148]:
+    - button "three-quarter view" [pressed] [ref=e149] [cursor=pointer]:
+      - generic [ref=e150]: ¾
+    - button "front view" [ref=e151] [cursor=pointer]:
+      - generic [ref=e152]: F
+    - button "side view" [ref=e153] [cursor=pointer]:
+      - generic [ref=e154]: S
+    - button "back view" [ref=e155] [cursor=pointer]:
+      - generic [ref=e156]: B
+    - button "Rotate body" [ref=e158] [cursor=pointer]
+    - button "Reset view and layers" [ref=e159] [cursor=pointer]
+  - generic: ADULT HUMAN · MALE
+  - generic [ref=e160]:
+    - generic [ref=e161]:
+      - generic [ref=e162]:
+        - generic [ref=e163]: Explode anatomy
+        - status [ref=e164]: 0%
+      - group [ref=e165]:
+        - slider "Explode anatomy" [ref=e167]: "0"
+      - generic [ref=e168]:
+        - generic [ref=e169]: Assembled
+        - generic [ref=e170]: Every piece
+    - button "Assemble and reset" [ref=e171] [cursor=pointer]:
+      - generic [ref=e172]: Reset
+  - generic [ref=e173]:
+    - generic [ref=e174]: Drag to orbit · Pinch to zoom · Tap to inspect
+    - button "Source & credits" [ref=e175] [cursor=pointer]

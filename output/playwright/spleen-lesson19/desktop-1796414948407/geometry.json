@@ -1,0 +1,170 @@
+{
+  "shell": {
+    "closed": true,
+    "rayCrossings": {
+      "1,0,0": 1,
+      "-1,0,0": 1,
+      "0,1,0": 1,
+      "0,-1,0": 3,
+      "0,0,1": 1,
+      "0,0,-1": 1
+    },
+    "center": [
+      0.0848,
+      1.1648,
+      -0.0063
+    ]
+  },
+  "entryPixels": {
+    "1280x720": {
+      "x": 785,
+      "y": 388,
+      "distance": 0.165,
+      "pin": [
+        1028,
+        102
+      ],
+      "capsule": [
+        797,
+        381
+      ],
+      "sinus": [
+        897,
+        330
+      ],
+      "spanPx": 112.3
+    },
+    "375x812": {
+      "x": 159,
+      "y": 243,
+      "distance": 0.39061224489795926,
+      "pin": [
+        280,
+        100
+      ],
+      "capsule": [
+        165,
+        240
+      ],
+      "sinus": [
+        214,
+        215
+      ],
+      "spanPx": 55
+    }
+  },
+  "section": {
+    "samples": 884,
+    "outside": 0,
+    "halfWidth": 0.004
+  },
+  "clockSamples": 3001,
+  "phases": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "checkpoints": [
+    {
+      "at": 0,
+      "aged": 0.002,
+      "agedF": 0,
+      "hold": false,
+      "broken": null,
+      "healthyF": 0,
+      "efflux": 0,
+      "iron": 0,
+      "phase": 0
+    },
+    {
+      "at": 3,
+      "aged": 0.002,
+      "agedF": 0,
+      "hold": false,
+      "broken": null,
+      "healthyF": 0,
+      "efflux": 0,
+      "iron": 0,
+      "phase": 0
+    },
+    {
+      "at": 7,
+      "aged": 0.0095,
+      "agedF": 0.294,
+      "hold": true,
+      "broken": null,
+      "healthyF": 0.015,
+      "efflux": 0,
+      "iron": 0,
+      "phase": 1
+    },
+    {
+      "at": 11,
+      "aged": 0.0095,
+      "agedF": 0.294,
+      "hold": true,
+      "broken": 0,
+      "healthyF": 0.292,
+      "efflux": 0,
+      "iron": 0,
+      "phase": 2
+    },
+    {
+      "at": 14,
+      "aged": 0.0095,
+      "agedF": 0.294,
+      "hold": true,
+      "broken": 0.84,
+      "healthyF": 0.606,
+      "efflux": 0,
+      "iron": 0.06,
+      "phase": 2
+    },
+    {
+      "at": 18,
+      "aged": 0.0095,
+      "agedF": 0.294,
+      "hold": false,
+      "broken": null,
+      "healthyF": 0.945,
+      "efflux": 0,
+      "iron": 0.8,
+      "phase": 3
+    },
+    {
+      "at": 21,
+      "aged": 0.0095,
+      "agedF": 0.294,
+      "hold": false,
+      "broken": null,
+      "healthyF": 1,
+      "efflux": 0.84,
+      "iron": 1,
+      "phase": 3
+    },
+    {
+      "at": 24,
+      "aged": 0.0095,
+      "agedF": 0.294,
+      "hold": false,
+      "broken": null,
+      "healthyF": 1,
+      "efflux": 0,
+      "iron": 1,
+      "phase": 4
+    },
+    {
+      "at": 30,
+      "aged": 0.0095,
+      "agedF": 0.294,
+      "hold": false,
+      "broken": null,
+      "healthyF": 1,
+      "efflux": 0,
+      "iron": 1,
+      "phase": 4
+    }
+  ]
+}

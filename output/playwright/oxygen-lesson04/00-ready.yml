@@ -1,0 +1,21 @@
+- main [ref=e3]:
+  - generic [ref=e74]:
+    - generic "Interactive human anatomy. Drag to orbit, pinch or scroll to zoom, and tap a structure to inspect it." [ref=e75]
+    - button "点击左肺开始播放" [ref=e76] [cursor=pointer]: 左肺 · 点此开始
+    - button "点击右肺开始播放" [ref=e77] [cursor=pointer]: 右肺 · 点此开始
+    - generic: 心脏
+    - generic: 右股外侧肌
+  - region "氧运输原位演示" [ref=e57]:
+    - generic [ref=e58]:
+      - generic [ref=e59]: 415 生理学 / 第四课
+      - button "退出演示" [ref=e60] [cursor=pointer]: 退出
+    - generic [ref=e64]: 原位追踪 / 肺 · 心脏 · 骨骼肌
+    - heading "点肺，跟住一枚红细胞" [level=2] [ref=e65]
+    - paragraph [ref=e66]: 点人体上的左肺、右肺或其标签开始。跟着 R1 看氧从哪里进入血液，又在哪里离开。拖动人体可自由旋转。
+    - generic "符号说明" [ref=e67]:
+      - generic [ref=e68]: R1 · 同一红细胞
+      - generic [ref=e70]: O₂ · 氧分子
+    - generic [ref=e72]:
+      - text: 血管路线简化；细胞、氧和时间为教学示意。
+      - link "教材 ↗" [ref=e73] [cursor=pointer]:
+        - /url: https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange

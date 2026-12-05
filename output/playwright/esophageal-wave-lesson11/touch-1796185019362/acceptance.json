@@ -1,0 +1,8 @@
+{
+  "dir": "output/playwright/esophageal-wave-lesson11/touch-1796185019362",
+  "mode": "touch",
+  "check": "uninterrupted portrait playback",
+  "errors": [],
+  "status": "failed",
+  "failure": "TimeoutError: page.waitForFunction: Timeout 30000ms exceeded."
+}

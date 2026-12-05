@@ -1,0 +1,163 @@
+{
+  "dir": "output/playwright/pupillary-reflex-lesson08/touch-1796177496173",
+  "mode": "touch",
+  "samples": {},
+  "errors": [],
+  "regressions": [],
+  "untargetedEyeIgnored": true,
+  "hit": {
+    "x": 76,
+    "y": 308,
+    "target": "CANVAS"
+  },
+  "pointer": {
+    "type": "touch",
+    "target": "CANVAS",
+    "x": 76,
+    "y": 308
+  },
+  "touchInk": {
+    "rightFace": {
+      "pupil": 71,
+      "beam": 158,
+      "contact": 5,
+      "beamLeft": 17
+    },
+    "leftFace": {
+      "pupil": 95,
+      "beam": 0,
+      "contact": 0,
+      "beamLeft": null
+    }
+  },
+  "mobile": {
+    "idle": {
+      "viewport": [
+        375,
+        812
+      ],
+      "overflow": false,
+      "panel": {
+        "top": 671.921875,
+        "left": 6,
+        "right": 369,
+        "bottom": 807
+      },
+      "controls": null,
+      "pins": [
+        {
+          "top": 338.0625,
+          "left": 54.48812484741211,
+          "right": 132.8787498474121,
+          "bottom": 358.0625
+        },
+        {
+          "top": 340.75,
+          "left": 256.3187561035156,
+          "right": 301.3187561035156,
+          "bottom": 360.75
+        },
+        {
+          "top": 126.109375,
+          "left": 159.0546875,
+          "right": 226.4453125,
+          "bottom": 146.109375
+        }
+      ]
+    },
+    "active": {
+      "viewport": [
+        375,
+        812
+      ],
+      "overflow": false,
+      "panel": {
+        "top": 470.796875,
+        "left": 6,
+        "right": 369,
+        "bottom": 807
+      },
+      "controls": {
+        "top": 737.921875,
+        "left": 18,
+        "right": 357,
+        "bottom": 775.609375
+      },
+      "pins": [
+        {
+          "top": 338.0625,
+          "left": 57.56812286376953,
+          "right": 124.95874786376953,
+          "bottom": 358.0625
+        },
+        {
+          "top": 340.75,
+          "left": 240.19749450683594,
+          "right": 307.588134765625,
+          "bottom": 360.75
+        },
+        {
+          "top": 126.109375,
+          "left": 159.0546875,
+          "right": 226.4453125,
+          "bottom": 146.109375
+        }
+      ]
+    },
+    "relay": {
+      "time": 14,
+      "phase": 2,
+      "title": "中脑把输入送到两侧",
+      "apertures": [
+        8.119999885559082,
+        8.119999885559082
+      ],
+      "irises": [
+        14,
+        14
+      ],
+      "light": [
+        "right"
+      ],
+      "relay": [
+        "afferent",
+        "bilateral"
+      ],
+      "route": "顶盖前区 → 双侧动眼神经副核",
+      "pins": [
+        "右眼 · 受光",
+        "左眼 · 未照光",
+        "中脑 · 定位"
+      ]
+    },
+    "closing": {
+      "time": 25.5,
+      "phase": 4,
+      "title": "光照一眼，两侧瞳孔同时缩小",
+      "apertures": [
+        4.607679843902588,
+        4.607679843902588
+      ],
+      "irises": [
+        14,
+        14
+      ],
+      "light": [
+        "right"
+      ],
+      "relay": [
+        "afferent",
+        "bilateral",
+        "efferent"
+      ],
+      "route": "右眼：直接反射　左眼：间接反射",
+      "pins": [
+        "右眼 · 直接",
+        "左眼 · 间接",
+        "中脑 · 定位"
+      ]
+    },
+    "exit": true
+  },
+  "status": "passed"
+}

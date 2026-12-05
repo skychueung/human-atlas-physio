@@ -1,0 +1,15 @@
+.thymus-panel { --thy-cortex:#d9b9c4; --thy-medulla:#e7d9c6; --thy-rim:#2f5d4f; --thy-venule:#6f86a8; --thy-cell:#6b4a86; --thy-mature:#237a5c; }
+.thymus-panel footer a { white-space:nowrap; }
+.thy-cortex { fill:var(--thy-cortex); }
+.thy-cortex-rim { fill:none; stroke:var(--thy-rim); stroke-width:2; }
+.thy-medulla { fill:var(--thy-medulla); }
+.thy-medulla-rim { fill:none; stroke:var(--thy-rim); stroke-width:1.4; opacity:.8; }
+.thy-venule { stroke:var(--thy-venule); stroke-width:3; stroke-linecap:round; }
+.thy-cell { fill:var(--thy-cell); stroke:var(--p-paper); stroke-width:1; }
+.thy-cell.is-mature { fill:var(--thy-mature); }
+.thymus-lesson .thymus-pin { --leader:19px; transform:translate(var(--leader),calc(-50% + var(--pin-offset))); font-size:12px; }
+.thymus-lesson .thymus-pin.pin-left { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))); }
+.thymus-lesson .thymus-pin::before { width:calc(var(--leader) - 7px); pointer-events:none; }
+@media(max-width:699px) and (orientation:portrait) { .thymus-lesson .thymus-pin { --leader:13px; font-size:11px; } }
+@media(orientation:landscape) and (max-height:400px) { .studio.thymus-lesson { min-height:0; height:100dvh; } }
+@media(prefers-color-scheme:dark) { .thymus-panel { --thy-cortex:#5a4a52; --thy-medulla:#4a4238; --thy-rim:#bfe0d0; --thy-venule:#a9c2df; --thy-cell:#d3b4ea; --thy-mature:#8fd9bb; } }

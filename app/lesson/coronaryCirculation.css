@@ -1,0 +1,21 @@
+.coronary-panel { --coronary-artery:#b44a40; --coronary-vein:#5b6fa4; --coronary-front:#c2413a; --coronary-heart:#e3c3b6; --coronary-chamber:#d3a79c; --coronary-sinus:#7a6aa8; --coronary-cap:#d9a53f; --coronary-tissue:#8c6a60 }
+.coronary-inset .coronary-heart { fill:var(--coronary-heart); stroke:var(--coronary-tissue); stroke-width:1.1; opacity:.85 }
+.coronary-inset .coronary-chamber { fill:var(--coronary-chamber); stroke:var(--coronary-tissue); stroke-width:.8; opacity:.55 }
+.coronary-inset .coronary-aorta { fill:none; stroke:var(--coronary-tissue); stroke-width:7; stroke-linecap:round; opacity:.6 }
+.coronary-inset .coronary-artery { fill:none; stroke:var(--coronary-artery); stroke-width:2.6; stroke-linecap:round; stroke-linejoin:round }
+.coronary-inset .coronary-circ { stroke-width:1.9; opacity:.75 }
+.coronary-inset .coronary-vein { fill:none; stroke:var(--coronary-vein); stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round }
+.coronary-inset .coronary-sinus { fill:var(--coronary-sinus); opacity:.9 }
+.coronary-inset .coronary-front { fill:none; stroke:var(--coronary-front); stroke-width:3.2; stroke-linecap:round; stroke-linejoin:round; stroke-dashoffset:0 }
+.coronary-inset .coronary-cap { fill:var(--coronary-cap) }
+.coronary-inset .coronary-drop { fill:var(--coronary-vein) }
+.coronary-panel .coronary-inset text { font-size:9px; fill:var(--p-muted); font-weight:600 }
+.coronary-lesson .coronary-pin { --leader:16px; transform:translate(var(--leader),calc(-50% + var(--pin-offset))); font-size:12px }
+.coronary-lesson .coronary-pin.pin-left { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))) }
+.coronary-lesson .coronary-pin::before { width:calc(var(--leader) - 6px); pointer-events:none }
+@media(max-width:699px) and (orientation:portrait) { .coronary-lesson .coronary-pin { --leader:10px; font-size:11px }
+  /* The coronary-sinus label sits near the left edge on a phone, so it is drawn to the right there. */
+  .coronary-lesson .coronary-pin[data-organ="冠状窦"] { transform:translate(var(--leader),calc(-50% + var(--pin-offset))) }
+  .coronary-lesson .coronary-pin[data-organ="冠状窦"]::before { left:auto; right:100% } }
+@media(orientation:landscape) and (max-height:400px) { .studio.coronary-lesson { min-height:0; height:100dvh; } }
+@media(prefers-color-scheme:dark) { .coronary-panel { --coronary-artery:#e08a7c; --coronary-vein:#9fb4e2; --coronary-front:#ff9a8a; --coronary-heart:#5b443e; --coronary-chamber:#6f4f47; --coronary-sinus:#b3a2e0; --coronary-cap:#f0c66a; --coronary-tissue:#c6a79b } }

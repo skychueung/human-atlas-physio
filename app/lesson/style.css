@@ -1,0 +1,429 @@
+.learning
+  > :is(
+    .vignette,
+    .identity,
+    .top-actions,
+    .layers-panel,
+    .view-controls,
+    .scene-caption,
+    .bottom-dock,
+    .studio-footer,
+    .search-panel,
+    .course-catalog
+  ) {
+  display: none !important;
+}
+.course-entry,
+.course-catalog button,
+.course-ui button {
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 9px;
+  cursor: pointer;
+  padding: 8px 12px;
+  border: 1px solid #b8ccc5;
+  background: white;
+  color: #204a43;
+}
+.course-entry {
+  background: #13544c;
+  color: white;
+}
+.course-catalog {
+  position: absolute;
+  right: 25px;
+  top: 85px;
+  max-height: calc(100dvh - 96px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 17px;
+  z-index: 12;
+}
+.course-catalog small,
+.course-catalog button {
+  display: block;
+  margin: 5px;
+}
+.course-ui {
+  font:
+    15px/1.55 system-ui,
+    "Microsoft YaHei",
+    sans-serif;
+  color: #173a33;
+}
+.course-head,
+.lesson-card,
+.lesson-nav {
+  position: absolute;
+  z-index: 3;
+}
+.course-head {
+  left: 3vw;
+  top: 3vh;
+  pointer-events: none;
+}
+.course-head h1 {
+  font-size: clamp(17px, 2vw, 29px);
+  font-weight: 650;
+  margin: 2px 0;
+}
+.course-head small,
+.lesson-kicker,
+.lesson-scroll small {
+  font-size: 11px;
+  font-weight: 750;
+  color: #437269;
+  letter-spacing: 0.1em;
+}
+.lesson-card {
+  right: 16px;
+  top: 16px;
+  width: min(44vw, 490px);
+  bottom: 80px;
+  background: #fffefa;
+  box-shadow: 0 8px 36px #12332b1a;
+  border: 1px solid #cad7d0;
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.lesson-scroll {
+  overflow: auto;
+  overscroll-behavior: contain;
+  flex: 1;
+  padding: 20px 24px;
+}
+.lesson-scroll h2 {
+  font-size: 23px;
+  line-height: 1.3;
+  margin: 6px 0 17px;
+  font-weight: 700;
+}
+.lesson-scroll p {
+  margin: 3px 0 12px;
+}
+.lesson-scroll ol {
+  list-style: decimal;
+  padding-left: 22px;
+}
+.lesson-scroll li {
+  margin: 8px 0;
+}
+.lesson-scroll h3 {
+  font-weight: 650;
+  margin: 3px 0;
+}
+.lesson-scroll summary {
+  cursor: pointer;
+  padding: 6px 0;
+  font-weight: 600;
+}
+.lesson-scroll details {
+  border-top: 1px solid #d8e4da;
+  padding: 3px 0;
+}
+.lesson-scroll a {
+  color: #075d71;
+  text-decoration: underline;
+}
+.lesson-scroll figure {
+  margin: 6px 0;
+  background: #f4f7f3;
+  border-radius: 10px;
+  padding: 8px;
+}
+.lesson-scroll figcaption {
+  color: #566e64;
+  font-size: 11px;
+}
+.lesson-figure {
+  width: 100%;
+  display: block;
+}
+.lesson-figure text {
+  font:
+    12px system-ui,
+    sans-serif;
+}
+.lesson-scroll .notice {
+  border-left: 3px solid #c0934d;
+  padding-left: 9px;
+  color: #735229;
+}
+.lesson-nav {
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 1px solid #cbd9d3;
+  background: #fffefa;
+  border-radius: 14px;
+  padding: 7px;
+  display: flex;
+  gap: 5px;
+  max-width: 98vw;
+  white-space: nowrap;
+  box-shadow: 0 4px 20px #13282612;
+}
+.course-ui button.primary,
+.course-ui button[aria-pressed="true"] {
+  color: white;
+  background: #155c50;
+}
+.course-ui button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.course-ui button:focus-visible,
+.course-entry:focus-visible {
+  outline: 3px solid #bb753c;
+}
+.legend {
+  border-top: 1px solid #cedbd3;
+  padding: 8px 20px;
+  font-size: 12px;
+  background: #f6f8f4;
+}
+.legend b,
+.blood {
+  color: #92550c;
+}
+.legend strong {
+  color: #5a4887;
+}
+.blood span {
+  color: #57675d;
+}
+.compare {
+  display: grid;
+  gap: 5px;
+  padding: 10px 0;
+}
+.compare b {
+  background: #e1eee7;
+  padding: 8px;
+}
+.quiz {
+  padding: 12px;
+  background: #f6eedf;
+  border-radius: 12px;
+  margin: 10px 0;
+}
+.quiz button,
+.branch-tabs button {
+  margin: 3px;
+}
+.response {
+  font-size: 14px;
+  padding-top: 8px;
+}
+.response button {
+  display: block;
+}
+.organ-pin {
+  pointer-events: none;
+  position: absolute;
+  z-index: 1;
+  font: 600 12px system-ui;
+  color: #114c43;
+  white-space: nowrap;
+  transform: translate(35px, calc(-50% + var(--pin-offset)));
+  background: #fffffff0;
+  padding: 2px 5px;
+  border: 1px solid #8ea99a;
+  border-radius: 4px;
+}
+.organ-pin:before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 100%;
+  width: 35px;
+  border-top: 1px solid #68867b;
+}
+.organ-pin.pin-left {
+  transform: translate(calc(-100% - 35px), calc(-50% + var(--pin-offset)));
+}
+.organ-pin.pin-left:before {
+  right: auto;
+  left: 100%;
+}
+.absorb {
+  animation: absorb 2.2s ease-in-out infinite;
+}
+.voltage {
+  animation: appear 1.4s ease-in both;
+}
+.trend-stroke {
+  stroke-dasharray: 1;
+  animation: draw 2.2s ease both;
+}
+.still * {
+  animation-play-state: paused !important;
+}
+@keyframes absorb {
+  0%,
+  15% {
+    transform: translateX(0);
+  }
+  85%,
+  100% {
+    transform: translateX(131px);
+  }
+}
+@keyframes appear {
+  0%,
+  48% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .course-ui * {
+    animation: none !important;
+  }
+}
+@media (max-width: 779px) {
+  .course-head {
+    top: 6px;
+    left: 12px;
+  }
+  .course-head small {
+    font-size: 9px;
+  }
+  .lesson-card {
+    top: 43%;
+    width: auto;
+    left: 7px;
+    right: 7px;
+    bottom: 78px;
+  }
+  .lesson-scroll {
+    padding: 12px;
+  }
+  .lesson-scroll h2 {
+    margin-bottom: 8px;
+    font-size: 18px;
+  }
+  .lesson-nav {
+    width: calc(100% - 12px);
+    max-width: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    bottom: 3px;
+    gap: 3px;
+    padding: 4px;
+  }
+  .lesson-nav button {
+    padding: 4px 6px;
+    font-size: 12px;
+  }
+  .legend {
+    padding: 4px 10px;
+    font-size: 11px;
+  }
+  .course-catalog {
+    right: 8px;
+    top: 63px;
+  }
+  .top-actions .course-entry {
+    font-size: 12px;
+    padding: 6px;
+  }
+  .organ-pin {
+    font-size: 10px;
+  }
+}
+
+@keyframes fade-k {
+  from {
+    stroke-width: 4;
+  }
+  to {
+    stroke-width: 1;
+  }
+}
+.k-fade {
+  animation: fade-k 0.6s both;
+}
+@keyframes release {
+  from {
+    transform: translateY(19px);
+    opacity: 0.15;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+.release {
+  animation: release 1s both;
+}
+@keyframes vesicle {
+  0%,
+  20% {
+    transform: none;
+  }
+  100% {
+    transform: translate(74px, -44px);
+  }
+}
+.vesicle-travel {
+  animation: vesicle 1.8s ease-in-out both;
+}
+.transporters {
+  animation: appear 0.6s 1.3s both;
+}
+.muscle-entry {
+  animation: appear 0.6s 1.8s both;
+}
+.recall {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+}
+.studio .top-actions .course-entry {
+  width: auto;
+  padding: 0 12px;
+  color: #164f42;
+  background: #e6f2eb;
+}
+.course-ui .primary:hover,
+.course-ui button[aria-pressed="true"]:hover {
+  color: white;
+  background: #0d493d;
+}
+@media (prefers-reduced-motion: reduce) {
+  .course-ui * {
+    animation: none !important;
+  }
+}
+.lesson-card > .lesson-kicker {
+  padding: 12px 24px 0;
+  background: #fffefa;
+}
+.lesson-card > .lesson-scroll {
+  padding-top: 8px;
+}
+
+.phys-flow{animation:phys-flow 2s linear infinite}
+@keyframes phys-flow{0%{opacity:0;transform:translate(0,0)}12%,85%{opacity:1}100%{opacity:0;transform:translate(var(--dx),var(--dy))}}
+@media(prefers-reduced-motion:reduce){.phys-flow{animation:none}.trend-stroke{stroke-dashoffset:0}}
+.standalone-process{position:fixed;inset:0;background:#eef4f1;overflow:auto}
+.standalone-process .course-ui{max-width:760px;margin:auto;padding:18px 14px}
+.standalone-process .course-head,.standalone-process .lesson-card,.standalone-process .lesson-nav{position:static;transform:none;width:100%;margin:0 0 12px}
+.standalone-process .lesson-card{max-height:none;height:auto}
+.standalone-process .lesson-nav{position:sticky;bottom:0;flex-wrap:wrap;background:#fffefa}
+.bodyflow-ui{position:absolute;left:14px;bottom:16px;z-index:5;width:min(350px,calc(100% - 28px));border:1px solid #bdd4c8;background:#fffffff1;border-radius:14px;padding:12px 16px;box-shadow:0 4px 22px #102f2017}.bodyflow-ui h2{font-size:19px;margin:2px 0}.bodyflow-ui p{margin:4px 0;font-size:13px}.bodyflow-ui small{font-size:11px}.bodyflow-ui>div{display:flex;align-items:center;gap:6px;margin-top:6px}.bodyflow-ui input{min-width:40px;flex:1}

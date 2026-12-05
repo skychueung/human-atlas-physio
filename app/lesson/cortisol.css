@@ -1,0 +1,14 @@
+.hpa-panel {--signal:#006293;--inhibit:#a34812;--cortex:#dbe7de}
+.hpa-node,.hpa-cortex,.hpa-medulla {stroke:var(--p-muted);stroke-width:1.35}.hpa-node,.hpa-medulla {fill:var(--p-paper)}.hpa-cortex {fill:var(--cortex)}
+.hpa-track {fill:var(--p-edge)}.hpa-signal {fill:var(--signal)}
+.hpa-route path,.hpa-band,.hpa-release-path,.hpa-leader,.hpa-feedback path {fill:none;stroke-linecap:round;stroke-linejoin:round}
+.hpa-route path,.hpa-leader {stroke:var(--p-muted);stroke-width:1.35}.hpa-route.current path,.hpa-release-path {stroke:var(--signal);stroke-width:2.4}
+.hpa-band {stroke:var(--p-accent);stroke-width:3.5;stroke-dasharray:1 2}.hpa-feedback path {stroke:var(--inhibit);stroke-width:2.4}
+.hpa-inset svg text.hpa-small,.hpa-inset svg text.hpa-caption {font-size:10px}.hpa-inset svg text.hpa-caption {fill:var(--p-muted)}
+.hpa-lesson .hpa-pin {--leader:19px;transform:translate(var(--leader),-50%);font-size:12px}.hpa-lesson .hpa-pin.pin-left {transform:translate(calc(-100% - var(--leader)),-50%)}.hpa-lesson .hpa-pin::before {width:var(--leader);pointer-events:none}
+/* Leave a gap at the two brain landmarks: a full-length HTML leader would cut through the WebGL T end. */
+.hpa-lesson .hpa-pin:is([data-organ="下丘脑"],[data-organ="垂体"]) {--leader:34px;--glyph-gap:23px}
+.hpa-lesson .hpa-pin:is([data-organ="下丘脑"],[data-organ="垂体"])::before {width:calc(var(--leader) - var(--glyph-gap))}
+@media(max-width:699px) and (orientation:portrait){.hpa-lesson .hpa-pin {--leader:12px;font-size:11px}.hpa-lesson .hpa-pin:is([data-organ="下丘脑"],[data-organ="垂体"]) {--leader:23px;--glyph-gap:15px}.hpa-inset svg {height:108px}}
+@media(orientation:landscape) and (max-height:400px){.studio.hpa-lesson {height:100dvh;min-height:0}}
+@media(prefers-color-scheme:dark){.hpa-panel {--signal:#82c9f3;--inhibit:#ffb685;--cortex:#354f43}}

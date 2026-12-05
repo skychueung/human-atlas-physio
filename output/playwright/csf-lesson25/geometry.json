@@ -1,0 +1,209 @@
+{
+  "parts": {
+    "FJ1755": {
+      "id": "FJ1755",
+      "concept": "FMA61934",
+      "vertices": 1652,
+      "triangles": 2594
+    },
+    "FJ1767": {
+      "id": "FJ1767",
+      "concept": "FMA78450",
+      "vertices": 1978,
+      "triangles": 3952
+    },
+    "FJ1752": {
+      "id": "FJ1752",
+      "concept": "FMA75351",
+      "vertices": 515,
+      "triangles": 1016
+    },
+    "FJ1730": {
+      "id": "FJ1730",
+      "concept": "FMA78454",
+      "vertices": 593,
+      "triangles": 1130
+    },
+    "FJ1738": {
+      "id": "FJ1738",
+      "concept": "FMA78467",
+      "vertices": 222,
+      "triangles": 352
+    },
+    "FJ1731": {
+      "id": "FJ1731",
+      "concept": "FMA78469",
+      "vertices": 1130,
+      "triangles": 2150
+    },
+    "FJ1781": {
+      "id": "FJ1781",
+      "concept": "FMA67944",
+      "vertices": 2725,
+      "triangles": 5238
+    },
+    "FJ1791": {
+      "id": "FJ1791",
+      "concept": "FMA72976",
+      "vertices": 2064,
+      "triangles": 3484
+    },
+    "FJ1835": {
+      "id": "FJ1835",
+      "concept": "FMA72672",
+      "vertices": 2583,
+      "triangles": 4216
+    },
+    "FJ1833": {
+      "id": "FJ1833",
+      "concept": "FMA72654",
+      "vertices": 2348,
+      "triangles": 4042
+    }
+  },
+  "route": {
+    "points": 32,
+    "ventricular": 23,
+    "legFraction": 0.453,
+    "totalLength": 0
+  },
+  "pixels": {
+    "1280x720": {
+      "distance": 0.27,
+      "plexus": [
+        797,
+        391,
+        9
+      ],
+      "ventricle": [
+        761,
+        392,
+        9
+      ],
+      "fourth": [
+        807,
+        628,
+        9
+      ]
+    },
+    "375x812": {
+      "distance": 0.4766,
+      "plexus": [
+        157,
+        250,
+        9
+      ],
+      "ventricle": [
+        139,
+        248,
+        9
+      ],
+      "fourth": [
+        163,
+        403,
+        9
+      ]
+    }
+  },
+  "clockSamples": 3001,
+  "phases": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "checkpoints": [
+    {
+      "at": 0,
+      "phase": 0,
+      "make": 0,
+      "fill": 0,
+      "spread": 0,
+      "absorb": 0,
+      "route": 0
+    },
+    {
+      "at": 4,
+      "phase": 0,
+      "make": 0,
+      "fill": 0,
+      "spread": 0,
+      "absorb": 0,
+      "route": 0
+    },
+    {
+      "at": 8,
+      "phase": 1,
+      "make": 0.259,
+      "fill": 0,
+      "spread": 0,
+      "absorb": 0,
+      "route": 0
+    },
+    {
+      "at": 12,
+      "phase": 2,
+      "make": 1,
+      "fill": 0.183,
+      "spread": 0,
+      "absorb": 0,
+      "route": 0.083
+    },
+    {
+      "at": 16,
+      "phase": 2,
+      "make": 1,
+      "fill": 0.699,
+      "spread": 0,
+      "absorb": 0,
+      "route": 0.317
+    },
+    {
+      "at": 20,
+      "phase": 3,
+      "make": 1,
+      "fill": 1,
+      "spread": 0,
+      "absorb": 0,
+      "route": 0.453
+    },
+    {
+      "at": 24,
+      "phase": 3,
+      "make": 1,
+      "fill": 1,
+      "spread": 0.606,
+      "absorb": 0,
+      "route": 0.785
+    },
+    {
+      "at": 26,
+      "phase": 4,
+      "make": 1,
+      "fill": 1,
+      "spread": 0.945,
+      "absorb": 0,
+      "route": 0.97
+    },
+    {
+      "at": 28,
+      "phase": 4,
+      "make": 1,
+      "fill": 1,
+      "spread": 1,
+      "absorb": 0.352,
+      "route": 1
+    },
+    {
+      "at": 30,
+      "phase": 4,
+      "make": 1,
+      "fill": 1,
+      "spread": 1,
+      "absorb": 1,
+      "route": 1
+    }
+  ],
+  "maxVentricularOffset": 0.0012
+}

@@ -1,0 +1,20 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - generic "Interactive human anatomy. Drag to orbit, pinch or scroll to zoom, and tap a structure to inspect it." [ref=e19]
+    - button "点击右股外侧肌开始播放" [ref=e20] [cursor=pointer]: 右股外侧肌 · 兴奋传递
+  - region "骨骼肌兴奋收缩耦联" [ref=e12]:
+    - text: 415 基础机制 / 右股外侧肌
+    - heading "肌膜兴奋，肌质网释钙" [level=2] [ref=e21]
+    - paragraph [ref=e14]: 终板去极化达到阈值后，肌动作电位沿肌膜传播并进入 T 管，触发肌质网向肌浆释放 Ca²⁺。
+    - img "局部放大：肌质网钙与肌节" [ref=e22]:
+      - generic [ref=e23]: 肌质网
+      - generic [ref=e32]: 蓝点：Ca²⁺
+      - generic [ref=e34]: 肌节 · Z 线
+    - generic [ref=e35]:
+      - button "继续" [active] [ref=e36] [cursor=pointer]
+      - slider "肌肉演示进度" [ref=e37]: "12"
+    - generic [ref=e15]:
+      - text: 神经支走行、局部形变与时间均为教学示意。
+      - link "教材依据 ↗" [ref=e16] [cursor=pointer]:
+        - /url: https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation
+    - button "退出演示" [ref=e18] [cursor=pointer]

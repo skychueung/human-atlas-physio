@@ -1,0 +1,16 @@
+.glottal-panel { --gl-gap:#e2edea; --gl-lig:#496d68; --gl-back:#006293; --gl-air:#a34812; }
+.glottal-panel footer a { white-space:nowrap; }
+.gl-gap { fill:var(--gl-gap); }
+.gl-lig, .gl-brace, .gl-guide { fill:none; stroke:var(--gl-lig); stroke-linecap:round; stroke-linejoin:round; }
+.gl-lig { stroke-width:4; }
+.gl-brace { stroke-width:2; }
+.gl-guide { stroke-width:1; stroke-dasharray:3 3; }
+.gl-back { fill:var(--gl-back); stroke:var(--p-paper); stroke-width:1; }
+.gl-front { fill:var(--p-ink); }
+.gl-air { fill:var(--gl-air); }
+.glottal-lesson .glottal-pin { --leader:23px; transform:translate(var(--leader),calc(-50% + var(--pin-offset))); font-size:12px; }
+.glottal-lesson .glottal-pin.pin-left { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))); }
+.glottal-lesson .glottal-pin::before { width:calc(var(--leader) - 9px); pointer-events:none; }
+@media (max-width:699px) and (orientation:portrait) { .glottal-lesson .glottal-pin { --leader:15px; font-size:11px; } }
+@media (orientation:landscape) and (max-height:400px) { .studio.glottal-lesson { min-height:0; height:100dvh; } }
+@media (prefers-color-scheme:dark) { .glottal-panel { --gl-gap:#344944; --gl-lig:#b4cdc7; --gl-back:#8ed3fa; --gl-air:#ffb487; } }
