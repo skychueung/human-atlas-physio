@@ -1,0 +1,353 @@
+{
+  "parts": {
+    "FJ2766": {
+      "id": "FJ2766",
+      "concept": "FMA59803",
+      "vertices": 123,
+      "triangles": 228
+    },
+    "FJ2765": {
+      "id": "FJ2765",
+      "concept": "FMA59805",
+      "vertices": 143,
+      "triangles": 230
+    },
+    "FJ2761": {
+      "id": "FJ2761",
+      "concept": "FMA54640",
+      "vertices": 265,
+      "triangles": 502
+    },
+    "FJ1769": {
+      "id": "FJ1769",
+      "concept": "FMA62004",
+      "vertices": 755,
+      "triangles": 1326
+    },
+    "FJ1831": {
+      "id": "FJ1831",
+      "concept": "FMA62004",
+      "vertices": 817,
+      "triangles": 1392
+    }
+  },
+  "route": {
+    "points": 4,
+    "totalLength": 0.0368,
+    "segments": [
+      [
+        "submandibular",
+        0,
+        1
+      ],
+      [
+        "bridge-to-sublingual",
+        1,
+        2
+      ],
+      [
+        "bridge-to-mouth-floor",
+        2,
+        3
+      ]
+    ]
+  },
+  "pixels": {
+    "1280x720": {
+      "distance": 0.18,
+      "submandibular": [
+        919,
+        586,
+        9
+      ],
+      "sublingual": [
+        828,
+        618,
+        9
+      ],
+      "tongue": [
+        737,
+        507,
+        9
+      ],
+      "medulla": [
+        842,
+        175,
+        9
+      ],
+      "bolus": [
+        739,
+        520,
+        9
+      ]
+    },
+    "375x812": {
+      "distance": 0.313,
+      "submandibular": [
+        232,
+        369,
+        9
+      ],
+      "sublingual": [
+        178,
+        377,
+        9
+      ],
+      "tongue": [
+        129,
+        313,
+        9
+      ],
+      "medulla": [
+        186,
+        106,
+        9
+      ],
+      "bolus": [
+        130,
+        320,
+        9
+      ]
+    },
+    "812x375": {
+      "distance": 0.18,
+      "submandibular": [
+        627,
+        305,
+        9
+      ],
+      "sublingual": [
+        580,
+        322,
+        9
+      ],
+      "tongue": [
+        532,
+        264,
+        9
+      ],
+      "medulla": [
+        587,
+        91,
+        9
+      ],
+      "bolus": [
+        534,
+        271,
+        9
+      ]
+    }
+  },
+  "clockSamples": 3201,
+  "phases": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "checkpoints": [
+    {
+      "at": 0,
+      "phase": 0,
+      "food": 0,
+      "afferent": 0,
+      "efferent": 0,
+      "secrete": 0,
+      "flow": 0,
+      "digest": 0
+    },
+    {
+      "at": 2,
+      "phase": 0,
+      "food": 0,
+      "afferent": 0,
+      "efferent": 0,
+      "secrete": 0,
+      "flow": 0,
+      "digest": 0
+    },
+    {
+      "at": 4,
+      "phase": 1,
+      "food": 0,
+      "afferent": 0,
+      "efferent": 0,
+      "secrete": 0,
+      "flow": 0,
+      "digest": 0
+    },
+    {
+      "at": 5,
+      "phase": 1,
+      "food": 0.25,
+      "afferent": 0.2,
+      "efferent": 0,
+      "secrete": 0,
+      "flow": 0,
+      "digest": 0
+    },
+    {
+      "at": 6,
+      "phase": 1,
+      "food": 0.5,
+      "afferent": 0.4,
+      "efferent": 0,
+      "secrete": 0,
+      "flow": 0,
+      "digest": 0
+    },
+    {
+      "at": 8,
+      "phase": 2,
+      "food": 1,
+      "afferent": 0.8,
+      "efferent": 0,
+      "secrete": 0,
+      "flow": 0,
+      "digest": 0
+    },
+    {
+      "at": 10,
+      "phase": 2,
+      "food": 1,
+      "afferent": 1,
+      "efferent": 0.333,
+      "secrete": 0,
+      "flow": 0,
+      "digest": 0
+    },
+    {
+      "at": 11,
+      "phase": 2,
+      "food": 1,
+      "afferent": 1,
+      "efferent": 0.5,
+      "secrete": 0,
+      "flow": 0,
+      "digest": 0
+    },
+    {
+      "at": 12,
+      "phase": 3,
+      "food": 1,
+      "afferent": 1,
+      "efferent": 0.667,
+      "secrete": 0,
+      "flow": 0,
+      "digest": 0
+    },
+    {
+      "at": 15,
+      "phase": 3,
+      "food": 1,
+      "afferent": 1,
+      "efferent": 1,
+      "secrete": 0.375,
+      "flow": 0,
+      "digest": 0
+    },
+    {
+      "at": 16,
+      "phase": 3,
+      "food": 1,
+      "afferent": 1,
+      "efferent": 1,
+      "secrete": 0.5,
+      "flow": 0,
+      "digest": 0
+    },
+    {
+      "at": 19,
+      "phase": 4,
+      "food": 1,
+      "afferent": 1,
+      "efferent": 1,
+      "secrete": 0.875,
+      "flow": 0,
+      "digest": 0
+    },
+    {
+      "at": 21,
+      "phase": 4,
+      "food": 1,
+      "afferent": 1,
+      "efferent": 1,
+      "secrete": 1,
+      "flow": 0.25,
+      "digest": 0
+    },
+    {
+      "at": 24,
+      "phase": 5,
+      "food": 1,
+      "afferent": 1,
+      "efferent": 1,
+      "secrete": 1,
+      "flow": 0.625,
+      "digest": 0
+    },
+    {
+      "at": 26,
+      "phase": 5,
+      "food": 1,
+      "afferent": 1,
+      "efferent": 1,
+      "secrete": 1,
+      "flow": 0.875,
+      "digest": 0.286
+    },
+    {
+      "at": 27,
+      "phase": 5,
+      "food": 1,
+      "afferent": 1,
+      "efferent": 1,
+      "secrete": 1,
+      "flow": 1,
+      "digest": 0.429
+    },
+    {
+      "at": 28,
+      "phase": 5,
+      "food": 1,
+      "afferent": 1,
+      "efferent": 1,
+      "secrete": 1,
+      "flow": 1,
+      "digest": 0.571
+    },
+    {
+      "at": 30,
+      "phase": 5,
+      "food": 1,
+      "afferent": 1,
+      "efferent": 1,
+      "secrete": 1,
+      "flow": 1,
+      "digest": 0.857
+    },
+    {
+      "at": 31,
+      "phase": 5,
+      "food": 1,
+      "afferent": 1,
+      "efferent": 1,
+      "secrete": 1,
+      "flow": 1,
+      "digest": 1
+    },
+    {
+      "at": 32,
+      "phase": 5,
+      "food": 1,
+      "afferent": 1,
+      "efferent": 1,
+      "secrete": 1,
+      "flow": 1,
+      "digest": 1
+    }
+  ],
+  "maxSurfaceOffset": 0.000004
+}

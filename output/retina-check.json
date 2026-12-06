@@ -1,0 +1,284 @@
+{
+  "parts": {
+    "FJ1316": {
+      "id": "FJ1316",
+      "concept": "FMA58608",
+      "vertices": 2583,
+      "triangles": 5150
+    },
+    "FJ1289": {
+      "id": "FJ1289",
+      "concept": "FMA58240",
+      "vertices": 1209,
+      "triangles": 1576
+    },
+    "FJ1305": {
+      "id": "FJ1305",
+      "concept": "FMA58243",
+      "vertices": 753,
+      "triangles": 1502
+    },
+    "FJ1313": {
+      "id": "FJ1313",
+      "concept": "FMA50878",
+      "vertices": 280,
+      "triangles": 446
+    },
+    "FJ1772": {
+      "id": "FJ1772",
+      "concept": "FMA50878",
+      "vertices": 293,
+      "triangles": 538
+    }
+  },
+  "route": {
+    "light": {
+      "points": 3,
+      "totalLength": 0.0229,
+      "segments": [
+        [
+          "cornea",
+          0
+        ],
+        [
+          "lens",
+          1
+        ],
+        [
+          "retina",
+          2
+        ]
+      ]
+    },
+    "signal": {
+      "points": 4,
+      "totalLength": 0.0456,
+      "segments": [
+        [
+          "retina",
+          0
+        ],
+        [
+          "optic-nerve",
+          1
+        ],
+        [
+          "schematic-bridge-to-brain",
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  "pixels": {
+    "1280x720": {
+      "distance": 0.107,
+      "retina": [
+        947,
+        402,
+        9
+      ],
+      "cornea": [
+        755,
+        385,
+        9
+      ],
+      "lens": [
+        793,
+        405,
+        9
+      ],
+      "nerve": [
+        994,
+        276,
+        9
+      ]
+    },
+    "375x812": {
+      "distance": 0.1881,
+      "retina": [
+        254,
+        258,
+        9
+      ],
+      "cornea": [
+        132,
+        247,
+        9
+      ],
+      "lens": [
+        155,
+        259,
+        9
+      ],
+      "nerve": [
+        289,
+        174,
+        9
+      ]
+    },
+    "812x375": {
+      "distance": 0.107,
+      "retina": [
+        641,
+        209,
+        9
+      ],
+      "cornea": [
+        542,
+        201,
+        9
+      ],
+      "lens": [
+        562,
+        211,
+        9
+      ],
+      "nerve": [
+        666,
+        144,
+        9
+      ]
+    }
+  },
+  "clockSamples": 3201,
+  "phases": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "checkpoints": [
+    {
+      "at": 0,
+      "phase": 0,
+      "light": 0,
+      "absorb": 0,
+      "transduce": 0,
+      "signal": 0
+    },
+    {
+      "at": 2,
+      "phase": 0,
+      "light": 0,
+      "absorb": 0,
+      "transduce": 0,
+      "signal": 0
+    },
+    {
+      "at": 4,
+      "phase": 1,
+      "light": 0,
+      "absorb": 0,
+      "transduce": 0,
+      "signal": 0
+    },
+    {
+      "at": 6,
+      "phase": 1,
+      "light": 0.333,
+      "absorb": 0,
+      "transduce": 0,
+      "signal": 0
+    },
+    {
+      "at": 8,
+      "phase": 1,
+      "light": 0.667,
+      "absorb": 0,
+      "transduce": 0,
+      "signal": 0
+    },
+    {
+      "at": 10,
+      "phase": 2,
+      "light": 1,
+      "absorb": 0,
+      "transduce": 0,
+      "signal": 0
+    },
+    {
+      "at": 12,
+      "phase": 2,
+      "light": 1,
+      "absorb": 0.5,
+      "transduce": 0,
+      "signal": 0
+    },
+    {
+      "at": 14,
+      "phase": 3,
+      "light": 1,
+      "absorb": 1,
+      "transduce": 0,
+      "signal": 0
+    },
+    {
+      "at": 17,
+      "phase": 3,
+      "light": 1,
+      "absorb": 1,
+      "transduce": 0.5,
+      "signal": 0
+    },
+    {
+      "at": 20,
+      "phase": 4,
+      "light": 1,
+      "absorb": 1,
+      "transduce": 1,
+      "signal": 0
+    },
+    {
+      "at": 23,
+      "phase": 4,
+      "light": 1,
+      "absorb": 1,
+      "transduce": 1,
+      "signal": 0.375
+    },
+    {
+      "at": 26,
+      "phase": 5,
+      "light": 1,
+      "absorb": 1,
+      "transduce": 1,
+      "signal": 0.75
+    },
+    {
+      "at": 28,
+      "phase": 5,
+      "light": 1,
+      "absorb": 1,
+      "transduce": 1,
+      "signal": 1
+    },
+    {
+      "at": 30,
+      "phase": 5,
+      "light": 1,
+      "absorb": 1,
+      "transduce": 1,
+      "signal": 1
+    },
+    {
+      "at": 31,
+      "phase": 5,
+      "light": 1,
+      "absorb": 1,
+      "transduce": 1,
+      "signal": 1
+    },
+    {
+      "at": 32,
+      "phase": 5,
+      "light": 1,
+      "absorb": 1,
+      "transduce": 1,
+      "signal": 1
+    }
+  ],
+  "maxSurfaceOffset": 0
+}

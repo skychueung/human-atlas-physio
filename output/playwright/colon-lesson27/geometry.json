@@ -1,0 +1,242 @@
+{
+  "parts": {
+    "FJ2599": {
+      "id": "FJ2599",
+      "concept": "FMA11338",
+      "vertices": 155,
+      "triangles": 286
+    },
+    "FJ2566": {
+      "id": "FJ2566",
+      "concept": "FMA14545",
+      "vertices": 1176,
+      "triangles": 2112
+    },
+    "FJ2572": {
+      "id": "FJ2572",
+      "concept": "FMA14546",
+      "vertices": 1350,
+      "triangles": 2416
+    },
+    "FJ2567": {
+      "id": "FJ2567",
+      "concept": "FMA14547",
+      "vertices": 1572,
+      "triangles": 2844
+    },
+    "FJ2571": {
+      "id": "FJ2571",
+      "concept": "FMA14544",
+      "vertices": 823,
+      "triangles": 1538
+    },
+    "FJ2568": {
+      "id": "FJ2568",
+      "concept": "FMA15044",
+      "vertices": 7258,
+      "triangles": 4974
+    },
+    "FJ2569": {
+      "id": "FJ2569",
+      "concept": "FMA15042",
+      "vertices": 8142,
+      "triangles": 5260
+    },
+    "FJ2570": {
+      "id": "FJ2570",
+      "concept": "FMA15043",
+      "vertices": 4521,
+      "triangles": 3502
+    }
+  },
+  "route": {
+    "points": 51,
+    "transverseFraction": 0.2824,
+    "descendingFraction": 0.5614,
+    "rectumFraction": 0.9142,
+    "massStartFraction": 0.4182,
+    "totalLength": 0.8974
+  },
+  "pixels": {
+    "1280x720": {
+      "distance": 0.55,
+      "entry": [
+        663,
+        395,
+        9
+      ],
+      "trans": [
+        855,
+        116,
+        9
+      ],
+      "desc": [
+        1054,
+        232,
+        9
+      ],
+      "rect": [
+        847,
+        571,
+        9
+      ]
+    },
+    "375x812": {
+      "distance": 0.9462,
+      "entry": [
+        68,
+        259,
+        9
+      ],
+      "trans": [
+        193,
+        86,
+        9
+      ],
+      "desc": [
+        324,
+        153,
+        9
+      ],
+      "rect": [
+        189,
+        382,
+        9
+      ]
+    },
+    "812x375": {
+      "distance": 0.55,
+      "entry": [
+        494,
+        206,
+        9
+      ],
+      "trans": [
+        594,
+        61,
+        9
+      ],
+      "desc": [
+        698,
+        121,
+        9
+      ],
+      "rect": [
+        590,
+        297,
+        9
+      ]
+    }
+  },
+  "clockSamples": 3201,
+  "phases": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "checkpoints": [
+    {
+      "at": 0,
+      "phase": 0,
+      "route": 0.06,
+      "mix": 0,
+      "absorb": 0,
+      "form": 0,
+      "mass": 0,
+      "fill": 0
+    },
+    {
+      "at": 4,
+      "phase": 0,
+      "route": 0.077,
+      "mix": 0,
+      "absorb": 0,
+      "form": 0,
+      "mass": 0,
+      "fill": 0
+    },
+    {
+      "at": 8,
+      "phase": 1,
+      "route": 0.19,
+      "mix": 0.198,
+      "absorb": 0,
+      "form": 0,
+      "mass": 0,
+      "fill": 0
+    },
+    {
+      "at": 12,
+      "phase": 1,
+      "route": 0.351,
+      "mix": 0.945,
+      "absorb": 0,
+      "form": 0,
+      "mass": 0,
+      "fill": 0
+    },
+    {
+      "at": 16,
+      "phase": 2,
+      "route": 0.497,
+      "mix": 1,
+      "absorb": 0.316,
+      "form": 0.064,
+      "mass": 0,
+      "fill": 0
+    },
+    {
+      "at": 20,
+      "phase": 3,
+      "route": 0.56,
+      "mix": 1,
+      "absorb": 0.957,
+      "form": 0.442,
+      "mass": 0,
+      "fill": 0
+    },
+    {
+      "at": 24,
+      "phase": 3,
+      "route": 0.827,
+      "mix": 0.259,
+      "absorb": 1,
+      "form": 0.865,
+      "mass": 0.606,
+      "fill": 0
+    },
+    {
+      "at": 28,
+      "phase": 4,
+      "route": 1,
+      "mix": 0,
+      "absorb": 1,
+      "form": 1,
+      "mass": 1,
+      "fill": 0.352
+    },
+    {
+      "at": 30,
+      "phase": 4,
+      "route": 1,
+      "mix": 0,
+      "absorb": 1,
+      "form": 1,
+      "mass": 1,
+      "fill": 0.896
+    },
+    {
+      "at": 32,
+      "phase": 4,
+      "route": 1,
+      "mix": 0,
+      "absorb": 1,
+      "form": 1,
+      "mass": 1,
+      "fill": 1
+    }
+  ],
+  "maxSurfaceOffset": 0.000866
+}

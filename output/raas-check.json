@@ -1,0 +1,800 @@
+{
+  "parts": {
+    "FJ3145": {
+      "id": "FJ3145",
+      "concept": "FMA7205",
+      "name": "Left kidney",
+      "vertices": 762,
+      "triangles": 1512
+    },
+    "FJ3129": {
+      "id": "FJ3129",
+      "concept": "FMA15630",
+      "name": "Left adrenal gland",
+      "vertices": 791,
+      "triangles": 1578
+    },
+    "FJ3019": {
+      "id": "FJ3019",
+      "concept": "FMA50872",
+      "name": "Right pulmonary artery",
+      "vertices": 336,
+      "triangles": 668
+    },
+    "FJ2816": {
+      "id": "FJ2816",
+      "concept": "FMA13365",
+      "name": "Caudate lobe of liver",
+      "vertices": 600,
+      "triangles": 1176
+    },
+    "FJ2818": {
+      "id": "FJ2818",
+      "concept": "FMA15739",
+      "name": "Hepatovenous segment II",
+      "vertices": 1757,
+      "triangles": 3150
+    },
+    "FJ2819": {
+      "id": "FJ2819",
+      "concept": "FMA15741",
+      "name": "Hepatovenous segment III",
+      "vertices": 1312,
+      "triangles": 2270
+    },
+    "FJ2820": {
+      "id": "FJ2820",
+      "concept": "FMA15742",
+      "name": "Hepatovenous segment IV",
+      "vertices": 3872,
+      "triangles": 3946
+    },
+    "FJ2821": {
+      "id": "FJ2821",
+      "concept": "FMA15743",
+      "name": "Hepatovenous segment V",
+      "vertices": 1809,
+      "triangles": 2516
+    },
+    "FJ2822": {
+      "id": "FJ2822",
+      "concept": "FMA15744",
+      "name": "Hepatovenous segment VI",
+      "vertices": 2263,
+      "triangles": 4278
+    },
+    "FJ2409": {
+      "id": "FJ2409",
+      "concept": "FMA15745",
+      "name": "Hepatovenous segment VII",
+      "vertices": 1454,
+      "triangles": 1876
+    },
+    "FJ2823": {
+      "id": "FJ2823",
+      "concept": "FMA15746",
+      "name": "Hepatovenous segment VIII",
+      "vertices": 2454,
+      "triangles": 4214
+    },
+    "FJ2824": {
+      "id": "FJ2824",
+      "concept": "FMA15746",
+      "name": "Hepatovenous segment VIII",
+      "vertices": 2793,
+      "triangles": 4750
+    },
+    "FJ2449": {
+      "id": "FJ2449",
+      "concept": "FMA68215",
+      "name": "Lateral segmental bronchial tree",
+      "vertices": 214,
+      "triangles": 356
+    },
+    "FJ2451": {
+      "id": "FJ2451",
+      "concept": "FMA68214",
+      "name": "Medial segmental bronchial tree",
+      "vertices": 244,
+      "triangles": 422
+    },
+    "FJ2452": {
+      "id": "FJ2452",
+      "concept": "FMA68321",
+      "name": "Right anterior basal segmental bronchial tree",
+      "vertices": 213,
+      "triangles": 362
+    },
+    "FJ2453": {
+      "id": "FJ2453",
+      "concept": "FMA68212",
+      "name": "Right anterior segmental bronchial tree",
+      "vertices": 197,
+      "triangles": 330
+    },
+    "FJ2454": {
+      "id": "FJ2454",
+      "concept": "FMA68211",
+      "name": "Right apical segmental bronchial tree",
+      "vertices": 188,
+      "triangles": 324
+    },
+    "FJ2455": {
+      "id": "FJ2455",
+      "concept": "FMA68220",
+      "name": "Right lateral basal segmental bronchial tree",
+      "vertices": 188,
+      "triangles": 298
+    },
+    "FJ2456": {
+      "id": "FJ2456",
+      "concept": "FMA68218",
+      "name": "Right medial basal segmental bronchial tree",
+      "vertices": 99,
+      "triangles": 140
+    },
+    "FJ2457": {
+      "id": "FJ2457",
+      "concept": "FMA68221",
+      "name": "Right posterior basal segmental bronchial tree",
+      "vertices": 178,
+      "triangles": 290
+    },
+    "FJ2458": {
+      "id": "FJ2458",
+      "concept": "FMA68213",
+      "name": "Right posterior segmental bronchial tree",
+      "vertices": 272,
+      "triangles": 474
+    },
+    "FJ2459": {
+      "id": "FJ2459",
+      "concept": "FMA68216",
+      "name": "Right superior segmental bronchial tree",
+      "vertices": 162,
+      "triangles": 238
+    },
+    "FJ2470": {
+      "id": "FJ2470",
+      "concept": "FMA68221",
+      "name": "Right posterior basal segmental bronchial tree",
+      "vertices": 191,
+      "triangles": 312
+    },
+    "FJ2481": {
+      "id": "FJ2481",
+      "concept": "FMA68221",
+      "name": "Right posterior basal segmental bronchial tree",
+      "vertices": 201,
+      "triangles": 216
+    },
+    "FJ2486": {
+      "id": "FJ2486",
+      "concept": "FMA68221",
+      "name": "Right posterior basal segmental bronchial tree",
+      "vertices": 140,
+      "triangles": 204
+    },
+    "FJ2487": {
+      "id": "FJ2487",
+      "concept": "FMA68221",
+      "name": "Right posterior basal segmental bronchial tree",
+      "vertices": 280,
+      "triangles": 426
+    },
+    "FJ2488": {
+      "id": "FJ2488",
+      "concept": "FMA68218",
+      "name": "Right medial basal segmental bronchial tree",
+      "vertices": 141,
+      "triangles": 160
+    },
+    "FJ2489": {
+      "id": "FJ2489",
+      "concept": "FMA68221",
+      "name": "Right posterior basal segmental bronchial tree",
+      "vertices": 223,
+      "triangles": 344
+    },
+    "FJ2490": {
+      "id": "FJ2490",
+      "concept": "FMA68220",
+      "name": "Right lateral basal segmental bronchial tree",
+      "vertices": 220,
+      "triangles": 334
+    },
+    "FJ2491": {
+      "id": "FJ2491",
+      "concept": "FMA68220",
+      "name": "Right lateral basal segmental bronchial tree",
+      "vertices": 224,
+      "triangles": 316
+    },
+    "FJ2492": {
+      "id": "FJ2492",
+      "concept": "FMA68220",
+      "name": "Right lateral basal segmental bronchial tree",
+      "vertices": 186,
+      "triangles": 234
+    },
+    "FJ2493": {
+      "id": "FJ2493",
+      "concept": "FMA68321",
+      "name": "Right anterior basal segmental bronchial tree",
+      "vertices": 237,
+      "triangles": 314
+    },
+    "FJ2494": {
+      "id": "FJ2494",
+      "concept": "FMA68321",
+      "name": "Right anterior basal segmental bronchial tree",
+      "vertices": 174,
+      "triangles": 246
+    },
+    "FJ2495": {
+      "id": "FJ2495",
+      "concept": "FMA68216",
+      "name": "Right superior segmental bronchial tree",
+      "vertices": 295,
+      "triangles": 450
+    },
+    "FJ2496": {
+      "id": "FJ2496",
+      "concept": "FMA68216",
+      "name": "Right superior segmental bronchial tree",
+      "vertices": 355,
+      "triangles": 604
+    },
+    "FJ2497": {
+      "id": "FJ2497",
+      "concept": "FMA68216",
+      "name": "Right superior segmental bronchial tree",
+      "vertices": 191,
+      "triangles": 256
+    },
+    "FJ2498": {
+      "id": "FJ2498",
+      "concept": "FMA68216",
+      "name": "Right superior segmental bronchial tree",
+      "vertices": 305,
+      "triangles": 508
+    },
+    "FJ2499": {
+      "id": "FJ2499",
+      "concept": "FMA68216",
+      "name": "Right superior segmental bronchial tree",
+      "vertices": 240,
+      "triangles": 388
+    },
+    "FJ2500": {
+      "id": "FJ2500",
+      "concept": "FMA68216",
+      "name": "Right superior segmental bronchial tree",
+      "vertices": 165,
+      "triangles": 250
+    },
+    "FJ2501": {
+      "id": "FJ2501",
+      "concept": "FMA68216",
+      "name": "Right superior segmental bronchial tree",
+      "vertices": 257,
+      "triangles": 426
+    },
+    "FJ2502": {
+      "id": "FJ2502",
+      "concept": "FMA68216",
+      "name": "Right superior segmental bronchial tree",
+      "vertices": 200,
+      "triangles": 290
+    },
+    "FJ2503": {
+      "id": "FJ2503",
+      "concept": "FMA68215",
+      "name": "Lateral segmental bronchial tree",
+      "vertices": 250,
+      "triangles": 320
+    },
+    "FJ2504": {
+      "id": "FJ2504",
+      "concept": "FMA68215",
+      "name": "Lateral segmental bronchial tree",
+      "vertices": 404,
+      "triangles": 540
+    },
+    "FJ2505": {
+      "id": "FJ2505",
+      "concept": "FMA68215",
+      "name": "Lateral segmental bronchial tree",
+      "vertices": 291,
+      "triangles": 398
+    },
+    "FJ2506": {
+      "id": "FJ2506",
+      "concept": "FMA68214",
+      "name": "Medial segmental bronchial tree",
+      "vertices": 327,
+      "triangles": 546
+    },
+    "FJ2507": {
+      "id": "FJ2507",
+      "concept": "FMA68214",
+      "name": "Medial segmental bronchial tree",
+      "vertices": 311,
+      "triangles": 474
+    },
+    "FJ2508": {
+      "id": "FJ2508",
+      "concept": "FMA68214",
+      "name": "Medial segmental bronchial tree",
+      "vertices": 195,
+      "triangles": 256
+    },
+    "FJ2509": {
+      "id": "FJ2509",
+      "concept": "FMA68212",
+      "name": "Right anterior segmental bronchial tree",
+      "vertices": 328,
+      "triangles": 516
+    },
+    "FJ2510": {
+      "id": "FJ2510",
+      "concept": "FMA68212",
+      "name": "Right anterior segmental bronchial tree",
+      "vertices": 248,
+      "triangles": 386
+    },
+    "FJ2511": {
+      "id": "FJ2511",
+      "concept": "FMA68212",
+      "name": "Right anterior segmental bronchial tree",
+      "vertices": 176,
+      "triangles": 250
+    },
+    "FJ2512": {
+      "id": "FJ2512",
+      "concept": "FMA68212",
+      "name": "Right anterior segmental bronchial tree",
+      "vertices": 195,
+      "triangles": 288
+    },
+    "FJ2513": {
+      "id": "FJ2513",
+      "concept": "FMA68212",
+      "name": "Right anterior segmental bronchial tree",
+      "vertices": 296,
+      "triangles": 494
+    },
+    "FJ2514": {
+      "id": "FJ2514",
+      "concept": "FMA68212",
+      "name": "Right anterior segmental bronchial tree",
+      "vertices": 270,
+      "triangles": 422
+    },
+    "FJ2515": {
+      "id": "FJ2515",
+      "concept": "FMA68213",
+      "name": "Right posterior segmental bronchial tree",
+      "vertices": 351,
+      "triangles": 484
+    },
+    "FJ2516": {
+      "id": "FJ2516",
+      "concept": "FMA68213",
+      "name": "Right posterior segmental bronchial tree",
+      "vertices": 268,
+      "triangles": 376
+    },
+    "FJ2517": {
+      "id": "FJ2517",
+      "concept": "FMA68213",
+      "name": "Right posterior segmental bronchial tree",
+      "vertices": 174,
+      "triangles": 264
+    },
+    "FJ2518": {
+      "id": "FJ2518",
+      "concept": "FMA68213",
+      "name": "Right posterior segmental bronchial tree",
+      "vertices": 135,
+      "triangles": 192
+    },
+    "FJ2519": {
+      "id": "FJ2519",
+      "concept": "FMA68213",
+      "name": "Right posterior segmental bronchial tree",
+      "vertices": 136,
+      "triangles": 190
+    },
+    "FJ2520": {
+      "id": "FJ2520",
+      "concept": "FMA68211",
+      "name": "Right apical segmental bronchial tree",
+      "vertices": 262,
+      "triangles": 408
+    },
+    "FJ2521": {
+      "id": "FJ2521",
+      "concept": "FMA68211",
+      "name": "Right apical segmental bronchial tree",
+      "vertices": 209,
+      "triangles": 328
+    },
+    "FJ2522": {
+      "id": "FJ2522",
+      "concept": "FMA68211",
+      "name": "Right apical segmental bronchial tree",
+      "vertices": 208,
+      "triangles": 292
+    },
+    "FJ2523": {
+      "id": "FJ2523",
+      "concept": "FMA68211",
+      "name": "Right apical segmental bronchial tree",
+      "vertices": 135,
+      "triangles": 192
+    },
+    "FJ2524": {
+      "id": "FJ2524",
+      "concept": "FMA68211",
+      "name": "Right apical segmental bronchial tree",
+      "vertices": 178,
+      "triangles": 248
+    },
+    "FJ2525": {
+      "id": "FJ2525",
+      "concept": "FMA68211",
+      "name": "Right apical segmental bronchial tree",
+      "vertices": 121,
+      "triangles": 164
+    },
+    "FJ2526": {
+      "id": "FJ2526",
+      "concept": "FMA68211",
+      "name": "Right apical segmental bronchial tree",
+      "vertices": 118,
+      "triangles": 156
+    }
+  },
+  "anchors": {
+    "kidney": [
+      0.06153539940714836,
+      1.112301230430603,
+      -0.0023890999145805836
+    ],
+    "liver": [
+      -0.06810619682073593,
+      1.1604912281036377,
+      0.08549000322818756
+    ],
+    "lung": [
+      0.02484939992427826,
+      1.3553812503814697,
+      0.03099299967288971
+    ],
+    "adrenal": [
+      0.050258,
+      1.164231,
+      -0.020062
+    ],
+    "liverOwner": "FJ2821"
+  },
+  "route": {
+    "renin": {
+      "points": 4,
+      "totalLength": 0.2184,
+      "start": [
+        [
+          0.06153539940714836,
+          1.112301230430603,
+          -0.0023890999145805836
+        ],
+        0
+      ],
+      "end": [
+        [
+          -0.06810619682073593,
+          1.1604912281036377,
+          0.08549000322818756
+        ],
+        0
+      ],
+      "schematic": true
+    },
+    "ang1": {
+      "points": 4,
+      "totalLength": 0.2434,
+      "start": [
+        [
+          -0.06810619682073593,
+          1.1604912281036377,
+          0.08549000322818756
+        ],
+        0
+      ],
+      "end": [
+        [
+          0.02484939992427826,
+          1.3553812503814697,
+          0.03099299967288971
+        ],
+        0
+      ],
+      "schematic": true
+    },
+    "ang2": {
+      "points": 4,
+      "totalLength": 0.2074,
+      "start": [
+        [
+          0.02484939992427826,
+          1.3553812503814697,
+          0.03099299967288971
+        ],
+        0
+      ],
+      "end": [
+        [
+          0.050258,
+          1.164231,
+          -0.020062
+        ],
+        2.597976928746059e-7
+      ],
+      "schematic": true
+    },
+    "aldo": {
+      "points": 4,
+      "totalLength": 0.0966,
+      "start": [
+        [
+          0.050258,
+          1.164231,
+          -0.020062
+        ],
+        2.597976928746059e-7
+      ],
+      "end": [
+        [
+          0.06153539940714836,
+          1.112301230430603,
+          -0.0023890999145805836
+        ],
+        0
+      ],
+      "schematic": true
+    }
+  },
+  "pixels": {
+    "1280x720": {
+      "distance": 0.88,
+      "kidney": [
+        929,
+        461,
+        9
+      ],
+      "liver": [
+        737,
+        405,
+        9
+      ],
+      "lung": [
+        877,
+        135,
+        9
+      ],
+      "adrenal": [
+        915,
+        392,
+        9
+      ]
+    },
+    "375x812": {
+      "distance": 1.6541,
+      "kidney": [
+        238,
+        277,
+        9
+      ],
+      "liver": [
+        125,
+        242,
+        9
+      ],
+      "lung": [
+        206,
+        82,
+        9
+      ],
+      "adrenal": [
+        230,
+        235,
+        9
+      ]
+    },
+    "812x375": {
+      "distance": 0.88,
+      "kidney": [
+        632,
+        240,
+        9
+      ],
+      "liver": [
+        532,
+        211,
+        9
+      ],
+      "lung": [
+        605,
+        70,
+        9
+      ],
+      "adrenal": [
+        625,
+        204,
+        9
+      ]
+    }
+  },
+  "clockSamples": 3201,
+  "phases": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "checkpoints": [
+    {
+      "at": 0,
+      "phase": 0,
+      "renin": 0,
+      "ang1": 0,
+      "ang2": 0,
+      "aldo": 0,
+      "retain": 0,
+      "bp": 0.25
+    },
+    {
+      "at": 2,
+      "phase": 0,
+      "renin": 0,
+      "ang1": 0,
+      "ang2": 0,
+      "aldo": 0,
+      "retain": 0,
+      "bp": 0.25
+    },
+    {
+      "at": 4,
+      "phase": 1,
+      "renin": 0,
+      "ang1": 0,
+      "ang2": 0,
+      "aldo": 0,
+      "retain": 0,
+      "bp": 0.25
+    },
+    {
+      "at": 6,
+      "phase": 1,
+      "renin": 0.4,
+      "ang1": 0,
+      "ang2": 0,
+      "aldo": 0,
+      "retain": 0,
+      "bp": 0.25
+    },
+    {
+      "at": 9,
+      "phase": 2,
+      "renin": 1,
+      "ang1": 0,
+      "ang2": 0,
+      "aldo": 0,
+      "retain": 0,
+      "bp": 0.25
+    },
+    {
+      "at": 12,
+      "phase": 2,
+      "renin": 1,
+      "ang1": 0.6,
+      "ang2": 0,
+      "aldo": 0,
+      "retain": 0,
+      "bp": 0.25
+    },
+    {
+      "at": 14,
+      "phase": 3,
+      "renin": 1,
+      "ang1": 1,
+      "ang2": 0,
+      "aldo": 0,
+      "retain": 0,
+      "bp": 0.25
+    },
+    {
+      "at": 17,
+      "phase": 3,
+      "renin": 1,
+      "ang1": 1,
+      "ang2": 0.5,
+      "aldo": 0,
+      "retain": 0,
+      "bp": 0.25
+    },
+    {
+      "at": 20,
+      "phase": 4,
+      "renin": 1,
+      "ang1": 1,
+      "ang2": 1,
+      "aldo": 0,
+      "retain": 0,
+      "bp": 0.25
+    },
+    {
+      "at": 23,
+      "phase": 4,
+      "renin": 1,
+      "ang1": 1,
+      "ang2": 1,
+      "aldo": 0.5,
+      "retain": 0,
+      "bp": 0.25
+    },
+    {
+      "at": 26,
+      "phase": 5,
+      "renin": 1,
+      "ang1": 1,
+      "ang2": 1,
+      "aldo": 1,
+      "retain": 0,
+      "bp": 0.25
+    },
+    {
+      "at": 29,
+      "phase": 5,
+      "renin": 1,
+      "ang1": 1,
+      "ang2": 1,
+      "aldo": 1,
+      "retain": 0.75,
+      "bp": 0.813
+    },
+    {
+      "at": 30,
+      "phase": 5,
+      "renin": 1,
+      "ang1": 1,
+      "ang2": 1,
+      "aldo": 1,
+      "retain": 1,
+      "bp": 1
+    },
+    {
+      "at": 31,
+      "phase": 5,
+      "renin": 1,
+      "ang1": 1,
+      "ang2": 1,
+      "aldo": 1,
+      "retain": 1,
+      "bp": 1
+    },
+    {
+      "at": 32,
+      "phase": 5,
+      "renin": 1,
+      "ang1": 1,
+      "ang2": 1,
+      "aldo": 1,
+      "retain": 1,
+      "bp": 1
+    }
+  ]
+}

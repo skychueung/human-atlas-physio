@@ -1,0 +1,37 @@
+.raas-panel { --raas-kidney:#b56a6a; --raas-liver:#9a6a44; --raas-lung:#c99a9a; --raas-adrenal:#d9b06a; --raas-renin:#3f9e6e; --raas-ang1:#c9a227; --raas-ang2:#d06a2a; --raas-aldo:#8a5ab0; --raas-na:#3f7fd0; --raas-k:#d9c34a; --raas-water:#4ab0c9; --raas-bp:#c96a4a }
+.raas-inset .raas-node rect { fill:var(--p-paper); fill-opacity:.55; stroke:var(--p-edge); stroke-width:1 }
+.raas-inset .raas-node text { font-size:8.5px; fill:var(--p-ink); font-weight:650 }
+.raas-inset .raas-node text { text-anchor:middle }
+.raas-inset[data-phase="1"] .raas-kidney rect,.raas-inset[data-phase="5"] .raas-kidney rect { stroke:var(--raas-kidney); stroke-width:2 }
+.raas-inset[data-phase="2"] .raas-liver rect { stroke:var(--raas-liver); stroke-width:2 }
+.raas-inset[data-phase="3"] .raas-lung rect { stroke:var(--raas-lung); stroke-width:2 }
+.raas-inset[data-phase="4"] .raas-adrenal rect { stroke:var(--raas-adrenal); stroke-width:2 }
+.raas-inset .raas-link path { fill:none; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round }
+.raas-inset .raas-link path:last-child { stroke:none }
+.raas-inset .raas-link-renin path { stroke:var(--raas-renin) }
+.raas-inset .raas-link-renin path:last-child { fill:var(--raas-renin) }
+.raas-inset .raas-link-ang1 path { stroke:var(--raas-ang1) }
+.raas-inset .raas-link-ang1 path:last-child { fill:var(--raas-ang1) }
+.raas-inset .raas-link-ang2 path { stroke:var(--raas-ang2) }
+.raas-inset .raas-link-ang2 path:last-child { fill:var(--raas-ang2) }
+.raas-inset .raas-link-aldo path { stroke:var(--raas-aldo) }
+.raas-inset .raas-link-aldo path:last-child { fill:var(--raas-aldo) }
+.raas-inset .raas-tag { font-size:7px; fill:var(--p-muted); font-weight:650 }
+.raas-inset .raas-tag-renin { fill:var(--raas-renin) }
+.raas-inset .raas-tag-ang1 { fill:var(--raas-ang1) }
+.raas-inset .raas-tag-ang2 { fill:var(--raas-ang2) }
+.raas-inset .raas-tag-aldo { fill:var(--raas-aldo) }
+.raas-inset .raas-note { font-size:7px; fill:var(--p-muted); font-weight:600 }
+.raas-inset .raas-bp-track { fill:var(--p-paper); fill-opacity:.6; stroke:var(--p-edge); stroke-width:.8 }
+.raas-inset .raas-bp-fill { fill:var(--raas-bp); opacity:.75 }
+.raas-inset .raas-cell { fill:var(--p-paper); fill-opacity:.55; stroke:var(--p-edge); stroke-width:1 }
+.raas-inset .raas-wall { fill:none; stroke:var(--p-edge); stroke-width:1.2; stroke-linecap:round }
+.raas-inset .raas-na circle,.raas-inset .raas-key-na { fill:var(--raas-na) }
+.raas-inset .raas-k circle,.raas-inset .raas-key-k { fill:var(--raas-k) }
+.raas-inset .raas-water .raas-drop,.raas-inset .raas-key-water { fill:var(--raas-water) }
+.raas-lesson .raas-pin { --leader:16px; transform:translate(var(--leader),calc(-50% + var(--pin-offset))); font-size:12px }
+.raas-lesson .raas-pin.pin-left { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))) }
+.raas-lesson .raas-pin::before { width:calc(var(--leader) - 6px); pointer-events:none }
+@media(max-width:699px) and (orientation:portrait) { .raas-lesson .raas-pin { --leader:10px; font-size:11px } }
+@media(orientation:landscape) and (max-height:400px) { .studio.raas-lesson { min-height:0; height:100dvh } }
+@media(prefers-color-scheme:dark) { .raas-panel { --raas-kidney:#c87a7a; --raas-liver:#b08050; --raas-lung:#d8aaaa; --raas-adrenal:#e8c07a; --raas-renin:#5cc08c; --raas-ang1:#e0b83c; --raas-ang2:#e88040; --raas-aldo:#a97ac9; --raas-na:#5c9ae8; --raas-k:#e8d05c; --raas-water:#5cc4dd; --raas-bp:#e08060 } }

@@ -1,0 +1,272 @@
+{
+  "parts": {
+    "FJ3138": {
+      "id": "FJ3138",
+      "concept": "FMA7212",
+      "vertices": 107,
+      "triangles": 210
+    },
+    "FJ3136": {
+      "id": "FJ3136",
+      "concept": "FMA18257",
+      "vertices": 180,
+      "triangles": 230
+    },
+    "FJ3135": {
+      "id": "FJ3135",
+      "concept": "FMA19236",
+      "vertices": 689,
+      "triangles": 822
+    },
+    "FJ3137": {
+      "id": "FJ3137",
+      "concept": "FMA19388",
+      "vertices": 240,
+      "triangles": 362
+    },
+    "FJ3139": {
+      "id": "FJ3139",
+      "concept": "FMA9600",
+      "vertices": 223,
+      "triangles": 442
+    },
+    "FJ3148": {
+      "id": "FJ3148",
+      "concept": "FMA19667",
+      "vertices": 269,
+      "triangles": 306
+    }
+  },
+  "route": {
+    "points": 40,
+    "epididymis": 0.0665,
+    "duct": 0.6785,
+    "urethra": 0.7395,
+    "totalLength": 0.5676
+  },
+  "pixels": {
+    "1280x720": {
+      "distance": 0.34,
+      "testis": [
+        787,
+        669,
+        9
+      ],
+      "duct": [
+        1097,
+        76,
+        9
+      ],
+      "vesicle": [
+        860,
+        256,
+        9
+      ],
+      "prostate": [
+        749,
+        330,
+        9
+      ],
+      "urethra": [
+        690,
+        504,
+        9
+      ]
+    },
+    "375x812": {
+      "distance": 0.5912,
+      "testis": [
+        152,
+        421,
+        9
+      ],
+      "duct": [
+        346,
+        55,
+        9
+      ],
+      "vesicle": [
+        198,
+        162,
+        9
+      ],
+      "prostate": [
+        124,
+        214,
+        9
+      ],
+      "urethra": [
+        95,
+        319,
+        9
+      ]
+    },
+    "812x375": {
+      "distance": 0.34,
+      "testis": [
+        558,
+        349,
+        9
+      ],
+      "duct": [
+        720,
+        39,
+        9
+      ],
+      "vesicle": [
+        596,
+        133,
+        9
+      ],
+      "prostate": [
+        539,
+        172,
+        9
+      ],
+      "urethra": [
+        508,
+        262,
+        9
+      ]
+    }
+  },
+  "clockSamples": 3201,
+  "phases": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "checkpoints": [
+    {
+      "at": 0,
+      "phase": 0,
+      "route": 0,
+      "vesicle": 0,
+      "prostatic": 0
+    },
+    {
+      "at": 2,
+      "phase": 0,
+      "route": 0,
+      "vesicle": 0,
+      "prostatic": 0
+    },
+    {
+      "at": 4,
+      "phase": 1,
+      "route": 0,
+      "vesicle": 0,
+      "prostatic": 0
+    },
+    {
+      "at": 5,
+      "phase": 1,
+      "route": 0,
+      "vesicle": 0,
+      "prostatic": 0
+    },
+    {
+      "at": 6,
+      "phase": 1,
+      "route": 0,
+      "vesicle": 0,
+      "prostatic": 0
+    },
+    {
+      "at": 8,
+      "phase": 2,
+      "route": 0,
+      "vesicle": 0,
+      "prostatic": 0
+    },
+    {
+      "at": 10,
+      "phase": 2,
+      "route": 0.033,
+      "vesicle": 0,
+      "prostatic": 0
+    },
+    {
+      "at": 12,
+      "phase": 3,
+      "route": 0.067,
+      "vesicle": 0,
+      "prostatic": 0
+    },
+    {
+      "at": 15,
+      "phase": 3,
+      "route": 0.329,
+      "vesicle": 0,
+      "prostatic": 0
+    },
+    {
+      "at": 16,
+      "phase": 3,
+      "route": 0.416,
+      "vesicle": 0,
+      "prostatic": 0
+    },
+    {
+      "at": 19,
+      "phase": 4,
+      "route": 0.678,
+      "vesicle": 0,
+      "prostatic": 0
+    },
+    {
+      "at": 21,
+      "phase": 4,
+      "route": 0.703,
+      "vesicle": 0.5,
+      "prostatic": 0
+    },
+    {
+      "at": 24,
+      "phase": 5,
+      "route": 0.739,
+      "vesicle": 1,
+      "prostatic": 0.6
+    },
+    {
+      "at": 26,
+      "phase": 5,
+      "route": 0.814,
+      "vesicle": 1,
+      "prostatic": 1
+    },
+    {
+      "at": 27,
+      "phase": 5,
+      "route": 0.851,
+      "vesicle": 1,
+      "prostatic": 1
+    },
+    {
+      "at": 30,
+      "phase": 5,
+      "route": 0.963,
+      "vesicle": 0,
+      "prostatic": 0.667
+    },
+    {
+      "at": 31,
+      "phase": 5,
+      "route": 1,
+      "vesicle": 0,
+      "prostatic": 0.333
+    },
+    {
+      "at": 32,
+      "phase": 5,
+      "route": 1,
+      "vesicle": 0,
+      "prostatic": 0
+    }
+  ],
+  "drops": 8,
+  "maxSurfaceOffset": 0.000055
+}

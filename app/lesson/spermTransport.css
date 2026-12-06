@@ -1,0 +1,24 @@
+.sperm-panel { --sperm-testis:#b58972; --sperm-epididymis:#a87b68; --sperm-duct:#7f8ba0; --sperm-vesicle:#b07a52; --sperm-prostate:#9a7f6a; --sperm-urethra:#8d97a8; --sperm-front:#2f8f6e; --sperm-vesicle-front:#c06a3f; --sperm-gland:#8a6fb8; --sperm-drop:#d9b13c; --sperm-bladder:#a9b4c6 }
+.sperm-inset .sperm-bladder { fill:var(--sperm-bladder); fill-opacity:.12; stroke:var(--sperm-bladder); stroke-width:1.2; stroke-dasharray:4 3; opacity:.6 }
+.sperm-inset .sperm-testis { fill:var(--sperm-testis); opacity:.6 }
+.sperm-inset .sperm-epididymis { fill:none; stroke:var(--sperm-epididymis); stroke-width:3.2; stroke-linecap:round; opacity:.95 }
+.sperm-inset .sperm-duct { fill:none; stroke:var(--sperm-duct); stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round }
+.sperm-inset .sperm-urethra { fill:none; stroke:var(--sperm-urethra); stroke-width:3.4; stroke-linecap:round }
+.sperm-inset .sperm-vesicle { fill:var(--sperm-vesicle); opacity:.55 }
+.sperm-inset .sperm-vesicle-duct { fill:none; stroke:var(--sperm-vesicle); stroke-width:1.8; stroke-linecap:round; opacity:.8 }
+.sperm-inset .sperm-prostate { fill:var(--sperm-prostate); opacity:.5 }
+.sperm-inset .sperm-front { fill:none; stroke:var(--sperm-front); stroke-width:3; stroke-linecap:round; stroke-linejoin:round; stroke-dashoffset:0 }
+.sperm-inset .sperm-vesicle-front { fill:none; stroke:var(--sperm-vesicle-front); stroke-width:2.8; stroke-linecap:round; stroke-linejoin:round; stroke-dashoffset:0 }
+.sperm-inset .sperm-gland { fill:var(--sperm-gland) }
+.sperm-inset .sperm-drops circle { fill:var(--sperm-drop) }
+.sperm-panel .sperm-inset text { font-size:9px; fill:var(--p-muted); font-weight:600 }
+.sperm-panel .sperm-inset text.sperm-bladder-label { opacity:.65 }
+.sperm-lesson .sperm-pin { --leader:16px; transform:translate(var(--leader),calc(-50% + var(--pin-offset))); font-size:12px }
+.sperm-lesson .sperm-pin.pin-left { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))) }
+.sperm-lesson .sperm-pin::before { width:calc(var(--leader) - 6px); pointer-events:none }
+@media(max-width:699px) and (orientation:portrait) { .sperm-lesson .sperm-pin { --leader:10px; font-size:11px }
+  /* The deferent-duct label sits near the right edge on a phone, so it is drawn to the left there. */
+  .sperm-lesson .sperm-pin[data-organ="输精管"] { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))) }
+  .sperm-lesson .sperm-pin[data-organ="输精管"]::before { left:auto; right:100% } }
+@media(orientation:landscape) and (max-height:400px) { .studio.sperm-lesson { min-height:0; height:100dvh; } }
+@media(prefers-color-scheme:dark) { .sperm-panel { --sperm-testis:#d0a58c; --sperm-epididymis:#c99a84; --sperm-duct:#a5b3cc; --sperm-vesicle:#d0996c; --sperm-prostate:#b89a84; --sperm-urethra:#b6c2d6; --sperm-front:#5cc596; --sperm-vesicle-front:#e08a5c; --sperm-gland:#b39ae0; --sperm-drop:#f0cd6a; --sperm-bladder:#c3ccdd } }

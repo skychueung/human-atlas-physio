@@ -1,0 +1,17 @@
+.retina-panel { --retina-globe:#c9d3da; --retina-cornea:#cfe3ee; --retina-lens:#dce8f2; --retina-sheet:#b56a6a; --retina-nerve:#e8dcc8; --retina-brain:#e8dcc8; --retina-light:#f0c24a; --retina-signal:#4a9fd0 }
+.retina-inset .retina-globe { fill:var(--retina-globe); fill-opacity:.32; stroke:var(--retina-globe); stroke-width:1.2; opacity:.8 }
+.retina-inset .retina-cornea { fill:var(--retina-cornea); fill-opacity:.5; stroke:var(--retina-cornea); stroke-width:1; opacity:.85 }
+.retina-inset .retina-lens { fill:var(--retina-lens); fill-opacity:.6; stroke:var(--retina-lens); stroke-width:1; opacity:.85 }
+.retina-inset .retina-sheet { fill:none; stroke:var(--retina-sheet); stroke-width:2; stroke-linecap:round; stroke-linejoin:round; opacity:.7 }
+.retina-inset .retina-nerve { fill:none; stroke:var(--retina-nerve); stroke-width:2.2; stroke-linecap:round; opacity:.7 }
+.retina-inset .retina-brain { fill:var(--retina-brain); fill-opacity:.4; stroke:var(--retina-brain); stroke-width:1; opacity:.8 }
+.retina-inset .retina-light { fill:none; stroke:var(--retina-light); stroke-width:2.8; stroke-linecap:round; stroke-linejoin:round; stroke-dashoffset:0 }
+.retina-inset .retina-absorb circle { fill:var(--retina-light) }
+.retina-inset .retina-signal { fill:none; stroke:var(--retina-signal); stroke-width:2.8; stroke-linecap:round; stroke-linejoin:round; stroke-dashoffset:0 }
+.retina-panel .retina-inset text { font-size:9px; fill:var(--p-muted); font-weight:600 }
+.retina-lesson .retina-pin { --leader:16px; transform:translate(var(--leader),calc(-50% + var(--pin-offset))); font-size:12px }
+.retina-lesson .retina-pin.pin-left { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))) }
+.retina-lesson .retina-pin::before { width:calc(var(--leader) - 6px); pointer-events:none }
+@media(max-width:699px) and (orientation:portrait) { .retina-lesson .retina-pin { --leader:10px; font-size:11px } }
+@media(orientation:landscape) and (max-height:400px) { .studio.retina-lesson { min-height:0; height:100dvh; } }
+@media(prefers-color-scheme:dark) { .retina-panel { --retina-globe:#b8c4cd; --retina-cornea:#6d8a99; --retina-lens:#7d93a6; --retina-sheet:#c87a7a; --retina-nerve:#d8c8a8; --retina-brain:#d8c8a8; --retina-light:#f4cd6a; --retina-signal:#6cb8e6 } }

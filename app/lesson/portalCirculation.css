@@ -1,0 +1,19 @@
+.portal-panel { --portal-vein:#5b6f9c; --portal-gut:#c3a183; --portal-spleen:#9c5f6a; --portal-liver:#b07a6d; --portal-front:#3d6f9e; --portal-splenic:#8a4fc4; --portal-sinus:#c98a5e; --portal-drop:#d7a04a; --portal-ivc:#8f9bb3 }
+.portal-inset .portal-liver { fill:var(--portal-liver); stroke:var(--portal-gut); stroke-width:1.1; opacity:.55 }
+.portal-inset .portal-ivc { fill:none; stroke:var(--portal-ivc); stroke-width:7; stroke-linecap:round; opacity:.5 }
+.portal-inset .portal-gut { fill:none; stroke:var(--portal-gut); stroke-width:8; stroke-linecap:round; stroke-linejoin:round; opacity:.85 }
+.portal-inset .portal-gut-inner { stroke-width:6; opacity:.6 }
+.portal-inset .portal-spleen { fill:var(--portal-spleen); stroke:var(--portal-gut); stroke-width:1; opacity:.7 }
+.portal-inset .portal-vein { fill:none; stroke:var(--portal-vein); stroke-width:2.6; stroke-linecap:round; stroke-linejoin:round }
+.portal-inset .portal-splenic { stroke-width:2.2; opacity:.85 }
+.portal-inset .portal-front { fill:none; stroke:var(--portal-front); stroke-width:3.2; stroke-linecap:round; stroke-linejoin:round; stroke-dashoffset:0 }
+.portal-inset .portal-splenic-front { fill:none; stroke:var(--portal-splenic); stroke-width:2.8; stroke-linecap:round; stroke-linejoin:round; stroke-dashoffset:0 }
+.portal-inset .portal-sinus { fill:var(--portal-sinus) }
+.portal-inset .portal-drops circle { fill:var(--portal-drop) }
+.portal-panel .portal-inset text { font-size:9px; fill:var(--p-muted); font-weight:600 }
+.portal-lesson .portal-pin { --leader:16px; transform:translate(var(--leader),calc(-50% + var(--pin-offset))); font-size:12px }
+.portal-lesson .portal-pin.pin-left { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))) }
+.portal-lesson .portal-pin::before { width:calc(var(--leader) - 6px); pointer-events:none }
+@media(max-width:699px) and (orientation:portrait) { .portal-lesson .portal-pin { --leader:10px; font-size:11px } }
+@media(orientation:landscape) and (max-height:400px) { .studio.portal-lesson { min-height:0; height:100dvh; } }
+@media(prefers-color-scheme:dark) { .portal-panel { --portal-vein:#9fb4e2; --portal-gut:#d9bb9a; --portal-spleen:#c98a94; --portal-liver:#c9998a; --portal-front:#8fb6e0; --portal-splenic:#c39af0; --portal-sinus:#e0ab7c; --portal-drop:#f0c66a; --portal-ivc:#c3ccdd } }

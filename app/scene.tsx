@@ -16,6 +16,18 @@ import {createCsfFlow} from './lesson/csfCirculationFlow';
 import {CSF_KEY, csfFrame} from './lesson/csfCirculation';
 import {createCoronaryFlow} from './lesson/coronaryCirculationFlow';
 import {CORONARY_KEY, coronaryFrame} from './lesson/coronaryCirculation';
+import {createColonFlow} from './lesson/largeIntestineFlow';
+import {COLON_KEY, colonFrame} from './lesson/largeIntestine';
+import {createPortalFlow} from './lesson/portalCirculationFlow';
+import {PORTAL_KEY, portalFrame} from './lesson/portalCirculation';
+import {createSpermFlow} from './lesson/spermTransportFlow';
+import {SPERM_KEY, spermFrame} from './lesson/spermTransport';
+import {createSalivaFlow} from './lesson/salivaFlow';
+import {SALIVA_KEY, salivaFrame} from './lesson/salivaSecretion';
+import {createRetinaFlow} from './lesson/retinaSignalFlow';
+import {RETINA_KEY, retinaFrame} from './lesson/retinaSignal';
+import {createRaasFlow} from './lesson/raasFlow';
+import {RAAS_KEY, raasFrame, raasPinLabels} from './lesson/raas';
 import {createGastricFlow} from './lesson/gastricAcidFlow';
 import {GASTRIC_KEY, gastricFrame} from './lesson/gastricAcid';
 import {createJejunalFlow} from './lesson/jejunalGlucoseFlow';
@@ -114,6 +126,18 @@ export default function AnatomyScene({atlas,lesson,flow,state,onSelect,onProgres
   let lastCsfPlay: FlowPlay | null = null;
   let coronaryFlow: ReturnType<typeof createCoronaryFlow> | undefined;
   let lastCoronaryPlay: FlowPlay | null = null;
+  let colonFlow: ReturnType<typeof createColonFlow> | undefined;
+  let lastColonPlay: FlowPlay | null = null;
+  let portalFlow: ReturnType<typeof createPortalFlow> | undefined;
+  let lastPortalPlay: FlowPlay | null = null;
+  let spermFlow: ReturnType<typeof createSpermFlow> | undefined;
+  let lastSpermPlay: FlowPlay | null = null;
+  let salivaFlow: ReturnType<typeof createSalivaFlow> | undefined;
+  let lastSalivaPlay: FlowPlay | null = null;
+  let retinaFlow: ReturnType<typeof createRetinaFlow> | undefined;
+  let lastRetinaPlay: FlowPlay | null = null;
+  let raasFlow: ReturnType<typeof createRaasFlow> | undefined;
+  let lastRaasPlay: FlowPlay | null = null;
   let glottalFlow: ReturnType<typeof createGlottalOpeningFlow> | undefined;
   let lastGlottalPlay: FlowPlay | null = null;
   const larynxIndices=new Map<string,number>(glottalIds.map(id=>[id,atlas.parts.findIndex(p=>p.id===id)] as const));
@@ -218,7 +242,7 @@ export default function AnatomyScene({atlas,lesson,flow,state,onSelect,onProgres
    if(disposed)return;frame=requestAnimationFrame(animate);const dt=Math.min(clock.getDelta(),.05),s=latest.current;
    const lv=teaching.current;
    if(lv&&!bookmark){bookmark={pos:camera.position.clone(),target:controls.target.clone(),view:camera.view?{...camera.view}:null,amount};if(lv.focus||usesFixedFocus(lv.key))clearOrbitMotion();amount=0;lastState=null;}
-   if(!lv&&bookmark){if(lastCoriPlay||lastBilePlay||lastCyclePlay||lastPupilPlay||lastBreathPlay||lastHpaPlay||lastSwallowPlay||lastLensPlay||lastCalfPlay||lastGlottalPlay||lastSaltatoryPlay||lastJejunalPlay||lastGastricPlay||lastMicturitionPlay||lastSpleenPlay||lastHemostasisPlay||lastUreterPlay||lastThymusPlay||lastMucoPlay||lastTearPlay||lastCsfPlay||lastCoronaryPlay)clearOrbitMotion();amount=bookmark.amount;lastState=null;}
+   if(!lv&&bookmark){if(lastCoriPlay||lastBilePlay||lastCyclePlay||lastPupilPlay||lastBreathPlay||lastHpaPlay||lastSwallowPlay||lastLensPlay||lastCalfPlay||lastGlottalPlay||lastSaltatoryPlay||lastJejunalPlay||lastGastricPlay||lastMicturitionPlay||lastSpleenPlay||lastHemostasisPlay||lastUreterPlay||lastThymusPlay||lastMucoPlay||lastTearPlay||lastCsfPlay||lastCoronaryPlay||lastColonPlay||lastPortalPlay||lastSpermPlay||lastSalivaPlay||lastRetinaPlay||lastRaasPlay)clearOrbitMotion();amount=bookmark.amount;lastState=null;}
    const changed=lastState?.visible!==s.visible||lastState?.selected!==s.selected||lastState?.isolate!==s.isolate;
    const moving=Math.abs(amount-s.explode)>.0001;
    if(moving){amount=T.MathUtils.damp(amount,s.explode,8,dt);dirty=true;}
@@ -234,7 +258,7 @@ export default function AnatomyScene({atlas,lesson,flow,state,onSelect,onProgres
      else {const t=(amount-.45)/.55,group=SYSTEMS.findIndex(sys=>sys.id===p.system),angle=group/SYSTEMS.length*Math.PI*2;dx=T.MathUtils.lerp(Math.sin(angle)*.48,destination.x-c.x,t);dy=T.MathUtils.lerp((c.y-.85)*.28,destination.y-c.y,t);dz=T.MathUtils.lerp(Math.cos(angle)*.48,-c.z,t);}
      const selected=selection.has(p.id);data.set([dx,dy,dz,(s.isolate?selected:visible.has(p.system)||selected)?1:0],i*4);selectedData[i*4]=selected?255:0;
      // Per-lesson morphing surfaces replace only their own batch drawing; original triangles remain pickable.
-     selectedData[i*4+1]=(lv?.key===LENS_KEY||lv?.key===CALF_KEY||lv?.key===GLOTTAL_KEY||lv?.key===SALTATORY_KEY||lv?.key===JEJUNAL_KEY||lv?.key===GASTRIC_KEY||lv?.key===MICTURITION_KEY||lv?.key===SPLEEN_KEY||lv?.key===HEMOSTASIS_KEY||lv?.key===URETER_KEY||lv?.key===THYMUS_KEY||lv?.key===MUCO_KEY||lv?.key===TEAR_KEY||lv?.key===CSF_KEY||lv?.key===CORONARY_KEY)&&selected?255:0;
+     selectedData[i*4+1]=(lv?.key===LENS_KEY||lv?.key===CALF_KEY||lv?.key===GLOTTAL_KEY||lv?.key===SALTATORY_KEY||lv?.key===JEJUNAL_KEY||lv?.key===GASTRIC_KEY||lv?.key===MICTURITION_KEY||lv?.key===SPLEEN_KEY||lv?.key===HEMOSTASIS_KEY||lv?.key===URETER_KEY||lv?.key===THYMUS_KEY||lv?.key===MUCO_KEY||lv?.key===TEAR_KEY||lv?.key===CSF_KEY||lv?.key===CORONARY_KEY||lv?.key===COLON_KEY||lv?.key===PORTAL_KEY||lv?.key===SPERM_KEY||lv?.key===SALIVA_KEY||lv?.key===RETINA_KEY)&&selected?255:0;
      markerPositions.set(data[i*4+3]>.5?[c.x+dx,c.y+dy,c.z+dz]:[10000,10000,10000],i*3);const mesh=pickers[i];if(mesh){mesh.position.set(dx,dy,dz);mesh.updateMatrix();mesh.updateMatrixWorld(true);}
     });for(const b of batches)b.mesh.visible=b.members.some(i=>data[i*4+3]>.5);partTexture.needsUpdate=true;selectionTexture.needsUpdate=true;markerGeometry.attributes.position.needsUpdate=true;lastState=s;lastExtent=amount;dirty=true;
    }
@@ -444,6 +468,73 @@ export default function AnatomyScene({atlas,lesson,flow,state,onSelect,onProgres
     }
    }else coronaryFlow?.hide();
    lastCoronaryPlay=coronaryPlay??null;
+   const colonPlay=lv?.key===COLON_KEY?f:null;
+   if(colonPlay){
+    if(colonPlay!==lastColonPlay)dirty=true;
+    if(dirty&&ready){
+     colonFlow??=createColonFlow(scene,id=>pickers[atlas.parts.findIndex(p=>p.id===id)]!.geometry);
+     colonFlow.update(colonFrame(colonPlay.at),colonPlay.started);
+     const labels=colonPlay.started?['升结肠','横结肠','降结肠','直肠']:['升结肠 · 开始','横结肠','降结肠','直肠'];
+     pins.forEach((pin,i)=>{if(i<labels.length&&pin.el.textContent!==labels[i])pin.el.textContent=labels[i];});
+    }
+   }else colonFlow?.hide();
+   lastColonPlay=colonPlay??null;
+   const portalPlay=lv?.key===PORTAL_KEY?f:null;
+   if(portalPlay){
+    if(portalPlay!==lastPortalPlay)dirty=true;
+    if(dirty&&ready){
+     portalFlow??=createPortalFlow(scene,id=>pickers[atlas.parts.findIndex(p=>p.id===id)]!.geometry);
+     portalFlow.update(portalFrame(portalPlay.at),portalPlay.started);
+     const labels=portalPlay.started?['回肠','脾','门静脉','肝脏']:['回肠 · 开始','脾','门静脉','肝脏'];
+     pins.forEach((pin,i)=>{if(i<labels.length&&pin.el.textContent!==labels[i])pin.el.textContent=labels[i];});
+    }
+   }else portalFlow?.hide();
+   lastPortalPlay=portalPlay??null;
+   const spermPlay=lv?.key===SPERM_KEY?f:null;
+   if(spermPlay){
+    if(spermPlay!==lastSpermPlay)dirty=true;
+    if(dirty&&ready){
+     spermFlow??=createSpermFlow(scene,id=>pickers[atlas.parts.findIndex(p=>p.id===id)]!.geometry);
+     spermFlow.update(spermFrame(spermPlay.at),spermPlay.started);
+     const labels=spermPlay.started?['睾丸','输精管','精囊','前列腺','尿道']:['睾丸 · 开始','输精管','精囊','前列腺','尿道'];
+     pins.forEach((pin,i)=>{if(i<labels.length&&pin.el.textContent!==labels[i])pin.el.textContent=labels[i];});
+    }
+   }else spermFlow?.hide();
+   lastSpermPlay=spermPlay??null;
+   const salivaPlay=lv?.key===SALIVA_KEY?f:null;
+   if(salivaPlay){
+    if(salivaPlay!==lastSalivaPlay)dirty=true;
+    if(dirty&&ready){
+     salivaFlow??=createSalivaFlow(scene,id=>pickers[atlas.parts.findIndex(p=>p.id===id)]!.geometry);
+     salivaFlow.update(salivaFrame(salivaPlay.at),salivaPlay.started);
+     const labels=salivaPlay.started?['下颌下腺','舌下腺','舌','延髓']:['下颌下腺 · 开始','舌下腺','舌','延髓'];
+     pins.forEach((pin,i)=>{if(i<labels.length&&pin.el.textContent!==labels[i])pin.el.textContent=labels[i];});
+    }
+   }else salivaFlow?.hide();
+   lastSalivaPlay=salivaPlay??null;
+   const retinaPlay=lv?.key===RETINA_KEY?f:null;
+   if(retinaPlay){
+    if(retinaPlay!==lastRetinaPlay)dirty=true;
+    if(dirty&&ready){
+     retinaFlow??=createRetinaFlow(scene,id=>pickers[atlas.parts.findIndex(p=>p.id===id)]!.geometry);
+     retinaFlow.update(retinaFrame(retinaPlay.at),retinaPlay.started);
+     const labels=retinaPlay.started?['视网膜','角膜','晶状体','视神经']:['视网膜 · 开始','角膜','晶状体','视神经'];
+     pins.forEach((pin,i)=>{if(i<labels.length&&pin.el.textContent!==labels[i])pin.el.textContent=labels[i];});
+    }
+   }else retinaFlow?.hide();
+   lastRetinaPlay=retinaPlay??null;
+   const raasPlay=lv?.key===RAAS_KEY?f:null;
+   if(raasPlay){
+    if(raasPlay!==lastRaasPlay)dirty=true;
+    if(dirty&&ready){
+     raasFlow??=createRaasFlow(scene);
+     const current=raasFrame(raasPlay.at);
+     raasFlow.update(current,raasPlay.started);
+     const labels=raasPinLabels(current,raasPlay.started);
+     pins.forEach((pin,i)=>{if(i<labels.length&&pin.el.textContent!==labels[i])pin.el.textContent=labels[i];});
+    }
+   }else raasFlow?.hide();
+   lastRaasPlay=raasPlay??null;
    const glottalPlay=lv?.key===GLOTTAL_KEY?f:null;
    if(glottalPlay){
     if(glottalPlay!==lastGlottalPlay)dirty=true;
@@ -615,7 +706,7 @@ export default function AnatomyScene({atlas,lesson,flow,state,onSelect,onProgres
 
   };animate();
   const contextLost=(e:Event)=>{e.preventDefault();onError('The 3D session was paused by your device. Reload to continue.');};renderer.domElement.addEventListener('webglcontextlost',contextLost);
-  return()=>{clearPins();bileFlow?.dispose();lensFlow?.dispose();calfFlow?.dispose();glottalFlow?.dispose();saltatoryFlow?.dispose();jejunalFlow?.dispose();gastricFlow?.dispose();micturitionFlow?.dispose();spleenFlow?.dispose();hemostasisFlow?.dispose();ureterFlow?.dispose();thymusFlow?.dispose();mucoFlow?.dispose();tearFlow?.dispose();csfFlow?.dispose();coronaryFlow?.dispose();disposed=true;abort.abort();cancelAnimationFrame(frame);observer.disconnect();controls.dispose();geometries.forEach(g=>g.dispose());materials.forEach(m=>m.dispose());scene.traverse(o=>{if(o instanceof T.Mesh&&!geometries.includes(o.geometry)){o.geometry.dispose();const ms=Array.isArray(o.material)?o.material:[o.material];ms.forEach(m=>m.dispose());}});env.dispose();partTexture.dispose();selectionTexture.dispose();markerGeometry.dispose();markerMaterial.dispose();hover.remove();renderer.dispose();renderer.domElement.remove();};
+  return()=>{clearPins();bileFlow?.dispose();lensFlow?.dispose();calfFlow?.dispose();glottalFlow?.dispose();saltatoryFlow?.dispose();jejunalFlow?.dispose();gastricFlow?.dispose();micturitionFlow?.dispose();spleenFlow?.dispose();hemostasisFlow?.dispose();ureterFlow?.dispose();thymusFlow?.dispose();mucoFlow?.dispose();tearFlow?.dispose();csfFlow?.dispose();coronaryFlow?.dispose();colonFlow?.dispose();portalFlow?.dispose();spermFlow?.dispose();salivaFlow?.dispose();retinaFlow?.dispose();raasFlow?.dispose();disposed=true;abort.abort();cancelAnimationFrame(frame);observer.disconnect();controls.dispose();geometries.forEach(g=>g.dispose());materials.forEach(m=>m.dispose());scene.traverse(o=>{if(o instanceof T.Mesh&&!geometries.includes(o.geometry)){o.geometry.dispose();const ms=Array.isArray(o.material)?o.material:[o.material];ms.forEach(m=>m.dispose());}});env.dispose();partTexture.dispose();selectionTexture.dispose();markerGeometry.dispose();markerMaterial.dispose();hover.remove();renderer.dispose();renderer.domElement.remove();};
  },[atlas]);
  return <div className="scene" ref={host}/>;
 }

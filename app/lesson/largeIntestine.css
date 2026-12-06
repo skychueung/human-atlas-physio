@@ -1,0 +1,20 @@
+.colon-panel { --colon-tube:#d7a894; --colon-edge:#a4715f; --colon-taenia:#9c6a58; --colon-haustra:#b98574; --colon-chyme:#9a8a46; --colon-water:#3f8fca; --colon-mass:#d99a37; --colon-fill:#6b4531 }
+.colon-inset .colon-tube { fill:none; stroke:var(--colon-tube); stroke-width:16; stroke-linecap:round; stroke-linejoin:round; opacity:.9 }
+.colon-inset .colon-rectum { fill:none; stroke:var(--colon-tube); stroke-width:18; stroke-linecap:round; opacity:.9 }
+.colon-inset .colon-taenia { fill:none; stroke:var(--colon-taenia); stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round; opacity:.75 }
+.colon-inset .colon-taenia-mid { stroke-width:1.6; opacity:.5 }
+.colon-inset .colon-haustra circle { fill:var(--colon-haustra); opacity:.55 }
+.colon-inset .colon-chyme { fill:none; stroke:var(--colon-chyme); stroke-width:6.5; stroke-linecap:round; stroke-linejoin:round; stroke-dashoffset:0 }
+.colon-inset .colon-water circle { fill:var(--colon-water) }
+.colon-inset .colon-mass { fill:var(--colon-mass) }
+.colon-inset .colon-fill { fill:var(--colon-fill); opacity:.9 }
+.colon-panel .colon-inset text { font-size:9px; fill:var(--p-muted); font-weight:600 }
+.colon-lesson .colon-pin { --leader:16px; transform:translate(var(--leader),calc(-50% + var(--pin-offset))); font-size:12px }
+.colon-lesson .colon-pin.pin-left { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))) }
+.colon-lesson .colon-pin::before { width:calc(var(--leader) - 6px); pointer-events:none }
+@media(max-width:699px) and (orientation:portrait) { .colon-lesson .colon-pin { --leader:10px; font-size:11px }
+  /* The descending-colon label sits near the right edge on a phone, so it is drawn to the left there. */
+  .colon-lesson .colon-pin[data-organ="降结肠"] { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))) }
+  .colon-lesson .colon-pin[data-organ="降结肠"]::before { left:auto; right:100% } }
+@media(orientation:landscape) and (max-height:400px) { .studio.colon-lesson { min-height:0; height:100dvh; } }
+@media(prefers-color-scheme:dark) { .colon-panel { --colon-tube:#8d6455; --colon-edge:#c99a86; --colon-taenia:#c08d79; --colon-haustra:#a87a68; --colon-chyme:#c9b661; --colon-water:#7cc0ef; --colon-mass:#f0bb62; --colon-fill:#a97353 } }

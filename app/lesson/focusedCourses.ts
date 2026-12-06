@@ -16,6 +16,18 @@ import CsfHUD from './CsfHUD';
 import {CSF_END, CSF_TITLE, csfConcepts, csfView, startsCsf} from './csfCirculation';
 import CoronaryHUD from './CoronaryHUD';
 import {CORONARY_END, CORONARY_TITLE, coronaryConcepts, coronaryView, startsCoronary} from './coronaryCirculation';
+import ColonHUD from './ColonHUD';
+import {COLON_END, COLON_TITLE, colonConcepts, colonView, startsColon} from './largeIntestine';
+import PortalHUD from './PortalHUD';
+import {PORTAL_END, PORTAL_TITLE, portalConcepts, portalView, startsPortal} from './portalCirculation';
+import SpermHUD from './SpermHUD';
+import {SPERM_END, SPERM_TITLE, spermConcepts, spermView, startsSperm} from './spermTransport';
+import SalivaHUD from './SalivaHUD';
+import {SALIVA_END, SALIVA_TITLE, salivaConcepts, salivaView, startsSaliva} from './salivaSecretion';
+import RetinaHUD from './RetinaHUD';
+import {RETINA_END, RETINA_TITLE, retinaConcepts, retinaView, startsRetina} from './retinaSignal';
+import RaasHUD from './RaasHUD';
+import {RAAS_END, RAAS_TITLE, raasConcepts, raasView, startsRaas} from './raas';
 import GastricHUD from './GastricHUD';
 import {GASTRIC_END, GASTRIC_TITLE, gastricConcepts, gastricView, startsGastric} from './gastricAcid';
 import JejunalHUD from './JejunalHUD';
@@ -43,7 +55,7 @@ import { BREATH_END,BREATH_TITLE,DIAPHRAGM,breathView } from './tidalBreath';
 import { HPA_END,HPA_TITLE,adrenalConcepts,hpaView,startsHpa } from './cortisolFeedback';
 
 // A single source of truth for fixed-view organ lessons. The legacy lung default remains the oxygen-transport course.
-export const focusedIds=['bile','cardiac-cycle','pupillary-reflex','tidal-breath','cortisol-feedback','esophageal-wave','lens-accommodation','calf-muscle-pump','glottal-opening','saltatory-conduction','jejunal-glucose','gastric-acid','micturition','spleen-filter','hemostasis','ureteral-peristalsis','thymus-selection','mucociliary-clearance','lacrimal-drainage','csf-circulation','coronary-circulation'] as const;
+export const focusedIds=['bile','cardiac-cycle','pupillary-reflex','tidal-breath','cortisol-feedback','esophageal-wave','lens-accommodation','calf-muscle-pump','glottal-opening','saltatory-conduction','jejunal-glucose','gastric-acid','micturition','spleen-filter','hemostasis','ureteral-peristalsis','thymus-selection','mucociliary-clearance','lacrimal-drainage','csf-circulation','coronary-circulation','colon-segmentation','portal-circulation','sperm-transport','saliva-secretion','retina-signal','raas'] as const;
 export type FocusedId=typeof focusedIds[number];
 export const isFocusedId=(id:string|null):id is FocusedId=>focusedIds.some(k=>k===id);
 export const focusedCourses={
@@ -89,4 +101,16 @@ export const focusedCourses={
     starts:startsCsf,concept:(id:string)=>csfConcepts.has(id)},
   'coronary-circulation':{view:coronaryView,end:CORONARY_END,title:CORONARY_TITLE,detail:'冠状动脉的供血与静脉回流',css:'coronary-lesson',HUD:CoronaryHUD,
     starts:startsCoronary,concept:(id:string)=>coronaryConcepts.has(id)},
+  'colon-segmentation':{view:colonView,end:COLON_END,title:COLON_TITLE,detail:'结肠的分节与粪便成形',css:'colon-lesson',HUD:ColonHUD,
+    starts:startsColon,concept:(id:string)=>colonConcepts.has(id)},
+  'portal-circulation':{view:portalView,end:PORTAL_END,title:PORTAL_TITLE,detail:'门静脉循环与肝脏首过',css:'portal-lesson',HUD:PortalHUD,
+    starts:startsPortal,concept:(id:string)=>portalConcepts.has(id)},
+  'sperm-transport':{view:spermView,end:SPERM_END,title:SPERM_TITLE,detail:'精子成熟与输送路径',css:'sperm-lesson',HUD:SpermHUD,
+    starts:startsSperm,concept:(id:string)=>spermConcepts.has(id)},
+  'saliva-secretion':{view:salivaView,end:SALIVA_END,title:SALIVA_TITLE,detail:'唾液分泌与淀粉消化',css:'saliva-lesson',HUD:SalivaHUD,
+    starts:startsSaliva,concept:(id:string)=>salivaConcepts.has(id)},
+  'retina-signal':{view:retinaView,end:RETINA_END,title:RETINA_TITLE,detail:'视网膜感光与视神经传导',css:'retina-lesson',HUD:RetinaHUD,
+    starts:startsRetina,concept:(id:string)=>retinaConcepts.has(id)},
+  raas:{view:raasView,end:RAAS_END,title:RAAS_TITLE,detail:'肾素-血管紧张素-醛固酮与血压',css:'raas-lesson',HUD:RaasHUD,
+    starts:startsRaas,concept:(id:string)=>raasConcepts.has(id)},
 };
