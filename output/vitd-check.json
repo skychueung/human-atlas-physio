@@ -1,0 +1,471 @@
+{
+  "parts": {
+    "FJ2810": {
+      "id": "FJ2810",
+      "concept": "FMA7163",
+      "name": "Skin",
+      "vertices": 22902,
+      "triangles": 44744
+    },
+    "FJ3145": {
+      "id": "FJ3145",
+      "concept": "FMA7205",
+      "name": "Left kidney",
+      "vertices": 762,
+      "triangles": 1512
+    },
+    "FJ2573": {
+      "id": "FJ2573",
+      "concept": "FMA7206",
+      "name": "Duodenum",
+      "vertices": 883,
+      "triangles": 1678
+    },
+    "FJ3234": {
+      "id": "FJ3234",
+      "concept": "FMA8256",
+      "name": "Left seventh rib",
+      "vertices": 1122,
+      "triangles": 2206
+    },
+    "FJ2816": {
+      "id": "FJ2816",
+      "concept": "FMA13365",
+      "name": "Caudate lobe of liver",
+      "vertices": 600,
+      "triangles": 1176
+    },
+    "FJ2818": {
+      "id": "FJ2818",
+      "concept": "FMA15739",
+      "name": "Hepatovenous segment II",
+      "vertices": 1757,
+      "triangles": 3150
+    },
+    "FJ2819": {
+      "id": "FJ2819",
+      "concept": "FMA15741",
+      "name": "Hepatovenous segment III",
+      "vertices": 1312,
+      "triangles": 2270
+    },
+    "FJ2820": {
+      "id": "FJ2820",
+      "concept": "FMA15742",
+      "name": "Hepatovenous segment IV",
+      "vertices": 3872,
+      "triangles": 3946
+    },
+    "FJ2821": {
+      "id": "FJ2821",
+      "concept": "FMA15743",
+      "name": "Hepatovenous segment V",
+      "vertices": 1809,
+      "triangles": 2516
+    },
+    "FJ2822": {
+      "id": "FJ2822",
+      "concept": "FMA15744",
+      "name": "Hepatovenous segment VI",
+      "vertices": 2263,
+      "triangles": 4278
+    },
+    "FJ2409": {
+      "id": "FJ2409",
+      "concept": "FMA15745",
+      "name": "Hepatovenous segment VII",
+      "vertices": 1454,
+      "triangles": 1876
+    },
+    "FJ2823": {
+      "id": "FJ2823",
+      "concept": "FMA15746",
+      "name": "Hepatovenous segment VIII",
+      "vertices": 2454,
+      "triangles": 4214
+    },
+    "FJ2824": {
+      "id": "FJ2824",
+      "concept": "FMA15746",
+      "name": "Hepatovenous segment VIII",
+      "vertices": 2793,
+      "triangles": 4750
+    }
+  },
+  "anchors": {
+    "skin": [
+      -0.03598820045590401,
+      1.2366912364959717,
+      0.11569199711084366
+    ],
+    "liver": [
+      -0.06810619682073593,
+      1.1604912281036377,
+      0.08549000322818756
+    ],
+    "kidney": [
+      0.06153539940714836,
+      1.112301230430603,
+      -0.0023890999145805836
+    ],
+    "duodenum": [
+      0.0038578601088374853,
+      1.074977159500122,
+      0.04252900183200836
+    ],
+    "rib": [
+      0.0997162014245987,
+      1.1955212354660034,
+      0.07259999960660934
+    ],
+    "liverOwner": "FJ2821"
+  },
+  "route": {
+    "d3": {
+      "points": 4,
+      "totalLength": 0.0881,
+      "start": [
+        [
+          -0.03598820045590401,
+          1.2366912364959717,
+          0.11569199711084366
+        ],
+        0
+      ],
+      "end": [
+        [
+          -0.06810619682073593,
+          1.1604912281036377,
+          0.08549000322818756
+        ],
+        0
+      ],
+      "schematic": true
+    },
+    "calcidiol": {
+      "points": 4,
+      "totalLength": 0.1676,
+      "start": [
+        [
+          -0.06810619682073593,
+          1.1604912281036377,
+          0.08549000322818756
+        ],
+        0
+      ],
+      "end": [
+        [
+          0.06153539940714836,
+          1.112301230430603,
+          -0.0023890999145805836
+        ],
+        0
+      ],
+      "schematic": true
+    },
+    "calcitriol": {
+      "points": 4,
+      "totalLength": 0.0846,
+      "start": [
+        [
+          0.06153539940714836,
+          1.112301230430603,
+          -0.0023890999145805836
+        ],
+        0
+      ],
+      "end": [
+        [
+          0.0038578601088374853,
+          1.074977159500122,
+          0.04252900183200836
+        ],
+        0
+      ],
+      "schematic": true
+    },
+    "ca": {
+      "points": 4,
+      "totalLength": 0.161,
+      "start": [
+        [
+          0.0038578601088374853,
+          1.074977159500122,
+          0.04252900183200836
+        ],
+        0
+      ],
+      "end": [
+        [
+          0.0997162014245987,
+          1.1955212354660034,
+          0.07259999960660934
+        ],
+        0
+      ],
+      "schematic": true
+    }
+  },
+  "pixels": {
+    "1280x720": {
+      "distance": 0.95,
+      "skin": [
+        783,
+        266,
+        9
+      ],
+      "liver": [
+        748,
+        368,
+        9
+      ],
+      "kidney": [
+        923,
+        423,
+        9
+      ],
+      "duodenum": [
+        848,
+        473,
+        8
+      ],
+      "rib": [
+        969,
+        322,
+        6
+      ]
+    },
+    "375x812": {
+      "distance": 1.8269,
+      "skin": [
+        153,
+        158,
+        9
+      ],
+      "liver": [
+        132,
+        216,
+        9
+      ],
+      "kidney": [
+        234,
+        248,
+        9
+      ],
+      "duodenum": [
+        189,
+        277,
+        8
+      ],
+      "rib": [
+        258,
+        189,
+        6
+      ]
+    },
+    "812x375": {
+      "distance": 0.95,
+      "skin": [
+        556,
+        139,
+        9
+      ],
+      "liver": [
+        538,
+        192,
+        9
+      ],
+      "kidney": [
+        629,
+        220,
+        9
+      ],
+      "duodenum": [
+        590,
+        246,
+        8
+      ],
+      "rib": [
+        653,
+        168,
+        5
+      ]
+    }
+  },
+  "clockSamples": 3201,
+  "phases": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "checkpoints": [
+    {
+      "at": 0,
+      "phase": 0,
+      "d3": 0,
+      "calcidiol": 0,
+      "calcitriol": 0,
+      "ca": 0,
+      "bone": 0,
+      "caBar": 0.25,
+      "trace": 1
+    },
+    {
+      "at": 2,
+      "phase": 0,
+      "d3": 0,
+      "calcidiol": 0,
+      "calcitriol": 0,
+      "ca": 0,
+      "bone": 0,
+      "caBar": 0.25,
+      "trace": 1
+    },
+    {
+      "at": 4,
+      "phase": 1,
+      "d3": 0,
+      "calcidiol": 0,
+      "calcitriol": 0,
+      "ca": 0,
+      "bone": 0,
+      "caBar": 0.25,
+      "trace": 1
+    },
+    {
+      "at": 6,
+      "phase": 1,
+      "d3": 0.4,
+      "calcidiol": 0,
+      "calcitriol": 0,
+      "ca": 0,
+      "bone": 0,
+      "caBar": 0.25,
+      "trace": 1
+    },
+    {
+      "at": 9,
+      "phase": 2,
+      "d3": 1,
+      "calcidiol": 0,
+      "calcitriol": 0,
+      "ca": 0,
+      "bone": 0,
+      "caBar": 0.25,
+      "trace": 1
+    },
+    {
+      "at": 12,
+      "phase": 2,
+      "d3": 1,
+      "calcidiol": 0.6,
+      "calcitriol": 0,
+      "ca": 0,
+      "bone": 0,
+      "caBar": 0.25,
+      "trace": 1
+    },
+    {
+      "at": 14,
+      "phase": 3,
+      "d3": 1,
+      "calcidiol": 1,
+      "calcitriol": 0,
+      "ca": 0,
+      "bone": 0,
+      "caBar": 0.25,
+      "trace": 1
+    },
+    {
+      "at": 17,
+      "phase": 3,
+      "d3": 1,
+      "calcidiol": 1,
+      "calcitriol": 0.5,
+      "ca": 0,
+      "bone": 0,
+      "caBar": 0.25,
+      "trace": 1
+    },
+    {
+      "at": 20,
+      "phase": 4,
+      "d3": 1,
+      "calcidiol": 1,
+      "calcitriol": 1,
+      "ca": 0,
+      "bone": 0,
+      "caBar": 0.25,
+      "trace": 1
+    },
+    {
+      "at": 23,
+      "phase": 4,
+      "d3": 1,
+      "calcidiol": 1,
+      "calcitriol": 1,
+      "ca": 0.5,
+      "bone": 0,
+      "caBar": 0.625,
+      "trace": 1
+    },
+    {
+      "at": 26,
+      "phase": 5,
+      "d3": 1,
+      "calcidiol": 1,
+      "calcitriol": 1,
+      "ca": 1,
+      "bone": 0,
+      "caBar": 1,
+      "trace": 1
+    },
+    {
+      "at": 29,
+      "phase": 5,
+      "d3": 1,
+      "calcidiol": 1,
+      "calcitriol": 1,
+      "ca": 1,
+      "bone": 0.75,
+      "caBar": 1,
+      "trace": 1
+    },
+    {
+      "at": 30,
+      "phase": 5,
+      "d3": 1,
+      "calcidiol": 1,
+      "calcitriol": 1,
+      "ca": 1,
+      "bone": 1,
+      "caBar": 1,
+      "trace": 1
+    },
+    {
+      "at": 31,
+      "phase": 5,
+      "d3": 1,
+      "calcidiol": 1,
+      "calcitriol": 1,
+      "ca": 1,
+      "bone": 1,
+      "caBar": 1,
+      "trace": 0.5
+    },
+    {
+      "at": 32,
+      "phase": 5,
+      "d3": 1,
+      "calcidiol": 1,
+      "calcitriol": 1,
+      "ca": 1,
+      "bone": 1,
+      "caBar": 1,
+      "trace": 0
+    }
+  ]
+}

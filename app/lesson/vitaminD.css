@@ -1,0 +1,33 @@
+.vitd-panel { --vitd-skin:#d9b08c; --vitd-liver:#9a6a44; --vitd-kidney:#b56a6a; --vitd-gut:#c99a6a; --vitd-bone:#b8b09a; --vitd-uv:#9a6fd0; --vitd-d3:#e3c04a; --vitd-25:#c9a227; --vitd-125:#d06a2a; --vitd-ca:#3f7fd0; --vitd-bonebar:#7a9a6a }
+.vitd-inset .vitd-node rect { fill:var(--p-paper); fill-opacity:.55; stroke:var(--p-edge); stroke-width:1 }
+.vitd-inset .vitd-node text { font-size:8.5px; fill:var(--p-ink); font-weight:650; text-anchor:middle }
+.vitd-inset .vitd-node .vitd-sub { font-size:6.5px; fill:var(--p-muted); font-weight:600 }
+.vitd-inset[data-phase="1"] .vitd-skin rect { stroke:var(--vitd-skin); stroke-width:2 }
+.vitd-inset[data-phase="2"] .vitd-liver rect { stroke:var(--vitd-liver); stroke-width:2 }
+.vitd-inset[data-phase="3"] .vitd-kidney rect { stroke:var(--vitd-kidney); stroke-width:2 }
+.vitd-inset[data-phase="4"] .vitd-gut rect { stroke:var(--vitd-gut); stroke-width:2 }
+.vitd-inset[data-phase="5"] .vitd-bone-node rect { stroke:var(--vitd-bone); stroke-width:2 }
+.vitd-inset .vitd-link path { fill:none; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round }
+.vitd-inset .vitd-link path:last-child { stroke:none }
+.vitd-inset .vitd-link-uv path { stroke:var(--vitd-uv) } .vitd-inset .vitd-link-uv path:last-child { fill:var(--vitd-uv) }
+.vitd-inset .vitd-link-d3 path { stroke:var(--vitd-d3) } .vitd-inset .vitd-link-d3 path:last-child { fill:var(--vitd-d3) }
+.vitd-inset .vitd-link-25 path { stroke:var(--vitd-25) } .vitd-inset .vitd-link-25 path:last-child { fill:var(--vitd-25) }
+.vitd-inset .vitd-link-125 path { stroke:var(--vitd-125) } .vitd-inset .vitd-link-125 path:last-child { fill:var(--vitd-125) }
+.vitd-inset .vitd-link-ca path { stroke:var(--vitd-ca) } .vitd-inset .vitd-link-ca path:last-child { fill:var(--vitd-ca) }
+.vitd-inset .vitd-tag { font-size:7px; fill:var(--p-muted); font-weight:650 }
+.vitd-inset .vitd-note { font-size:7px; fill:var(--p-muted); font-weight:600 }
+.vitd-inset .vitd-cabar-track,.vitd-inset .vitd-bone-track { fill:var(--p-paper); fill-opacity:.6; stroke:var(--p-edge); stroke-width:.8 }
+.vitd-inset .vitd-cabar-fill { fill:var(--vitd-ca); opacity:.75 }
+.vitd-inset .vitd-bone-fill { fill:var(--vitd-bonebar); opacity:.75 }
+.vitd-inset .vitd-cell,.vitd-inset .vitd-bone-box { fill:var(--p-paper); fill-opacity:.55; stroke:var(--p-edge); stroke-width:1 }
+.vitd-inset .vitd-wall { fill:none; stroke:var(--p-edge); stroke-width:1.2; stroke-linecap:round }
+.vitd-inset .vitd-ca circle,.vitd-inset .vitd-key-ca { fill:var(--vitd-ca) }
+.vitd-inset .vitd-mineral circle { fill:var(--vitd-bonebar) }
+.vitd-inset .vitd-key-uv { fill:var(--vitd-uv) } .vitd-inset .vitd-key-d3 { fill:var(--vitd-d3) }
+.vitd-inset .vitd-key-25 { fill:var(--vitd-25) } .vitd-inset .vitd-key-125 { fill:var(--vitd-125) }
+.vitd-lesson .vitd-pin { --leader:16px; transform:translate(var(--leader),calc(-50% + var(--pin-offset))); font-size:12px }
+.vitd-lesson .vitd-pin.pin-left { transform:translate(calc(-100% - var(--leader)),calc(-50% + var(--pin-offset))) }
+.vitd-lesson .vitd-pin::before { width:calc(var(--leader) - 6px); pointer-events:none }
+@media(max-width:699px) and (orientation:portrait) { .vitd-lesson .vitd-pin { --leader:10px; font-size:11px } }
+@media(orientation:landscape) and (max-height:400px) { .studio.vitd-lesson { min-height:0; height:100dvh } }
+@media(prefers-color-scheme:dark) { .vitd-panel { --vitd-skin:#e8c09a; --vitd-liver:#b08050; --vitd-kidney:#c87a7a; --vitd-gut:#d9aa7a; --vitd-bone:#d0c8b0; --vitd-uv:#b08ae8; --vitd-d3:#f0d060; --vitd-25:#e0b83c; --vitd-125:#e88040; --vitd-ca:#5c9ae8; --vitd-bonebar:#9aba8a } }

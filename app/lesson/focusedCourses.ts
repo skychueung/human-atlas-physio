@@ -28,6 +28,8 @@ import RetinaHUD from './RetinaHUD';
 import {RETINA_END, RETINA_TITLE, retinaConcepts, retinaView, startsRetina} from './retinaSignal';
 import RaasHUD from './RaasHUD';
 import {RAAS_END, RAAS_TITLE, raasConcepts, raasView, startsRaas} from './raas';
+import VitaminDHUD from './VitaminDHUD';
+import {VITD_END, VITD_TITLE, vitdConcepts, vitdView, startsVitd} from './vitaminD';
 import GastricHUD from './GastricHUD';
 import {GASTRIC_END, GASTRIC_TITLE, gastricConcepts, gastricView, startsGastric} from './gastricAcid';
 import JejunalHUD from './JejunalHUD';
@@ -55,7 +57,7 @@ import { BREATH_END,BREATH_TITLE,DIAPHRAGM,breathView } from './tidalBreath';
 import { HPA_END,HPA_TITLE,adrenalConcepts,hpaView,startsHpa } from './cortisolFeedback';
 
 // A single source of truth for fixed-view organ lessons. The legacy lung default remains the oxygen-transport course.
-export const focusedIds=['bile','cardiac-cycle','pupillary-reflex','tidal-breath','cortisol-feedback','esophageal-wave','lens-accommodation','calf-muscle-pump','glottal-opening','saltatory-conduction','jejunal-glucose','gastric-acid','micturition','spleen-filter','hemostasis','ureteral-peristalsis','thymus-selection','mucociliary-clearance','lacrimal-drainage','csf-circulation','coronary-circulation','colon-segmentation','portal-circulation','sperm-transport','saliva-secretion','retina-signal','raas'] as const;
+export const focusedIds=['bile','cardiac-cycle','pupillary-reflex','tidal-breath','cortisol-feedback','esophageal-wave','lens-accommodation','calf-muscle-pump','glottal-opening','saltatory-conduction','jejunal-glucose','gastric-acid','micturition','spleen-filter','hemostasis','ureteral-peristalsis','thymus-selection','mucociliary-clearance','lacrimal-drainage','csf-circulation','coronary-circulation','colon-segmentation','portal-circulation','sperm-transport','saliva-secretion','retina-signal','raas','vitamin-d'] as const;
 export type FocusedId=typeof focusedIds[number];
 export const isFocusedId=(id:string|null):id is FocusedId=>focusedIds.some(k=>k===id);
 export const focusedCourses={
@@ -113,4 +115,6 @@ export const focusedCourses={
     starts:startsRetina,concept:(id:string)=>retinaConcepts.has(id)},
   raas:{view:raasView,end:RAAS_END,title:RAAS_TITLE,detail:'肾素-血管紧张素-醛固酮与血压',css:'raas-lesson',HUD:RaasHUD,
     starts:startsRaas,concept:(id:string)=>raasConcepts.has(id)},
+  'vitamin-d':{view:vitdView,end:VITD_END,title:VITD_TITLE,detail:'维生素D活化与钙吸收',css:'vitd-lesson',HUD:VitaminDHUD,
+    starts:startsVitd,concept:(id:string)=>vitdConcepts.has(id)},
 };

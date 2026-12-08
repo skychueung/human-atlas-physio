@@ -28,6 +28,8 @@ import {createRetinaFlow} from './lesson/retinaSignalFlow';
 import {RETINA_KEY, retinaFrame} from './lesson/retinaSignal';
 import {createRaasFlow} from './lesson/raasFlow';
 import {RAAS_KEY, raasFrame, raasPinLabels} from './lesson/raas';
+import {createVitaminDFlow} from './lesson/vitaminDFlow';
+import {VITD_KEY, vitdFrame, vitdPinLabels} from './lesson/vitaminD';
 import {createGastricFlow} from './lesson/gastricAcidFlow';
 import {GASTRIC_KEY, gastricFrame} from './lesson/gastricAcid';
 import {createJejunalFlow} from './lesson/jejunalGlucoseFlow';
@@ -138,6 +140,8 @@ export default function AnatomyScene({atlas,lesson,flow,state,onSelect,onProgres
   let lastRetinaPlay: FlowPlay | null = null;
   let raasFlow: ReturnType<typeof createRaasFlow> | undefined;
   let lastRaasPlay: FlowPlay | null = null;
+  let vitdFlow: ReturnType<typeof createVitaminDFlow> | undefined;
+  let lastVitdPlay: FlowPlay | null = null;
   let glottalFlow: ReturnType<typeof createGlottalOpeningFlow> | undefined;
   let lastGlottalPlay: FlowPlay | null = null;
   const larynxIndices=new Map<string,number>(glottalIds.map(id=>[id,atlas.parts.findIndex(p=>p.id===id)] as const));
@@ -242,7 +246,7 @@ export default function AnatomyScene({atlas,lesson,flow,state,onSelect,onProgres
    if(disposed)return;frame=requestAnimationFrame(animate);const dt=Math.min(clock.getDelta(),.05),s=latest.current;
    const lv=teaching.current;
    if(lv&&!bookmark){bookmark={pos:camera.position.clone(),target:controls.target.clone(),view:camera.view?{...camera.view}:null,amount};if(lv.focus||usesFixedFocus(lv.key))clearOrbitMotion();amount=0;lastState=null;}
-   if(!lv&&bookmark){if(lastCoriPlay||lastBilePlay||lastCyclePlay||lastPupilPlay||lastBreathPlay||lastHpaPlay||lastSwallowPlay||lastLensPlay||lastCalfPlay||lastGlottalPlay||lastSaltatoryPlay||lastJejunalPlay||lastGastricPlay||lastMicturitionPlay||lastSpleenPlay||lastHemostasisPlay||lastUreterPlay||lastThymusPlay||lastMucoPlay||lastTearPlay||lastCsfPlay||lastCoronaryPlay||lastColonPlay||lastPortalPlay||lastSpermPlay||lastSalivaPlay||lastRetinaPlay||lastRaasPlay)clearOrbitMotion();amount=bookmark.amount;lastState=null;}
+   if(!lv&&bookmark){if(lastCoriPlay||lastBilePlay||lastCyclePlay||lastPupilPlay||lastBreathPlay||lastHpaPlay||lastSwallowPlay||lastLensPlay||lastCalfPlay||lastGlottalPlay||lastSaltatoryPlay||lastJejunalPlay||lastGastricPlay||lastMicturitionPlay||lastSpleenPlay||lastHemostasisPlay||lastUreterPlay||lastThymusPlay||lastMucoPlay||lastTearPlay||lastCsfPlay||lastCoronaryPlay||lastColonPlay||lastPortalPlay||lastSpermPlay||lastSalivaPlay||lastRetinaPlay||lastRaasPlay||lastVitdPlay)clearOrbitMotion();amount=bookmark.amount;lastState=null;}
    const changed=lastState?.visible!==s.visible||lastState?.selected!==s.selected||lastState?.isolate!==s.isolate;
    const moving=Math.abs(amount-s.explode)>.0001;
    if(moving){amount=T.MathUtils.damp(amount,s.explode,8,dt);dirty=true;}
@@ -535,6 +539,18 @@ export default function AnatomyScene({atlas,lesson,flow,state,onSelect,onProgres
     }
    }else raasFlow?.hide();
    lastRaasPlay=raasPlay??null;
+   const vitdPlay=lv?.key===VITD_KEY?f:null;
+   if(vitdPlay){
+    if(vitdPlay!==lastVitdPlay)dirty=true;
+    if(dirty&&ready){
+     vitdFlow??=createVitaminDFlow(scene);
+     const current=vitdFrame(vitdPlay.at);
+     vitdFlow.update(current,vitdPlay.started);
+     const labels=vitdPinLabels(current,vitdPlay.started);
+     pins.forEach((pin,i)=>{if(i<labels.length&&pin.el.textContent!==labels[i])pin.el.textContent=labels[i];});
+    }
+   }else vitdFlow?.hide();
+   lastVitdPlay=vitdPlay??null;
    const glottalPlay=lv?.key===GLOTTAL_KEY?f:null;
    if(glottalPlay){
     if(glottalPlay!==lastGlottalPlay)dirty=true;
@@ -706,7 +722,7 @@ export default function AnatomyScene({atlas,lesson,flow,state,onSelect,onProgres
 
   };animate();
   const contextLost=(e:Event)=>{e.preventDefault();onError('The 3D session was paused by your device. Reload to continue.');};renderer.domElement.addEventListener('webglcontextlost',contextLost);
-  return()=>{clearPins();bileFlow?.dispose();lensFlow?.dispose();calfFlow?.dispose();glottalFlow?.dispose();saltatoryFlow?.dispose();jejunalFlow?.dispose();gastricFlow?.dispose();micturitionFlow?.dispose();spleenFlow?.dispose();hemostasisFlow?.dispose();ureterFlow?.dispose();thymusFlow?.dispose();mucoFlow?.dispose();tearFlow?.dispose();csfFlow?.dispose();coronaryFlow?.dispose();colonFlow?.dispose();portalFlow?.dispose();spermFlow?.dispose();salivaFlow?.dispose();retinaFlow?.dispose();raasFlow?.dispose();disposed=true;abort.abort();cancelAnimationFrame(frame);observer.disconnect();controls.dispose();geometries.forEach(g=>g.dispose());materials.forEach(m=>m.dispose());scene.traverse(o=>{if(o instanceof T.Mesh&&!geometries.includes(o.geometry)){o.geometry.dispose();const ms=Array.isArray(o.material)?o.material:[o.material];ms.forEach(m=>m.dispose());}});env.dispose();partTexture.dispose();selectionTexture.dispose();markerGeometry.dispose();markerMaterial.dispose();hover.remove();renderer.dispose();renderer.domElement.remove();};
+  return()=>{clearPins();bileFlow?.dispose();lensFlow?.dispose();calfFlow?.dispose();glottalFlow?.dispose();saltatoryFlow?.dispose();jejunalFlow?.dispose();gastricFlow?.dispose();micturitionFlow?.dispose();spleenFlow?.dispose();hemostasisFlow?.dispose();ureterFlow?.dispose();thymusFlow?.dispose();mucoFlow?.dispose();tearFlow?.dispose();csfFlow?.dispose();coronaryFlow?.dispose();colonFlow?.dispose();portalFlow?.dispose();spermFlow?.dispose();salivaFlow?.dispose();retinaFlow?.dispose();raasFlow?.dispose();vitdFlow?.dispose();disposed=true;abort.abort();cancelAnimationFrame(frame);observer.disconnect();controls.dispose();geometries.forEach(g=>g.dispose());materials.forEach(m=>m.dispose());scene.traverse(o=>{if(o instanceof T.Mesh&&!geometries.includes(o.geometry)){o.geometry.dispose();const ms=Array.isArray(o.material)?o.material:[o.material];ms.forEach(m=>m.dispose());}});env.dispose();partTexture.dispose();selectionTexture.dispose();markerGeometry.dispose();markerMaterial.dispose();hover.remove();renderer.dispose();renderer.domElement.remove();};
  },[atlas]);
  return <div className="scene" ref={host}/>;
 }
